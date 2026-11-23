@@ -21,7 +21,7 @@ Only in effect if [Improvised Automation] hullmod enabled for MK1 ships
 Default: [5]",1,10,
 ,,,,,,,,
 xvp_SG_Header,Safeguard Header,Header,Taskforce Safeguard Ships changes,,,,,
-xvp_SG_AI_LevelMax,Safeguard Ships - Hybrid Automation AI cores Max level,Int,5,,"[Improvised Automation] hullmod on Safeguard ships limits max officer level AI cores can use. Integrated AI core max level being this number plus one.
+xvp_SG_AI_LevelMax,Safeguard Ships - Hybrid Automation AI cores Max level,Int,7,,"[Improvised Automation] hullmod on Safeguard ships limits max officer level AI cores can use. Integrated AI core max level being this number plus one.
 Only in effect if [Improvised Automation] hullmod enabled for Safeguard ships
 Default: [5]",1,10,
 ,,,,,,,,
