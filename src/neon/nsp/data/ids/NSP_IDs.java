@@ -30,4 +30,8 @@ public class NSP_IDs {
 	//==SKILLS==//
 	public static final String SKILL_WEIRDSLAYER = "nsp_weirdslayer"; //Clone of Omega ECM, exists so my changes to it don't break other peoples stuff.
 
+	public static final String NSP_ABSOLUTION = "nsp_absolution";
+
+	public static final String NSP_ONELASTTRICK = "nsp_onelasttrick";
+
 }

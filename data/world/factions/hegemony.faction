@@ -3,7 +3,6 @@
         "hulls":{
             "nsp_praxidike":2,
             "nsp_medusa_lt":0.5,
-            "nsp_anger_ind":0.01,
             "nsp_goblin":1,
             "nsp_wolf_heg":1,
             "nsp_phaseguard":1,
@@ -13,7 +12,6 @@
         "hulls":[
 	    "nsp_praxidike",
             "nsp_medusa_lt",
-            "nsp_anger_ind",
             "nsp_goblin",
             "nsp_wolf_heg",
             "nsp_phaseguard",

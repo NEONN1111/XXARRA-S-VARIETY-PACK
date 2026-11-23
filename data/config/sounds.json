@@ -50,6 +50,7 @@
 	[
             {"file":"sounds/nsp_rampager_theme.ogg","pitch":1,"volume":0.5},
         ],
+	
    "kardakes_feeder":
 	[
             {"file":"sounds/kardakes_feeder4.ogg","pitch":1,"volume":0.5},
@@ -217,6 +218,10 @@
 				"nsp_derelict_enc_neutral":
 	[
             {"file":"nsp_derelict_enc_neutral.ogg","source":"sounds/music","volume":1},
+        ],		
+				"nsp_bloodmoon_ambience":
+	[
+            {"file":"nsp_bloodmoon_ambience.ogg","source":"sounds/music","volume":0.5},
         ],		
 			
 

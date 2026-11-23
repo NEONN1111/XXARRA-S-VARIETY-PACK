@@ -1526,4 +1526,78 @@ nsp_splicerBonusDatalog6,DialogOptionSelected,$option == nsp_splicerBonusDatalog
 
 Given the comments still exist it's possible nobody had ever laid eyes on it to find out. The answer is lost to time now, and doesn't particularly matter.",defaultLeave:Close,
 ,,,,,,
+# IRON LUNG,,,,,,
 ,,,,,,
+#nsp_ApogeeWreckOpen,OpenInteractionDialog,$nsp_bloodMoonWreck score:1000,,test,"0:nsp_ApogeeWreckExplore0:Explore
+100:defaultLeave:Leave",
+#nsp_ApogeeWreckExplore0,DialogOptionSelected,$option == nsp_ApogeeWreckExplore0,NSP_ShowShip apogee_Wrecked,test,nsp_ApogeeWreckExplore1:Continue,
+#nsp_ApogeeWreckExplore1,DialogOptionSelected,$option == nsp_ApogeeWreckExplore1,ShowImageVisual salvor_explore_hull,test,nsp_ApogeeWreckExplore2:Continue,
+#nsp_ApogeeWreckExplore2,DialogOptionSelected,$option == nsp_ApogeeWreckExplore2,,test,nsp_ApogeeWreckExplore3:Continue,
+#nsp_ApogeeWreckExplore3,DialogOptionSelected,$option == nsp_ApogeeWreckExplore3,"NSP_addDatalogIntel ""A datalog recounting the experiences of the derelict Apogee's crew."" nsp_ApogeeWreckDatalog
+NSPEntityFade_Apogee",test,nsp_ApogeeWreckExplore4:Continue,
+#nsp_ApogeeWreckExplore4,DialogOptionSelected,$option == nsp_ApogeeWreckExplore4,"AddRemoveCommodity supplies 43 true
+AddRemoveCommodity organs 19 true
+AddRemoveCommodity parts 6 true
+AddRemoveCommodity metals 27 true",test,nsp_ApogeeWreckExplore5:Continue,
+#nsp_ApogeeWreckExplore5,DialogOptionSelected,$option == nsp_ApogeeWreckExplore5,"$global.nsp_exploredApogee = true
+NSPEntityFade_Apogee
+",test,defaultLeave:Close,
+,,,,,,
+#bloodmoon exploration,,,,,,
+#nsp_BloodPlanetOpen,OpenInteractionDialog,$global.nsp_exploredApogee score:1000,,test,"0:nsp_BloodPlanetExplore0:Explore
+100:defaultLeave:Leave",
+#nsp_BloodPlanetExplore0,DialogOptionSelected,$option == nsp_BloodPlanetExplore0,,test,nsp_BloodPlanetExplore1:Continue,
+#nsp_BloodPlanetExplore1,DialogOptionSelected,$option == nsp_BloodPlanetExplore1,,test,nsp_BloodPlanetExplore2:Continue,
+#nsp_BloodPlanetExplore2,DialogOptionSelected,$option == nsp_BloodPlanetExplore2,,test,nsp_BloodPlanetExplore3:Continue,
+#nsp_BloodPlanetExplore3,DialogOptionSelected,$option == nsp_BloodPlanetExplore3,,test,nsp_BloodPlanetExplore4:Continue,
+#nsp_BloodPlanetExplore4,DialogOptionSelected,$option == nsp_BloodPlanetExplore4,,test,nsp_BloodPlanetExplore5:Continue,
+#nsp_BloodPlanetExplore5,DialogOptionSelected,$option == nsp_BloodPlanetExplore5,"NSPEntityFade_AT5
+NSP_addDatalogIntel ""A datalog recounting the experiences of the derelict Apogee's crew."" nsp_BloodMoonDatalog
+NSP_addOfficer nsp_brother_simon",test,defaultLeave:Close,
+,,,,,,
+# Apogee wreck datalog,,,,,,
+#nsp_ApogeeDatalogOpen,nsp_ApogeeWreckDatalog,,,Placeholder,"0:nsp_ApogeeDatalog1:Read the datalog
+100:defaultLeave:Cancel",
+#nsp_ApogeeDatalog1,DialogOptionSelected,$option == nsp_ApogeeDatalog1,,Placeholder,nsp_ApogeeDatalog2:Continue,
+#nsp_ApogeeDatalog2,DialogOptionSelected,$option == nsp_ApogeeDatalog2,,Placeholder,nsp_ApogeeDatalog3:Continue,
+#nsp_ApogeeDatalog3,DialogOptionSelected,$option == nsp_ApogeeDatalog3,"NSP_addVictorText ""Placeholder""
+NSP_addVictorText ""Placeholder""
+NSP_addVictorText ""Placeholder""
+NSP_addVictorText ""Placeholder""
+NSP_addVictorText ""Placeholder""",Placeholder,nsp_ApogeeDatalog4:Continue,
+#nsp_ApogeeDatalog4,DialogOptionSelected,$option == nsp_ApogeeDatalog4,"NSP_addVictorText ""Placeholder""
+NSP_addVictorText ""Placeholder""
+NSP_addVictorText ""Placeholder""
+NSP_addVictorText ""Placeholder""
+NSP_addVictorText ""Placeholder""",Placeholder,nsp_ApogeeDatalog5:Continue,
+#nsp_ApogeeDatalog5,DialogOptionSelected,$option == nsp_ApogeeDatalog5,"NSP_addVictorText ""Placeholder""
+NSP_addVictorText ""Placeholder""
+NSP_addVictorText ""Placeholder""
+NSP_addVictorText ""Placeholder""
+NSP_addVictorText ""Placeholder""",Placeholder,nsp_ApogeeDatalog6:Continue,
+#nsp_ApogeeDatalog6,DialogOptionSelected,$option == nsp_ApogeeDatalog6,,Placeholder,defaultLeave:Close,
+,,,,,,
+# Blood Moon Datalog,,,,,,
+#nsp_bloodMoonDatalogOpen,nsp_BloodMoonDatalog,,,Placeholder,"0:nsp_bloodMoonDatalog1:Read the datalog
+100:defaultLeave:Cancel",
+#nsp_bloodMoonDatalog1,DialogOptionSelected,$option == nsp_bloodMoonDatalog1,,Placeholder,nsp_bloodMoonDatalog2:Continue,
+#nsp_bloodMoonDatalog2,DialogOptionSelected,$option == nsp_bloodMoonDatalog2,,Placeholder,nsp_bloodMoonDatalog3:Continue,
+#nsp_bloodMoonDatalog3,DialogOptionSelected,$option == nsp_bloodMoonDatalog3,"NSP_addVictorText ""Placeholder""
+NSP_addVictorText ""Placeholder""
+NSP_addVictorText ""Placeholder""
+NSP_addVictorText ""Placeholder""
+NSP_addVictorText ""Placeholder""",Placeholder,nsp_bloodMoonDatalog4:Continue,
+#nsp_bloodMoonDatalog4,DialogOptionSelected,$option == nsp_bloodMoonDatalog4,"NSP_addVictorText ""Placeholder""
+NSP_addVictorText ""Placeholder""
+NSP_addVictorText ""Placeholder""
+NSP_addVictorText ""Placeholder""
+NSP_addVictorText ""Placeholder""",Placeholder,nsp_bloodMoonDatalog5:Continue,
+#nsp_bloodMoonDatalog5,DialogOptionSelected,$option == nsp_bloodMoonDatalog5,"NSP_addVictorText ""Placeholder""
+NSP_addVictorText ""Placeholder""
+NSP_addVictorText ""Placeholder""
+NSP_addVictorText ""Placeholder""
+NSP_addVictorText ""Placeholder""",Placeholder,nsp_bloodMoonDatalog6:Continue,
+#nsp_bloodMoonDatalog6,DialogOptionSelected,$option == nsp_bloodMoonDatalog6,,Placeholder,defaultLeave:Close,
+,,,,,,
+,,,,,,
+# END IRON LUNG,,,,,,

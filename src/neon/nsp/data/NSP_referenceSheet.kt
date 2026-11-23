@@ -97,6 +97,8 @@ class nsp_referenceSheet {
 
         val PREDATORY_EVOLUTION = "nsp_predatoryEvolution"
 
+
+
         val SEPHIRASKILL_ELIGIBLE = "\$cs_sephiraSkill"
         val SEPHIRA_LASTLEVEL = "\$cs_officerLastLevel"
         val PHOTOSYNTHETIC = "cs_photosyntheticSkin"

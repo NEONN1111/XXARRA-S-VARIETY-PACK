@@ -65,7 +65,7 @@ public class NSP_LinkedHull extends BaseHullMod {
             objectiveAmount = 0f;
         }
         objectiveAmount *= Global.getCombatEngine().getTimeMult().getModifiedValue();
-        StatMod stat = child.getMutableStats().getZeroFluxMinimumFluxLevel().getFlatStatMod("swp_linkedhull");
+        StatMod stat = child.getMutableStats().getZeroFluxMinimumFluxLevel().getFlatStatMod("nsp_linkedhull");
         float currLevel = 0f;
         if (stat != null) {
             currLevel = stat.getValue();
@@ -82,7 +82,7 @@ public class NSP_LinkedHull extends BaseHullMod {
                 currLevel = 2f;
             }
         }
-        child.getMutableStats().getZeroFluxMinimumFluxLevel().modifyFlat("swp_linkedhull", currLevel);
+        child.getMutableStats().getZeroFluxMinimumFluxLevel().modifyFlat("nsp_linkedhull", currLevel);
 
         /* Mirror parent's fighter commands */
         if (child.hasLaunchBays()) {

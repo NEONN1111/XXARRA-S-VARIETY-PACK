@@ -20,7 +20,7 @@
 		"nsp_manongel":8,
 	},
 	"variantOverrides":{
-		"nsp_cassowary_dem":4,
+		"nsp_cassowary_dem":5,
 		"nsp_peregrine_dem":5,
 	},
     "knownShips":{

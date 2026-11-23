@@ -97,15 +97,19 @@ public class NSPModPlugin extends BaseModPlugin {
         nsp_abyssalgen4.generate(Global.getSector());
         nsp_abyssalgen5.generate(Global.getSector());
 
+       // nsp_ironlungsystem.generate(Global.getSector());
+        // will re-add this later when I feel like it
+
         NSP_CustomFleets_Threat1_Inthrictus.spawnFleetInthrictus();
         NSP_CustomFleets_Threat2_Throminator.spawnFleetThrominator();
         NSP_CustomFleets_Threat3_Onthraught.spawnFleetOnthraught();
         NSP_CustomFleets_Threat4_Threatribution.spawnFleetThreatribution();
         NSP_CustomFleets_Threat5_Thremlin.spawnFleetThremlin();
 
-        nsp_randomWorldGen worldGen = new nsp_randomWorldGen();
-        worldGen.addGeneSplicers();
-        worldGen.modifyRemnantHabForCryos();
+       // nsp_randomWorldGen worldGen = new nsp_randomWorldGen();
+     //   worldGen.addGeneSplicers();
+       // worldGen.modifyRemnantHabForCryos();
+        // will re-add this later when I feel like it
 
         Global.getSector().getListenerManager().addListener(new nsp_onslaughtMK1Listener());
     }

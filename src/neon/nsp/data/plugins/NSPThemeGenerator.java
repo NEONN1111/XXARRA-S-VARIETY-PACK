@@ -43,9 +43,10 @@ public class NSPThemeGenerator extends BaseThemeGenerator {
 	public void generateForSector(ThemeGenContext context, float allowedUnusedFraction) {
 
 		// Spawn legion_xiv_Elite derelicts
-		addDerelicts(context, "nsp_cassowary_standard", 2, 3, 1, 2, Tags.THEME_RUINS);
-		addDerelicts(context, "nsp_peregrine_standard", 2, 3, 1, 2, Tags.THEME_RUINS);
-		addDerelicts(context, "nsp_galaxy_standard", 0, 1, 1, 1, Tags.THEME_SPECIAL);
+		addDerelicts(context, "nsp_cassowary_standard", 1, 1, 1, 2, Tags.THEME_RUINS);
+		addDerelicts(context, "nsp_peregrine_standard", 1, 1, 1, 2, Tags.THEME_RUINS_MAIN);
+		addDerelicts(context, "nsp_defiant_experimental", 1, 1, 1, 1, Tags.THEME_INTERESTING);
+		addDerelicts(context, "nsp_galaxy_standard", 1, 1, 1, 1, Tags.THEME_REMNANT);
 	}
 
 	protected void addDerelicts(ThemeGenContext context, String variant,

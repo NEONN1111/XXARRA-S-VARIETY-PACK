@@ -9,7 +9,7 @@
   "center": [132, 168],
   "collisionRadius": 221.5,
   "shieldCenter": [0, 0],
-  "shieldRadius": 221.5,
+  "shieldRadius": 241.5,
   "viewOffset": 0,
   "builtInMods": [
     "hbi",

@@ -12,9 +12,12 @@ import com.fs.starfarer.api.impl.campaign.ids.Ranks;
 import com.fs.starfarer.api.impl.campaign.ids.Skills;
 import com.fs.starfarer.api.util.WeightedRandomPicker;
 import lunalib.lunaSettings.LunaSettings;
+import neon.nsp.data.nsp_referenceSheet;
 import neon.nsp.data.plugins.NSPModPlugin;
+import neon.nsp.data.scripts.NSP_permaMerc;
 
 import static neon.nsp.data.ids.NSP_Ranks.POST_DETECTIVE;
+import static neon.nsp.data.scripts.NSP_permaMerc.permaMercKey;
 
 //V: people usually go in ids, by vanilla convention
 public class NSP_People {
@@ -31,6 +34,8 @@ public class NSP_People {
     //For Disco Elysium Mission
     public static String DE_HARRY_DU_BOIS = "nsp_harry_dubois";
     public static String DE_KIM_KITSURAGI = "nsp_kim_kitsuragi";
+
+    public static String IRONLUNG_SIMON = "nsp_brother_simon";
 
     public static PersonAPI getPerson(String id){
         return Global.getSector().getImportantPeople().getPerson(id);
@@ -89,6 +94,26 @@ public class NSP_People {
             threatprocessor.getStats().setSkillLevel("damage_control", 2.0F);
             threatprocessor.setPersonality(Personalities.RECKLESS);
             ip.addPerson(threatprocessor);
+        }
+
+        if (getPerson(IRONLUNG_SIMON) == null) {
+            PersonAPI simon = Global.getFactory().createPerson();
+            simon.getName().setFirst("Brother");
+            simon.getName().setLast("Fischer");
+            simon.setFaction(Factions.INDEPENDENT);
+            simon.setImportance(PersonImportance.HIGH);
+            simon.setRankId(Ranks.POST_SPACER);
+            simon.setGender(FullName.Gender.MALE);
+            simon.setId(IRONLUNG_SIMON);
+            simon.setPortraitSprite("graphics/portraits/characters/brother_simon.png");
+            simon.getStats().setSkillLevel(Skills.COMBAT_ENDURANCE, 2);
+            simon.getStats().setSkillLevel(Skills.POLARIZED_ARMOR, 1);
+            simon.getStats().setSkillLevel(Skills.DAMAGE_CONTROL, 2);
+            simon.getStats().setSkillLevel(Skills.POINT_DEFENSE, 2);
+            simon.getStats().setSkillLevel(NSP_IDs.NSP_ONELASTTRICK, 2);
+            simon.getMemoryWithoutUpdate().set(permaMercKey, 0.20f);
+            simon.getStats().setLevel(4);
+            ip.addPerson(simon);
         }
 
         //Pre create them here so they can be called to before mission is started

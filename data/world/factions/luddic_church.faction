@@ -9,6 +9,7 @@
 						"nsp_tribute":4,
 						"nsp_hialia":3,
 						"nsp_attella":4,
+						"nsp_balaam":1,
                        						
         },
     },
@@ -22,6 +23,7 @@
 			"nsp_tribute",
 			"nsp_attella",
 			"nsp_hialia",
+			"nsp_balaam",
         ],
 	},
 },
