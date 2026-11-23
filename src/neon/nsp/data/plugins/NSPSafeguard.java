@@ -74,6 +74,8 @@ public class NSPSafeguard extends BaseGenericPlugin implements SalvageGenFromSee
         v.setSource(VariantSource.REFIT);
         v.addTag(Tags.TAG_NO_AUTOFIT);
         v.addTag(Tags.TAG_AUTOMATED_NO_PENALTY);
+        v.addTag(Tags.VARIANT_ALWAYS_RECOVERABLE);
+        v.addTag(Tags.TAG_RETAIN_SMODS_ON_RECOVERY);
         member.setVariant(v, false, true);
         fleet.setCommander(person);
         // DONE GENERATING FLAGSHIP
@@ -121,6 +123,9 @@ public class NSPSafeguard extends BaseGenericPlugin implements SalvageGenFromSee
             curr.getVariant().addTag(Tags.VARIANT_UNRESTORABLE);
             curr.getVariant().addTag(Tags.TAG_RETAIN_SMODS_ON_RECOVERY);
             if (curr.isCapital()) {
+                curr.getVariant().addTag(Tags.VARIANT_ALWAYS_RECOVERABLE);
+            }
+            if (curr.isCruiser()) {
                 curr.getVariant().addTag(Tags.VARIANT_ALWAYS_RECOVERABLE);
             }
         }

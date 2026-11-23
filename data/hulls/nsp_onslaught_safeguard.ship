@@ -13,7 +13,7 @@
   "viewOffset": 200,
   "builtInMods": [
     "hbi",
-    "nsp_improvised_automation",
+    "nsp_improvised_automation_sg",
     "fourteenth_safeguard"
   ],
   "builtInWeapons": {

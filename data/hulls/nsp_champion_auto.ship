@@ -14,7 +14,7 @@
   "builtInMods": [
     "high_maintenance",
     "coherer",
-    "NSP_aiswitch"
+    "nsp_improvised_automation_am"
   ],
   "builtInWings": [
     "terminator_wing",

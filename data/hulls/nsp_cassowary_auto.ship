@@ -12,9 +12,8 @@
   "shieldRadius": 331,
   "viewOffset": 0,
   "builtInMods": [
-    "bdeck",
     "heavy_hybrid_integration",
-    "nsp_improvised_automation"
+    "nsp_improvised_automation_am"
   ],
   "weaponSlots": [
     {

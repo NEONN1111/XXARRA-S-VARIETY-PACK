@@ -14,10 +14,20 @@ Default: [True]",,,
 Default: [5]",1,10,
 ,,,,,,,,
 xvp_MK1s_Header,MK.1s Header,Header,Mk.1 Ships changes,,,,,
-xvp_MK1s_hybrid,Mk1 ships - Hybrid Automation,Boolean,true,,"Enables automation changes to Mk1 ships, adding special [Improvised Automation hullmod] which allows them to be crewed or automated.
+# xvp_MK1s_hybrid,Mk1 ships - Hybrid Automation,Boolean,true,,"Enables automation changes to Mk1 ships, adding special [Improvised Automation hullmod] which allows them to be crewed or automated.
 Default: [True]",,,
 xvp_MK1s_AI_LevelMax,Mk1 ships - Hybrid Automation AI cores Max level,Int,5,,"[Improvised Automation] hullmod on MK1 ships limits max officer level AI cores can use. Integrated AI core max level being this number plus one.
 Only in effect if [Improvised Automation] hullmod enabled for MK1 ships
+Default: [5]",1,10,
+,,,,,,,,
+xvp_SG_Header,Safeguard Header,Header,Taskforce Safeguard Ships changes,,,,,
+xvp_SG_AI_LevelMax,Safeguard Ships - Hybrid Automation AI cores Max level,Int,5,,"[Improvised Automation] hullmod on Safeguard ships limits max officer level AI cores can use. Integrated AI core max level being this number plus one.
+Only in effect if [Improvised Automation] hullmod enabled for Safeguard ships
+Default: [5]",1,10,
+,,,,,,,,
+xvp_AM_Header,Automidline Header,Header,Automidline Ships changes,,,,,
+xvp_AM_AI_LevelMax,Automidline Ships - Hybrid Automation AI cores Max level,Int,5,,"[Improvised Automation] hullmod on Automidline ships limits max officer level AI cores can use. Integrated AI core max level being this number plus one.
+Only in effect if [Improvised Automation] hullmod enabled for Automidline ships
 Default: [5]",1,10,
 ,,,,,,,,
 xvp_Crossover_Header,Vanilla Changes Header,Header,Crossover Content Section,,,,,

@@ -13,7 +13,7 @@
   "shieldRadius": 96,
   "viewOffset": 0,
   "builtInMods": [
-    "nsp_improvised_automation",
+    "nsp_improvised_automation_sg",
     "fourteenth_safeguard"
   ],
   "weaponSlots": [
