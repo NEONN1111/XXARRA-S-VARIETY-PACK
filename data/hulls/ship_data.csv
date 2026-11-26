@@ -38,6 +38,8 @@ Harrier,nsp_harrier,Phase Frigate,Midline,flarelauncher_active,5,2000,400,2500,2
 ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 Imperator,nsp_peregrine_lg,Battlecruiser,Lion's Guard,maneuveringjets,24,20000,1200,20000,25000,900,270,,40,20,40,12,12,2500,OMNI,,140,0.25,1.2,,,400,500,300,300,10,30,8,300000,3,15,740,0.25,40,40,,"rare_bp, no_dealer, codex_unlockable",,0.5,2,4,,,,,,,,,
 ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Shaheen (P),nsp_peregrine_p,Battlecruiser,Pirate,maneuveringjets,24,20000,1200,20000,25000,900,250,2,40,20,40,12,12,2500,OMNI,,140,0.25,1.0,,,400,500,300,300,10,30,8,300000,3,15,740,0.25,40,40,,unique_bp,,0.5,2,4,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 Onslaught (PR),nsp_onslaught_domain,Battleship,Low Tech,microburn,28,20000,1750,17000,15000,600,370,,30,10,10,4,4,3300,FRONT,,0,0.4,0.9,,,750,1500,300,400,15,27,7,350000,3,12,720,0.25,40,45,"UNBOARDABLE, HIDE_IN_CODEX, SHIP_WITH_MODULES",restricted,,0.4,2,4,,31,,,,,,,
 Defense Module,nsp_onslaught_domain_noseshield,Defense Module,Low Tech,burndrive,28,9000,1750,17000,15000,600,360,,30,10,10,4,4,400,FRONT,,180,0.4,0.9,,,0,0,300,400,15,27,7,350000,3,12,720,0.25,0,0,"UNBOARDABLE, HIDE_IN_CODEX, MODULE","module_hull_bar_only, always_detaches, module_unselectable",,0.4,2,4,,,,,,,,,
 Legion (PR),nsp_legion_domain,Battlecarrier,Low Tech,microburn,28,18000,1650,12000,12500,500,320,4,30,15,15,6,6,3500,FRONT,,0,0.4,0.9,,,700,1500,300,300,15,20,7,375000,3,12,720,0.25,40,45,"CARRIER, COMBAT, NO_AUTO_ESCORT, UNBOARDABLE, HIDE_IN_CODEX, SHIP_WITH_MODULES",restricted,,0.4,2,4,,32,,,,,,,

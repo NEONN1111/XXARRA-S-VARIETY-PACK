@@ -1,12 +1,13 @@
 {
     "hullFrequency":{
         "hulls":{
-	    "nsp_grox":0.3,
-            "nsp_goblin":0.6,
-            "nsp_konoblin":0.8,
+	    "nsp_grox":2,
+            "nsp_goblin":1,
+            "nsp_konoblin":2,
             "nsp_incursion":3,
             "nsp_incursion_merc":0.5,
-            "nsp_praxidike_mkii":2,
+            "nsp_praxidike_mkii":3,
+			"nsp_peregrine_p":3,
         },
     },
     "knownShips":{
@@ -17,6 +18,7 @@
             "nsp_incursion_merc",
             "nsp_incursion",
             "nsp_praxidike_mkii",
+			"nsp_peregrine_p",
         ],
 	},
 	# listing ships here will make the faction mostly use them even if other hulls become available

@@ -7,18 +7,19 @@
                 "nsp_ajax_elite":1,
                 "guardian_Standard":2,
                 "nsp_iliad_standard":0.8,
-                "nsp_praxidike_mkii_standard":0.7,
-				"nsp_galaxy_standard":2,
+                "nsp_praxidike_mkii_standard":3,
+				"nsp_galaxy_standard":4,
 				"nsp_champion_mkiii_standard":1,
 				"nsp_onslaught_lp_standard":0.5,
 				"nsp_scintillation_standard":1,
 				"nsp_bullshark_standard":2,
-				"nsp_defiant_experimental":1.5,
+				"nsp_defiant_experimental":2,
 				"nsp_marauder_standard":2,
 				"nsp_retribution_lp_standard":2,
 				"nsp_peregrine_lg_standard":3,
 				"nsp_cassowary_dem":0, # probability overridden in persean_league.faction
 				"nsp_peregrine_dem":0, # probability overridden in persean_league.faction
+				"nsp_peregrine_p_standard":2,
 				"nsp_balaam_standard":1,
               
  
@@ -40,7 +41,7 @@
 	},	
 	"freighterLarge":{
 		"nsp_praxidike_standard":0.1,
-		"nsp_praxidike_pd":0.9,
+		"nsp_praxidike_pd":1,
 	},
 "freighterSmall":{
 		
@@ -53,19 +54,19 @@
 		"nsp_grox_standard":0.4,
 	},
     "combatMedium":{
-		"nsp_hammonitor_standard":0.9,
-                "nsp_hammerhead_tt_standard":0.8,
-                "nsp_medusa_lt_standard":0.7,
-                "nsp_eagle_r_standard":0.7,
-		        "nsp_mace_standard":0.8,
+		"nsp_hammonitor_standard":2,
+                "nsp_hammerhead_tt_standard":3,
+                "nsp_medusa_lt_standard":0.1,
+                "nsp_eagle_r_standard":1,
+		        "nsp_mace_standard":2,
                 "nsp_phosphophyllite_standard":0.3,
                 "nsp_explorator_standard":1,
                 "nsp_goblin_standard":1,
                 "nsp_reprieve_standard":1,
-                "nsp_konoblin_standard":0.9,
+                "nsp_konoblin_standard":1,
                 "nsp_hammerhead_pather_standard":0.9,
                 "nsp_elucidation_standard":0.1,
-                "nsp_dominator_pather_standard":0.3,
+                "nsp_dominator_pather_standard":1,
                 "nsp_erebid_ancient":3,
 				"nsp_tribute_standard":5,
 				"nsp_hialia_standard":2,
@@ -73,9 +74,9 @@
 		
            
     },
-    "combatLarge":{"nsp_eagle_r_standard":0.7,
-                   "nsp_reprieve_standard":0.9, 
-                   "nsp_dominator_pather_standard":0.7,
+    "combatLarge":{"nsp_eagle_r_standard":2,
+                   "nsp_reprieve_standard":1, 
+                   "nsp_dominator_pather_standard":1,
                    "nsp_elucidation_standard":0.3,
                    "nsp_eagle_tt_standard":4,
                    "nsp_falcon_tt_standard":4,

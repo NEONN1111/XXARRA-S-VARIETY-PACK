@@ -849,21 +849,81 @@ Eventually, though, the beast does indeed wake from its previously eternal slumb
 ,,,,,,
 nsp_dominatorMK1explore6,DialogOptionSelected,$option == nsp_dominatorMK1continue6,"AddTextSmall ""T H R E A T  D E T E C T E D"" bad","Your bridge crew hardly has time to react to the vessel's sudden awakening, fleet command scrambling to send a command to the Dominator Mk.I to stand down and take formation with the fleet. The ship seems to almost hesitate for a moment, engines and maneuvering thrusters going quiet, before the ancient automation complies with the command. Salvors are hurriedly packed into shuttles and evacuated, tools left behind in the half-repaired hull while there is still time. Flurries of signals are sent between the repaired electromechanical parts, one singular war cry scattered among the entire vessel.",nsp_dominatorMK1continue7:Continue,
 ,,,,,,
-nsp_dominatorMK1explore7,DialogOptionSelected,$option == nsp_dominatorMK1continue7,ShowImageVisual salvor_explore_hull,test test test,nsp_dominatorMK1continue8:Continue,
+nsp_dominatorMK1explore7,DialogOptionSelected,$option == nsp_dominatorMK1continue7,"AddTextSmall ""T H R E A T  D E T E C T E D"" bad
+ShowImageVisual salvor_explore_hull
+","You turn to your tactical officer. They're hunched over Sensors, both of them glowering at the console screen. The furthest reaches of your $shipOrFleet's awareness are pinging a contact cluster, steadily migrating towards your position. The electronic window seethes with the union of software modern and ancient, two crimson words flashing down in compact lines with the wireframe readout.
+
+""Contacts are on intercept,"" says Tactical, eyes still glued to the screen.","nsp_dominatorMK1continue8:""ETA?""",
 ,,,,,,
-nsp_dominatorMK1explore8,DialogOptionSelected,$option == nsp_dominatorMK1continue8,"NSP_ShowShip nsp_enforcermk1_ancient
-NSP_AddShip nsp_enforcermk1_ancient
-AddRemoveCommodity supplies -100 true",test test test,nsp_dominatorMK1continue9:Continue,
+nsp_dominatorMK1explore8,DialogOptionSelected,$option == nsp_dominatorMK1continue8,NSP_ShowShip nsp_enforcermk1_ancient,"""Soon. A day, maybe.""
+
+They turn from the console. ""We'll be cutting it close if you want to look at those Enforcers. Salvage team is still on the Dominator. If we split them up now, we should have enough time to poke around.""","nsp_dominatorMK1continue9:""Do it.""",
 ,,,,,,
 nsp_dominatorMK1explore9,DialogOptionSelected,$option == nsp_dominatorMK1continue9,"AddTextSmall ""T H R E A T  D E T E C T E D"" bad
+ShowImageVisual salvor_explore_hull
 $player.hasThreatDetectionSensorMods = true
 nsp_spawnThreatFleet ""dominator""
 NSPEntityFade
-AddRemoveCommodity supplies -100 true
-NSP_AddShip nsp_enforcermk1_ancient
-SalvageSpecialInteraction",test test test,nsp_dominatorMK1continue10:Continue,
+
+","Your orders are relayed to the salvage team. They're quickly acknowledged, if with a few muted complaints, and they gather to a holes on opposite sides of the ancient Dominator's hull. The two Enforcers are so close that they simply jump out, gliding through the void on controlled zephyrs of RCS.
+
+On your bridge, the largest screens are given over to the POVs of the salvage team. Each show the dark suggestion of an Enforcer blotting out the stars behind them, swelling in size. One is reached before the other, drone searchlights casting their lumens upon the broken vessel. A broken, prehistoric thing. A dinosaur. 
+
+The team locates a particularly large hole, and find their way inside.
+
+They are greeted by familiar, primal automation. Headlights pour over wires and conduits etched into the very hull, burrowed into bulkheads and open panels in the floor. The team set to work exploring the rest. ",nsp_dominatorMK1continue10:Continue,
 ,,,,,,
-nsp_dominatorMK1explore10,DialogOptionSelected,$option == nsp_dominatorMK1continue10,"AddTextSmall ""T E S T  D E T E C T E D"" bad",test test test,100:defaultLeave:Continue,
+nsp_dominatorMK1explore10,DialogOptionSelected,$option == nsp_dominatorMK1continue10,ShowImageVisual salvor_explore_hull,"As they spread out, the second salvage team arrives at the other Enforcer Mk.I. Their entrance proves more difficult; it takes the application of several drones and a modified welding torch of questionable legality to melt their way in.
+
+Once through the breach, they find themselves in the ship's cargo hold. They are again waylaid by another sealed door, this time attempting to brute-force the ship's elder computers to open the way. As they work, several comment on the lack of crude mechanics they'd been expecting.",nsp_dominatorMK1continue11:Continue,
+,,,,,,
+nsp_dominatorMK1explore11,DialogOptionSelected,$option == nsp_dominatorMK1continue11,,"""We've made it to the bridge,"" the leader of first team crackles over the radio. ""Same story, looks like.""
+
+Their camera feed shows automation mangled through it, consoles filled with loose and floating cables. In every respect, it resembles the tired work found upon the Mk.I Dominator, a ""sharpness"" they're still unable to articulate further than a single word.",nsp_dominatorMK1continue12:Continue,
+,,,,,,
+nsp_dominatorMK1explore12,DialogOptionSelected,$option == nsp_dominatorMK1continue12,,"Meanwhile, the second salvage team successfully hacks their way into the rest of the ship. The doors slide upon, flooded with headlights and the brilliant gaze of drones. They're greeted by nothing. Only an empty patch of the venerable hull.
+
+""Don't see anything,"" grunts the salvage lead. They're the first into the hallway, looking both ways before floating out with their kit. ""No electronics. No wires. Floor's basically in one piece.""",nsp_dominatorMK1continue13:Continue,
+,,,,,,
+nsp_dominatorMK1explore13,DialogOptionSelected,$option == nsp_dominatorMK1continue13,,"As they float deeper into the hall, their headlight casts open an open panel. Tiny wires lay within, spreading outward and forward like spiderwebs.
+
+Along the way, more foreign wiring is found, so subtle that many are only found at a second glance. A consensus quickly forms: automation that is much less intrusive, a whisper in the Enforcer's venerable hide.
+
+Halfway down the hall, the salvage lead's camera feed begins to flicker.
+
+""Getting some EM interference,"" they grunt. ""It's like-""
+
+Their feed cuts to static, the roar of white noise filling your bridge. Another feed from the second team turns to fuzz. Then a third. One-by-one, every feed from the second salvage team goes dead. Half your screens nothing but hissing snow.
+
+Your tac officer glances to you. ""What kind of EMI does that?""",nsp_dominatorMK1continue14:Continue,
+,,,,,,
+nsp_dominatorMK1explore14,DialogOptionSelected,$option == nsp_dominatorMK1continue14,,"Activity surges in your bridge. The voice continues to crackle through. After a few more broken words, you realize it's the voice of the salvage lead.
+
+""-tin? We've-""
+
+The lost feeds regain picture, freckled with jaggy spikes of lag. As they come in, it becomes apparent that many of them are on the Enforcer Mk.I's bridge.",nsp_dominatorMK1continue15:Continue,
+,,,,,,
+nsp_dominatorMK1explore15,DialogOptionSelected,$option == nsp_dominatorMK1continue15,"NSP_AddShip nsp_enforcermk1_ancient
+AddRemoveCommodity supplies -113 true","Something alien appears on the feeds, tall and chunky. The salvage team is gathered around it. A pillar of machinery and wires and salvaged computers, as if the strange machinery of the other ancient ships were concentrated to a single point. It is not wholly electronic; archaic mechanisms too oscillate sluggishly within the morass, half-clockwork ticking alongside digital kin.
+
+The salvage lead reports. After their links went dead, they migrated to the bridge in hopes of using Enforcer's own systems to re-establish comms, and instead found...this. All the subtle automation in the ship leads to it, a mechanical cancer that goes from the ceiling to the floor, and down into the deck below it.",nsp_dominatorMK1continue16:Continue,
+,,,,,,
+nsp_dominatorMK1explore16,DialogOptionSelected,$option == nsp_dominatorMK1continue16,"NSP_AddShip nsp_enforcermk1_ancient
+AddRemoveCommodity supplies -86 true","Without warning, it stirs to life.
+
+Systems whir to waking. Static seethes across the thin strips of screen embedded in the jumbled column. More and more activate, playing the discordance of black holes and background radiation. Its mechanisms too, churning in unknown work. ",nsp_dominatorMK1continue17:Continue,
+,,,,,,
+nsp_dominatorMK1explore17,DialogOptionSelected,$option == nsp_dominatorMK1continue17,"AddTextSmall ""T H R E A T  D E T E C T E D"" bad
+AddTextSmall ""T H R E A T  D E T E C T E D"" bad
+AddTextSmall ""T H R E A T  D E T E C T E D"" bad
+AddTextSmall ""T H R E A T  D E T E C T E D"" bad
+SalvageSpecialInteraction","The salvage team watches the activity for several minutes. Floating around it in circles, oozing light into its uneven form. When one of the team set their boots down onto the floor, there is a sudden epiphany. They feel vibrations in the floor itself, coming from the foaming output of this...thing, repeating in consistent rhythm. A pattern. A message.
+
+It is trivial to decode. A sigh filters through the radio.
+
+""Threat detected.""
+
+Both teams set to work, restoring as much as they can in the slim schedule they've been allowed. As they work, the interface of your computers, half-glitched in handshakes with ancient software, still scrolls the warning barks of a war long forgotten.",100:defaultLeave:Continue,
 #END dominator MK1,,,,,,
 ,,,,,,
 "# Deep-space signals quest, pops up with slaught MK1 in fleet after semi-random number of days ??? should only happen if player has mk1 in their fleet and hasn't recovered both other ships.",,,,,,
@@ -1002,7 +1062,7 @@ nsp_phosCommsFirstOpen4,DialogOptionSelected,$option == nsp_phosCommsFirstOpen4,
 nsp_phosCommsOpen,PickGreeting,"$id == nsp_phos score:10000
 $nsp_phosFirst","BeginConversation nsp_phos
 nsp_phosCheckStashedHulls
-FireAll nsp_phosOptions","after first time, no hull is ready. Use rulecmd to check if player has hull in processing, then display needed time.",,
+FireAll nsp_phosOptions",Open a Comm Link.,,
 nsp_phosCommsOpenSafeguard,PickGreeting,"$id == nsp_phos score:10001
 $nsp_safeguardHullHolding
 !$global.nsp_safeguardWaitDays","BeginConversation nsp_phos
