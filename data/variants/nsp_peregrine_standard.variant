@@ -3,7 +3,7 @@
   "hullId": "nsp_peregrine",
   "displayName": "Standard",
   "goalVariant": true,
-  "fluxCapacitors": 32,
+  "fluxCapacitors": 28,
   "fluxVents": 50,
   "quality": 1,
   "permaMods": [],
@@ -13,22 +13,23 @@
   ],
   "weaponGroups": [
     {
-      "autofire": true,
+      "autofire": false,
       "mode": "LINKED",
       "weapons": {
-        "WS0011": "autopulse",
-        "WS0015": "typhoon",
-        "WS0016": "typhoon"
+        "WS0011": "cyclone"
       }
     },
     {
       "autofire": false,
       "mode": "ALTERNATING",
-      "weapons": {}
+      "weapons": {
+        "WS0015": "sabotpod",
+        "WS0016": "sabotpod"
+      }
     },
     {
       "autofire": true,
-      "mode": "ALTERNATING",
+      "mode": "LINKED",
       "weapons": {
         "WS0001": "hephag",
         "WS0002": "hephag"
@@ -46,8 +47,8 @@
       "autofire": true,
       "mode": "LINKED",
       "weapons": {
-        "WS0005": "irautolance",
-        "WS0006": "irautolance"
+        "WS0005": "gravitonbeam",
+        "WS0006": "gravitonbeam"
       }
     },
     {

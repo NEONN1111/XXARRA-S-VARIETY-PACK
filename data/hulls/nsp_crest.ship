@@ -1,0 +1,220 @@
+{
+  "hullName": "Crest",
+  "hullId": "nsp_crest",
+  "hullSize": "FRIGATE",
+  "spriteName": "graphics/ships/nsp_crest.png",
+  "style": "HIGH_TECH",
+  "height": 138,
+  "width": 122,
+  "center": [61, 69],
+  "collisionRadius": 0,
+  "shieldCenter": [0, 0],
+  "shieldRadius": 0,
+  "viewOffset": 0,
+  "builtInMods": [
+    "hiressensors",
+    "surveying_equipment"
+  ],
+  "builtInWeapons": {
+    "WS0013": "nsp_HELIOS"
+  },
+  "weaponSlots": [
+    {
+      "id": "WS0001",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 120,
+      "angle": 17.5,
+      "locations": [44, 18],
+      "renderOrderMod": 100
+    },
+    {
+      "id": "WS0002",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 120,
+      "angle": -17.5,
+      "locations": [44, -18],
+      "renderOrderMod": 100
+    },
+    {
+      "id": "WS0003",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 120,
+      "angle": 45,
+      "locations": [9, 50]
+    },
+    {
+      "id": "WS0004",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 120,
+      "angle": -45,
+      "locations": [9, -50]
+    },
+    {
+      "id": "WS0005",
+      "size": "SMALL",
+      "type": "MISSILE",
+      "mount": "HARDPOINT",
+      "arc": 0,
+      "angle": 0,
+      "locations": [51, 33],
+      "renderOrderMod": -100
+    },
+    {
+      "id": "WS0006",
+      "size": "SMALL",
+      "type": "MISSILE",
+      "mount": "HARDPOINT",
+      "arc": 5,
+      "angle": -0,
+      "locations": [51, -33],
+      "renderOrderMod": -100
+    },
+    {
+      "id": "WS0007",
+      "size": "SMALL",
+      "type": "SYSTEM",
+      "mount": "HARDPOINT",
+      "arc": 0,
+      "angle": 33.5,
+      "locations": [47.5, 49]
+    },
+    {
+      "id": "WS0008",
+      "size": "SMALL",
+      "type": "SYSTEM",
+      "mount": "HARDPOINT",
+      "arc": 0,
+      "angle": -33.5,
+      "locations": [47.5, -49]
+    },
+    {
+      "id": "WS0009",
+      "size": "SMALL",
+      "type": "SYSTEM",
+      "mount": "HARDPOINT",
+      "arc": 0,
+      "angle": -135,
+      "locations": [-23, -50]
+    },
+    {
+      "id": "WS0010",
+      "size": "SMALL",
+      "type": "SYSTEM",
+      "mount": "HARDPOINT",
+      "arc": 0,
+      "angle": 135,
+      "locations": [-23, 50]
+    },
+    {
+      "id": "WS0011",
+      "size": "SMALL",
+      "type": "SYSTEM",
+      "mount": "HARDPOINT",
+      "arc": 0,
+      "angle": 180,
+      "locations": [-66, -33]
+    },
+    {
+      "id": "WS0012",
+      "size": "SMALL",
+      "type": "SYSTEM",
+      "mount": "HARDPOINT",
+      "arc": 0,
+      "angle": -180,
+      "locations": [-66, 33]
+    },
+    {
+      "id": "WS0013",
+      "size": "LARGE",
+      "type": "BUILT_IN",
+      "mount": "HIDDEN",
+      "arc": 50,
+      "angle": 0,
+      "locations": [18, 0],
+      "renderOrderMod": 100
+    }
+  ],
+  "engineSlots": [
+    {
+      "location": [-53, 9],
+      "length": 30,
+      "width": 10,
+      "angle": 180,
+      "contrailSize": 30,
+      "style": "HIGH_TECH"
+    },
+    {
+      "location": [-53, -9],
+      "length": 30,
+      "width": 10,
+      "angle": -180,
+      "contrailSize": 30,
+      "style": "HIGH_TECH"
+    },
+    {
+      "location": [-52, 17.5],
+      "length": 25,
+      "width": 10,
+      "angle": 180,
+      "contrailSize": 30,
+      "style": "HIGH_TECH"
+    },
+    {
+      "location": [-52, -17.5],
+      "length": 25,
+      "width": 10,
+      "angle": -180,
+      "contrailSize": 30,
+      "style": "HIGH_TECH"
+    }
+  ],
+  "bounds": [
+    68, -8,
+    65.5, -20.5,
+    56, -29,
+    56, -37,
+    60.5, -42,
+    53, -42,
+    53, -47,
+    21, -59.5,
+    0.5, -60,
+    -1.5, -52.5,
+    -5, -57,
+    -12.5, -56,
+    -27, -46.5,
+    -23, -42,
+    -30, -38.5,
+    -62.5, -38,
+    -68, -31,
+    -50, -23,
+    -52, -3,
+    -62, 0,
+    -52, 3,
+    -50, 23,
+    -68, 31,
+    -62.5, 38,
+    -30, 38.5,
+    -23, 42,
+    -27, 46.5,
+    -12.5, 56,
+    -5, 57,
+    -1.5, 52.5,
+    0.5, 60,
+    21, 59.5,
+    53, 47,
+    53, 42,
+    60.5, 42,
+    56, 37,
+    56, 29,
+    65.5, 20.5,
+    68, 8
+  ]
+}

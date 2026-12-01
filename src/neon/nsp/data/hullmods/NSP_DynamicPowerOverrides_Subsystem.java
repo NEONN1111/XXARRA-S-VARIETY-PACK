@@ -34,8 +34,8 @@ public class NSP_DynamicPowerOverrides_Subsystem extends MagicSubsystem {
     float WEAPONS_NERF_MAX = 0.5F;
 
     //these in actuality are 2x the value due to effect going up to 2
-    private static final float WEAPON_MALFUNCTION_PROB = 0.07f;
-    private static final float ENGINE_MALFUNCTION_PROB = 0.05f;
+    private static final float WEAPON_MALFUNCTION_PROB = 0.007f;
+    private static final float ENGINE_MALFUNCTION_PROB = 0.005f;
 
     protected Object STATUSKEY1 = new Object();
     protected Object STATUSKEY2 = new Object();
