@@ -16,7 +16,7 @@
       "autofire": true,
       "mode": "LINKED",
       "weapons": {
-        "WS0013": "nsp_HELIOS"
+        "WS0013": "nsp_builtin_phaser"
       }
     },
     {

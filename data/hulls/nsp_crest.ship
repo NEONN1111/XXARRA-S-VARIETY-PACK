@@ -7,16 +7,16 @@
   "height": 138,
   "width": 122,
   "center": [61, 69],
-  "collisionRadius": 0,
-  "shieldCenter": [0, 0],
-  "shieldRadius": 0,
+  "collisionRadius": 96,
+  "shieldCenter": [14, 0],
+  "shieldRadius": 96,
   "viewOffset": 0,
   "builtInMods": [
     "hiressensors",
     "surveying_equipment"
   ],
   "builtInWeapons": {
-    "WS0013": "nsp_HELIOS"
+    "WS0013": "nsp_builtin_phaser"
   },
   "weaponSlots": [
     {
@@ -136,9 +136,9 @@
       "size": "LARGE",
       "type": "BUILT_IN",
       "mount": "HIDDEN",
-      "arc": 50,
+      "arc": 120,
       "angle": 0,
-      "locations": [18, 0],
+      "locations": [61, 0],
       "renderOrderMod": 100
     }
   ],

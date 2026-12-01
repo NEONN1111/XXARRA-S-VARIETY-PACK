@@ -18,11 +18,11 @@
       "autofire": true,
       "mode": "LINKED",
       "weapons": {
-        "WS0015": "nsp_HELIOS",
-        "WS0016": "nsp_HELIOS",
-        "WS0017": "nsp_HELIOS",
-        "WS0018": "nsp_HELIOS",
-        "WS0019": "nsp_HELIOS"
+        "WS0015": "nsp_builtin_phaser",
+        "WS0016": "nsp_builtin_phaser",
+        "WS0017": "nsp_builtin_phaser",
+        "WS0018": "nsp_builtin_phaser",
+        "WS0019": "nsp_builtin_phaser"
       }
     },
     {

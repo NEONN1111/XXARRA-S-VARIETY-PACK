@@ -18,11 +18,11 @@
     "augmentedengines"
   ],
   "builtInWeapons": {
-    "WS0015": "nsp_HELIOS",
-    "WS0016": "nsp_HELIOS",
-    "WS0017": "nsp_HELIOS",
-    "WS0018": "nsp_HELIOS",
-    "WS0019": "nsp_HELIOS"
+    "WS0015": "nsp_builtin_phaser",
+    "WS0016": "nsp_builtin_phaser",
+    "WS0017": "nsp_builtin_phaser",
+    "WS0018": "nsp_builtin_phaser",
+    "WS0019": "nsp_builtin_phaser"
   },
   "weaponSlots": [
     {
@@ -194,7 +194,7 @@
       "mount": "HIDDEN",
       "arc": 70,
       "angle": 88.5,
-      "locations": [93.5, 16]
+      "locations": [96, 25]
     },
     {
       "id": "WS0017",
@@ -203,7 +203,7 @@
       "mount": "HIDDEN",
       "arc": 70,
       "angle": -74.5,
-      "locations": [93.5, -16]
+      "locations": [96, -24]
     },
     {
       "id": "WS0018",
@@ -212,7 +212,7 @@
       "mount": "HIDDEN",
       "arc": 40,
       "angle": -41.5,
-      "locations": [108.5, -5.5]
+      "locations": [119, -14.5]
     },
     {
       "id": "WS0019",
@@ -221,7 +221,7 @@
       "mount": "HIDDEN",
       "arc": 40,
       "angle": 41.5,
-      "locations": [108.5, 5.5]
+      "locations": [119, 14.5]
     },
     {
       "id": "WS0015",
@@ -230,7 +230,7 @@
       "mount": "HIDDEN",
       "arc": 80,
       "angle": 0,
-      "locations": [110, 0]
+      "locations": [124.5, 0]
     }
   ],
   "engineSlots": [
