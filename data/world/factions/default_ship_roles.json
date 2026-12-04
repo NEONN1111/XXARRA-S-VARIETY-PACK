@@ -8,12 +8,12 @@
                 "guardian_Standard":2,
                 "nsp_iliad_standard":0.8,
                 "nsp_praxidike_mkii_standard":3,
-				"nsp_galaxy_standard":4,
+				"nsp_galaxy_standard":5,
 				"nsp_champion_mkiii_standard":1,
 				"nsp_onslaught_lp_standard":0.5,
 				"nsp_scintillation_standard":1,
-				"nsp_bullshark_standard":2,
-				"nsp_defiant_experimental":2,
+				"nsp_bullshark_standard":4,
+				"nsp_defiant_experimental":3,
 				"nsp_marauder_standard":2,
 				"nsp_retribution_lp_standard":2,
 				"nsp_peregrine_lg_standard":3,
@@ -21,6 +21,7 @@
 				"nsp_peregrine_dem":0, # probability overridden in persean_league.faction
 				"nsp_peregrine_p_standard":2,
 				"nsp_balaam_standard":1,
+				"nsp_pinnacle_standard":3,
               
  
 	},
@@ -71,6 +72,7 @@
 				"nsp_tribute_standard":5,
 				"nsp_hialia_standard":2,
 				"nsp_attella_standard":4,
+				"nsp_crest_standard":4,
 		
            
     },
@@ -100,6 +102,7 @@
                    "nsp_phaseguard_standard":0.9,
 				   "nsp_tribute_standard":3,
 				   "nsp_iklwa_ancient":4,
+				   "nsp_crest_standard":4,
     },
 	"carrierMedium":{
 

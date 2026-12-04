@@ -79,6 +79,8 @@ kardakes_feeder,SHIP_SYSTEM,Rapidly and drastically increases range and fire rat
 nsp_temporaljaunt,SHIP_SYSTEM,Ascend into Elysium space on system activation. Temporarily overloads all nearby ships using phase-cloaks or phase-type systems in a radius around the ship.,,,,
 nsp_burst_damper,SHIP_SYSTEM,Briefly engages a defensive damper field.,,,,
 ,,,,,,
+nsp_insyswarp,SHIP_SYSTEM,"Engages the ship's hyperdrive to jump across the battlefield. Can be toggled mid duration, and recalls any fighters to the ship on activation.",,,,
+,,,,,,
 ,,,,,,
 nsp_invictus_xiv,SHIP,"A design dating to the first explosive expansion of the Domain, this gargantuan mass of armor and all-big-guns was the gauntleted fist that smashed all opposition, spreading hegemony by fear and force over all of spacefaring humanity that was worth conquering.
 
@@ -271,7 +273,7 @@ nsp_exponent_invictus,CUSTOM,A heavily damaged invictus.,,,,
 ,,,,,,
 nsp_enforcermk_entitydesc,CUSTOM,An inert derelict ship.,,,,
 ,,,,,,
-nsp_HELIOS,WEAPON,"An enormous composite-beam laser system with near-omnidirectional coverage integrated into the forward hull of the Galaxy-class battlecruiser. Equally capable of engaging enemy ships and acting as a high-powered point defense system.
+nsp_HELIOS,WEAPON,"An enormous composite-beam laser system with near-omnidirectional coverage integrated into the forward hull of the Culmination-class battlecruiser. Equally capable of engaging enemy ships and acting as a high-powered point defense system.
 
 The pride of Altair Exotech R&D's Division 72, the High-Energy Laser Interception and Offense System was conceived as a radical new breed of point defense system for the in-development Galaxy-class battlecruiser. With a proprietary multitargeting emitter ""strip"" and a lasing medium directly pumped by the vessel's main reactor, the initial design brief promised a rare combination of wide-area coverage, pinpoint accuracy, and respectable firepower.
 
@@ -373,6 +375,15 @@ While the vessel saw somewhat limited military adoption, it's versatile suite of
 nsp_marauder,SHIP,"A creation of the infamous Dogar-Kazon Heavy Industry Concern, the Decorum was created as an apparent attempt to see how much corporation could get away with plausible deniability. Though nominally designated as a ""trade ship"", the large weapon mounts and aggressive layout of the ship makes itself obvious to even the most oblivious bureaucrat that the Decorum is a vessel primarily meant for raiding. 
 
 Infamy plagued the ship; even before it began production, its blueprints were stolen by an equally shady corporation, who then attempted to pawn it off to Domain Procurement. The following legal battle resulted in the Decorum's blueprints being leaked to the public, creating an instant favorite among pirates and insurrectionists for its speed and frontal power.",,,,
+nsp_pinnacle,SHIP,"The unquestioned king of independent exploration. Each Pinnacle-class vessel is a mobile nation that the richest explorers and surveyors once used to pry open the distant mysteries of the Milky Way.
+
+Created nearly a century after the success of the Apogee, the Pinnacle was in fact a commission by a coalition of independent exploratory concerns, directly funding the creation of a starship that would centralize all fleet operations of an expedition into a single ship. Every Pinnacle is a custom order; rare even before the Collapse, and almost unicorns in the modern era.
+
+Beyond the logistics upgrades, the Pinnacle-class is also equipped with a highly advanced hyperdrive engine that allows a much higher burn rate than most ships of its size. Altair Exotech's executives were even briefly subjected to repeated subpoenas by the Domain government over its hyperdrive, specifically over allegations of ""illegal use of Inter-Dimensional Fatigue.",,,,
+nsp_crest,SHIP,"A smaller but still fairly independent vessel, the Crest-class was originally created to be a companion vessel for the Apogee. This role went largely unfulfilled; either a expedition led with an Apogee and other specialized ships, or smaller ones led with a Crest.
+
+Also cheekily known as the ""Apowee"", a Crest-class is still a fast, self-sufficient explorer that can hold its own in a fight.",,,,
+,,,,,,
 nsp_scintillation,SHIP,"A remnant of the autonomous AI fleets developed by the Tri-Tachyon Corporation. Illegal under Domain (and Hegemony) law, and an abomination to the Church of Galactic Redemption, the First AI War saw these creations purged from the Sector. So the official histories say. 
 
 During the First AI War, rumors abounded of autonomous ""fleet anchors""; gigantic sapphire citadels overloaded with guns and fighters, rarely found at the center of Tri-Tachyon's dreaded AI fleets. No such ship was ever confirmed to exist, yet over a century later explorers and treasure-hunters alike have occasionally reported a behemoth among the Persean Sector's worst-kept-secret. 

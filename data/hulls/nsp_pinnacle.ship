@@ -15,7 +15,7 @@
     "hiressensors",
     "repair_gantry",
     "surveying_equipment",
-    "augmentedengines"
+    "nsp_hyperdrive"
   ],
   "builtInWeapons": {
     "WS0015": "nsp_builtin_phaser",

@@ -13,10 +13,11 @@
   "viewOffset": 0,
   "builtInMods": [
     "hiressensors",
-    "surveying_equipment"
+    "surveying_equipment",
+    "nsp_hyperdrive"
   ],
   "builtInWeapons": {
-    "WS0013": "nsp_builtin_phaser"
+    "WS0013": "nsp_builtin_phaser4"
   },
   "weaponSlots": [
     {
@@ -60,7 +61,7 @@
     {
       "id": "WS0005",
       "size": "SMALL",
-      "type": "MISSILE",
+      "type": "UNIVERSAL",
       "mount": "HARDPOINT",
       "arc": 0,
       "angle": 0,
@@ -70,7 +71,7 @@
     {
       "id": "WS0006",
       "size": "SMALL",
-      "type": "MISSILE",
+      "type": "UNIVERSAL",
       "mount": "HARDPOINT",
       "arc": 5,
       "angle": -0,

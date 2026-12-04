@@ -6,6 +6,7 @@
             "nsp_mace":0.3,
             "nsp_goblin":0.9,
             "nsp_pitbull":0.5,
+			"nsp_crest":3,
         },
     },
     "knownShips":{
@@ -15,6 +16,7 @@
             "nsp_mace",
             "nsp_goblin",
             "nsp_pitbull",
+			"nsp_crest",
         ],
 	},
 },
