@@ -22,19 +22,19 @@ Plasma Torpedo Launcher,nsp_plasmatorp,3,,9000,700,,1500,,75,20,30,4,0.13,4,FRAG
 Light Plasma Torpedo (Fighter),nsp_plasmatorp_fighter,3,,7500,600,,750,,75,30,99999,1,,,FRAGMENTATION,750,,0.1,1,1,0.1,0,0,0,0,,1000,1000,15,250,,,"SYSTEM, STRIKE, USE_VS_FRIGATES, DO_NOT_AIM","missile8, strike3, show_in_codex",,,,Guided Torpedo (Fighter),Extremely Fast,Excellent,,,Each projectile has a %s chance to deal a %s.,50% | random damage type,,,TRUE,23.6
 ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 #GALAXY,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-HELIOS Array,nsp_HELIOS,,,100000,800,650,,,,256,99999,,,,ENERGY,,350,0.6,0.2,,,,,,,1000000,,,,,,,"SYSTEM,SHOW_IN_CODEX,PD,PD_ALSO",codex_unlockable,HELIOS_only,,,General,,,,,Will target missiles and fighters if no other targets are in range.,,,,,
+HELIOS Array,nsp_HELIOS,,,100000,800,800,,,,256,99999,,,,ENERGY,,350,0.6,0.2,2,4,,,,,1000000,,,,,,,"SYSTEM,SHOW_IN_CODEX,PD,PD_ALSO",codex_unlockable,HELIOS_only,,,General,,,,,Will target missiles and fighters if no other targets are in range.,,,,,
 ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 #MERIDIAN,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-Variable-Phase Particle Cannon,nsp_vppc,,,100000,1400,,250,,0,15,99999,20,2,5,ENERGY,200,,0,0.2,1,,0,10,2,5,,1000,,,,,,"SYSTEM,SHOW_IN_CODEX",,PPC_only,,,General,,,,,Each projectile has a %s chance to deal a %s.,50% | random damage type,,,,
+Variable-Phase Particle Cannon,nsp_vppc,,,100000,1200,,250,,0,15,99999,20,2,5,ENERGY,200,,0,0.2,1,,0,10,2,5,,1000,,,,,,"SYSTEM,SHOW_IN_CODEX",,PPC_only,,,General,,,,,Each projectile has a %s chance to deal a %s.,50% | random damage type,,,,
 ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 #STAR TREK,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-Phased Particle Cannon,nsp_modular_phaser,,,12000,900,400,,,,256,25,,,,ENERGY,,400,0.6,0.2,,,,,,,1000000,,,,,,,"SHOW_IN_CODEX,PD,PD_ALSO","codex_unlockable, ind",,,,General,,,,,Will target missiles and fighters if no other targets are in range.,,,,,
+Phased Particle Cannon,nsp_modular_phaser,,,12000,900,700,,,,256,24,,,,ENERGY,,400,0.6,0.2,3,4,,,,,1000000,,,,,,,"SHOW_IN_CODEX,PD,PD_ALSO","codex_unlockable, ind",,,,General,,,,,Will target missiles and fighters if no other targets are in range.,,,,,
 ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-Integrated Particle Cannon (Capital),nsp_builtin_phaser,,,12000,800,600,,,,200,999,,,,ENERGY,,400,0.6,0.2,,,,,,,1000000,,,,,,,"SYSTEM,SHOW_IN_CODEX,PD,PD_ALSO",codex_unlockable,,,,General,,,,,Will target missiles and fighters if no other targets are in range.,,,,,
-Integrated Particle Cannon (Cruiser),nsp_builtin_phaser2,,,12000,800,500,,,,200,999,,,,ENERGY,,300,0.6,0.2,,,,,,,1000000,,,,,,,"SYSTEM,SHOW_IN_CODEX,PD,PD_ALSO",codex_unlockable,,,,General,,,,,Will target missiles and fighters if no other targets are in range.,,,,,
-Integrated Particle Cannon (Destroyer),nsp_builtin_phaser3,,,12000,800,400,,,,200,999,,,,ENERGY,,250,0.6,0.2,,,,,,,1000000,,,,,,,"SYSTEM,SHOW_IN_CODEX,PD,PD_ALSO",codex_unlockable,,,,General,,,,,Will target missiles and fighters if no other targets are in range.,,,,,
-Integrated Particle Cannon (Frigate),nsp_builtin_phaser4,,,12000,700,300,,,,200,999,,,,ENERGY,,80,0.6,0.2,,,,,,,1000000,,,,,,,"SYSTEM,SHOW_IN_CODEX,PD,PD_ALSO",codex_unlockable,,,,General,,,,,Will target missiles and fighters if no other targets are in range.,,,,,
-Integrated Particle Cannon (FIghter),nsp_builtin_phaser5,,,12000,400,600,,,0,200,999,,,,ENERGY,,80,0.6,0.2,1,6,,,,,1000000,,,,,,,"SYSTEM,SHOW_IN_CODEX,PD,PD_ALSO","energy14, beam10, codex_unlockable",,,,General,,,,,,,,,,20
+Integrated Particle Cannon (I),nsp_builtin_phaser,,,12000,800,700,,,,200,999,,,,ENERGY,,400,0.6,0.2,1,2,,,,,1000000,,,,,,,"SYSTEM,SHOW_IN_CODEX,PD,PD_ALSO",codex_unlockable,,,,General,,,,,Will target missiles and fighters if no other targets are in range.,,,,,
+Integrated Particle Cannon (II),nsp_builtin_phaser2,,,12000,800,600,,,,200,999,,,,ENERGY,,300,0.6,0.2,1,2,,,,,1000000,,,,,,,"SYSTEM,SHOW_IN_CODEX,PD,PD_ALSO",codex_unlockable,,,,General,,,,,Will target missiles and fighters if no other targets are in range.,,,,,
+Integrated Particle Cannon (III),nsp_builtin_phaser3,,,12000,800,500,,,,200,999,,,,ENERGY,,250,0.6,0.2,1,2,,,,,1000000,,,,,,,"SYSTEM,SHOW_IN_CODEX,PD,PD_ALSO",codex_unlockable,,,,General,,,,,Will target missiles and fighters if no other targets are in range.,,,,,
+Integrated Particle Cannon (IIII),nsp_builtin_phaser4,,,12000,700,400,,,,200,999,,,,ENERGY,,80,0.6,0.2,1,1,,,,,1000000,,,,,,,"SYSTEM,SHOW_IN_CODEX,PD,PD_ALSO",codex_unlockable,,,,General,,,,,Will target missiles and fighters if no other targets are in range.,,,,,
+Integrated Particle Cannon (FIghter),nsp_builtin_phaser5,,,12000,650,600,,,0,200,999,,,,ENERGY,,10,0.6,0.2,1,4,,,,,1000000,,,,,,,"SYSTEM,SHOW_IN_CODEX,PD,PD_ALSO","energy14, beam10, codex_unlockable",,,,General,,,,,,,,,,20
 ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 #THREAT,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 Borer ,nsp_threatbore,0,,3000,900,,250,,200,5,16,,,,HIGH_EXPLOSIVE,250,,,3,3,0.5,0,10,5,10,,500,,,400,,,,"he18, threat, no_sell, restricted, no_dealer",,Threat,,Anti Armor,,,,,,,,,,8

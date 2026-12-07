@@ -3,7 +3,7 @@
   "hullId": "nsp_pinnacle",
   "displayName": "Exploration",
   "goalVariant": true,
-  "fluxCapacitors": 30,
+  "fluxCapacitors": 35,
   "fluxVents": 50,
   "quality": 1,
   "permaMods": [],

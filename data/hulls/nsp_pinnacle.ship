@@ -17,6 +17,9 @@
     "surveying_equipment",
     "nsp_hyperdrive"
   ],
+  "builtInWings": [
+    "nsp_deltaflyer_wing"
+  ],
   "builtInWeapons": {
     "WS0015": "nsp_builtin_phaser",
     "WS0016": "nsp_builtin_phaser",

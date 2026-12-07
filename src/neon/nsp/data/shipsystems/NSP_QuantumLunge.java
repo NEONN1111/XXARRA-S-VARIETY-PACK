@@ -385,7 +385,7 @@ public class NSP_QuantumLunge extends BaseShipSystemScript {
             for (int i = 0; i < ExpNum; i++) {
                 Vector2f ExpPos = new Vector2f(StartPos.x + (DistPerExp * expDir.x * i), StartPos.y + (DistPerExp * expDir.y * i));
                 List<CombatEntityAPI> entitiesMain = CombatUtils.getEntitiesWithinRange(ExpPos, 10f);
-                Global.getSoundPlayer().playSound("nsp_insyswarp_end", 1, 0.5f, ExpPos, new Vector2f(0, 0));
+                Global.getSoundPlayer().playSound("nsp_insyswarp_end", 1, 0.2f, ExpPos, new Vector2f(0, 0));
 
                 for (CombatEntityAPI EmpTarget : entitiesMain) {
 

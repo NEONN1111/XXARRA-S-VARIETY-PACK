@@ -142,11 +142,11 @@
 	],
 	"nsp_insyswarp":
 	[
-		{"file":"sounds/shipsystems/nsp_insyswarp_activate.ogg","pitch":1,"volume":1},
+		{"file":"sounds/shipsystems/nsp_insyswarp_activate.ogg","pitch":1,"volume":0.6},
 	],
 	"nsp_insyswarp_end":
 	[
-		{"file":"sounds/shipsystems/nsp_insyswarp_end.ogg","pitch":1,"volume":1},
+		{"file":"sounds/shipsystems/nsp_insyswarp_end.ogg","pitch":1,"volume":0.6},
 	],
 			
 	

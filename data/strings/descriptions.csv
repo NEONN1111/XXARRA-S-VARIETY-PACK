@@ -79,7 +79,7 @@ kardakes_feeder,SHIP_SYSTEM,Rapidly and drastically increases range and fire rat
 nsp_temporaljaunt,SHIP_SYSTEM,Ascend into Elysium space on system activation. Temporarily overloads all nearby ships using phase-cloaks or phase-type systems in a radius around the ship.,,,,
 nsp_burst_damper,SHIP_SYSTEM,Briefly engages a defensive damper field.,,,,
 ,,,,,,
-nsp_insyswarp,SHIP_SYSTEM,"Engages the ship's hyperdrive to jump across the battlefield. Can be toggled mid duration, and recalls any fighters to the ship on activation.",,,,
+nsp_insyswarp,SHIP_SYSTEM,"Engages the ship's hyperdrive to jump across the battlefield. Can be toggled mid duration, and recalls any fighters deployed by the ship on activation.",,,,
 ,,,,,,
 ,,,,,,
 nsp_invictus_xiv,SHIP,"A design dating to the first explosive expansion of the Domain, this gargantuan mass of armor and all-big-guns was the gauntleted fist that smashed all opposition, spreading hegemony by fear and force over all of spacefaring humanity that was worth conquering.
@@ -282,11 +282,20 @@ nsp_graviton_lance,WEAPON,"An upscaled version of the Graviton Beam developed by
 nsp_plasmatorp,WEAPON,"Originally meant as the main weapon for small missile boats, the Plasma Torpedo Launcher found wild success in Domain naval deployments. For a time, it was standard even on capital ships, famed for its ability to often punch through shields and even armor due to the rapid oscillation of its magnetically-bound plasma projectiles. Also often called ""photon"" torpedoes due to the immense light & heat given off by the torpedoes en route to their target. 
 ",,,,
 nsp_modular_phaser,WEAPON,"A large, general-use energy weapon, the Particle Cannon draws from its great batteries to spew forth a concentrated beam of nearly every particle known to the Standard Model. Normally built into the ship itself because of its immense energy requirements, later iterations produced a PC that was modular and just as lethal.",,,,
+,,,,,,
+nsp_builtin_phaser,WEAPON,"A large, general-use energy weapon, the Particle Cannon draws from its great batteries to spew forth a concentrated beam of nearly every particle known to the Standard Model. Normally built into the ship itself because of its immense energy requirements, later iterations produced a PC that was modular and just as lethal. This variant is directly integrated into the ship's hull.",,,,
+nsp_builtin_phaser2,WEAPON,"A large, general-use energy weapon, the Particle Cannon draws from its great batteries to spew forth a concentrated beam of nearly every particle known to the Standard Model. Normally built into the ship itself because of its immense energy requirements, later iterations produced a PC that was modular and just as lethal. This variant is directly integrated into the ship's hull.",,,,
+nsp_builtin_phaser3,WEAPON,"A large, general-use energy weapon, the Particle Cannon draws from its great batteries to spew forth a concentrated beam of nearly every particle known to the Standard Model. Normally built into the ship itself because of its immense energy requirements, later iterations produced a PC that was modular and just as lethal. This variant is directly integrated into the ship's hull.",,,,
+nsp_builtin_phaser4,WEAPON,"A large, general-use energy weapon, the Particle Cannon draws from its great batteries to spew forth a concentrated beam of nearly every particle known to the Standard Model. Normally built into the ship itself because of its immense energy requirements, later iterations produced a PC that was modular and just as lethal. This variant is directly integrated into the ship's hull.",,,,
+nsp_builtin_phaser5,WEAPON,"A large, general-use energy weapon, the Particle Cannon draws from its great batteries to spew forth a concentrated beam of nearly every particle known to the Standard Model. Normally built into the ship itself because of its immense energy requirements, later iterations produced a PC that was modular and just as lethal. This variant is directly integrated into the ship's hull.",,,,
+,,,,,,
+,,,,,,
 nsp_manongel,WEAPON,"Designated as a LORADI (Long Range Disruptor) by the Persean Navarchy, the Mangonel is a weapon system designed for the chipping away of enemy capability. Armed with a complex copper-holmium warhead, every Mangonel is a miniature solar flare in a can, capable of effectively disabling even capital ships upon a hit. 
 
 Even while still en route and undetonated, a Magonel missile puts out so much passive EMI that many PD systems have trouble accurately tracking it, giving it a surprisingly decent ability to sneak past PD screens.",,,,
 ,,,,,,
 nsp_valor,SHIP,"The Valor by Altair Exotech is fast, deadly, and can take a surprising amount of punishment for a fighter with its relatively strong omni-shields. Armed with three IR Pulse Lasers, the Valor can even run escort and PD duty in a pinch, though its logistical cost and crew requirements leave it often playing a secondary role to cheaper fighters. ",,,,
+nsp_deltaflyer,SHIP,"The Valiant-class shuttle was specially designed to assist in remote survey missions and the defense of it's mothership, the Pinnacle-class.",,,,
 ,,,,,,
 nsp_inthrictus,SHIP,"Closest match found to archive entry for ""Hathoda""-class orbital siege platform, 50.001% confidence.
 
@@ -383,6 +392,9 @@ Beyond the logistics upgrades, the Pinnacle-class is also equipped with a highly
 nsp_crest,SHIP,"A smaller but still fairly independent vessel, the Crest-class was originally created to be a companion vessel for the Apogee. This role went largely unfulfilled; either a expedition led with an Apogee and other specialized ships, or smaller ones led with a Crest.
 
 Also cheekily known as the ""Apowee"", a Crest-class is still a fast, self-sufficient explorer that can hold its own in a fight.",,,,
+nsp_summit,SHIP,"The Everest-class was Altair Exotech's first foray into long-range vessels built for ""assertive exploration"". Originally designed as a blatant attempt to sell to the Domain Explorarium, Altair Exotech was politely rebuffed, leaving them to sell the hardy ship on the open market. The Everest quickly became a favorite of captains on the fringe, who found the ship's durability and respectable firepower more than sufficient most conceivable threats.
+
+As the story goes, the Everest-class also led to the naming tradition of later Altair explorer-ships, when the CEO demanded a ship class named something even higher than Old Earth's highest mountain.",,,,
 ,,,,,,
 nsp_scintillation,SHIP,"A remnant of the autonomous AI fleets developed by the Tri-Tachyon Corporation. Illegal under Domain (and Hegemony) law, and an abomination to the Church of Galactic Redemption, the First AI War saw these creations purged from the Sector. So the official histories say. 
 

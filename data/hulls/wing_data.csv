@@ -4,3 +4,4 @@ nsp_saros,nsp_saros_standard,"fighter, low, fighter5, auto_fighter, no_sell, res
 ,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 nsp_valor_wing,nsp_valor_Fighter,"fighter4, fighter, high, rare_bp, hist2t, merc",3,0.25,8,20,V,4000,500,600,3,FIGHTER,Fighter,20,14000,,,,,,,,,,,,,14
 nsp_valor_wing_Bomber,nsp_valor_Bomber,"fighter4, fighter, high, rare_bp, hist2t, merc",3,0.25,8,20,V,4000,700,600,2,FIGHTER,Fighter-Bomber,25,18000,,,,,,,,,,,,,14
+nsp_deltaflyer_wing,nsp_deltaflyer_stanard,"fighter4, fighter, high, hist2t, no_drop, no_sell, no_dealer",,,4,999,V,6000,500,600,3,FIGHTER,Fighter,15,14000,,,,,,,,,,,,,14

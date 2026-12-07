@@ -1,0 +1,30 @@
+{
+  "variantId": "nsp_deltaflyer_stanard",
+  "hullId": "nsp_deltaflyer",
+  "displayName": "Standard",
+  "goalVariant": true,
+  "fluxCapacitors": 5,
+  "fluxVents": 5,
+  "quality": 1,
+  "permaMods": [],
+  "hullMods": [],
+  "weaponGroups": [
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS0001": "nsp_builtin_phaser5"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS0003": "irpulse_fighter",
+        "WS0004": "irpulse_fighter"
+      }
+    }
+  ],
+  "modules": [],
+  "wings": []
+}
