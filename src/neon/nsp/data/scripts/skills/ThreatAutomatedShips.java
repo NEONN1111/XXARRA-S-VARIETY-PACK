@@ -35,7 +35,7 @@ public class ThreatAutomatedShips {
             if (member.isMothballed()) continue;
 
             if (isThreatAutomatedShip(member)) {
-                float dpCost = member.getHullSpec().getFleetPoints();
+                float dpCost = member.getDeploymentPointsCost();
                 float multiplier = getAICoreMultiplier(member);
                 total += dpCost * multiplier;
             }
