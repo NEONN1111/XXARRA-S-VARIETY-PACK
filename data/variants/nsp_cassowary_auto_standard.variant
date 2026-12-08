@@ -15,9 +15,10 @@
       "autofire": true,
       "mode": "LINKED",
       "weapons": {
-        "WS0001": "nsp_graviton_lance",
-        "WS0002": "nsp_graviton_lance",
-        "WS0008": "tachyonlance"
+        "WS0003": "mjolnir",
+        "WS0004": "mjolnir",
+        "WS0017": "mjolnir",
+        "WS0018": "mjolnir"
       }
     },
     {
@@ -25,6 +26,7 @@
       "mode": "LINKED",
       "weapons": {
         "WS0007": "dragonpod",
+        "WS0008": "hydra",
         "WS0012": "dragonpod"
       }
     },
@@ -41,18 +43,17 @@
     {
       "autofire": true,
       "mode": "LINKED",
-      "weapons": {}
+      "weapons": {
+        "WS0001": "nsp_graviton_lance",
+        "WS0002": "nsp_graviton_lance"
+      }
     },
     {
       "autofire": true,
       "mode": "LINKED",
       "weapons": {
-        "WS0003": "guardian",
-        "WS0004": "guardian",
         "WS0013": "vulcan",
         "WS0014": "vulcan",
-        "WS0017": "devastator",
-        "WS0018": "devastator",
         "WS0019": "guardian",
         "WS0020": "flak",
         "WS0021": "pdburst",

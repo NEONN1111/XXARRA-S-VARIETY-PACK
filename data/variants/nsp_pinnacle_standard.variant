@@ -1,7 +1,7 @@
 {
   "variantId": "nsp_pinnacle_standard",
   "hullId": "nsp_pinnacle",
-  "displayName": "Exploration",
+  "displayName": "Standard",
   "goalVariant": true,
   "fluxCapacitors": 35,
   "fluxVents": 50,

@@ -44,6 +44,7 @@
 
         "fleet_name":"Experimental Battle-Fleet",
         "fleet_faction": "persean_league",
+		"fleet_memory_flags": ["$noRepImpact"],
         "fleet_flagship_variant":"nsp_cassowary_auto_standard",
 		"fleet_preset_ships": { 
             "nsp_champion_auto_standard":2,
