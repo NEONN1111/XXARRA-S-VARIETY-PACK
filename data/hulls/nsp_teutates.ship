@@ -24,14 +24,6 @@
     "eccm"
   ],
   "builtInWings": [
-    "nsp_derelictfighter",
-    "nsp_derelictfighter",
-    "nsp_derelictfighter",
-    "nsp_derelictfighter",
-    "nsp_gun_platform",
-    "nsp_gun_platform",
-    "nsp_derelictbomber",
-    "nsp_derelictbomber"
   ],
   "builtInWeapons": {
     "ADJ1": "nsp_tyrfing",

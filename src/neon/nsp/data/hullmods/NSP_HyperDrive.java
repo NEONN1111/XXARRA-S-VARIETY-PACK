@@ -13,7 +13,7 @@ import com.fs.starfarer.api.util.Misc;
 
 import java.awt.*;
 
-public class NSP_HyperDrive extends BaseHullMod implements HullModFleetEffect {
+public class NSP_HyperDrive extends BaseHullMod {
 
     int BURN_BONUS = 2;
     String MOD_ID = "nsp_hyperdrive";
@@ -36,6 +36,10 @@ public class NSP_HyperDrive extends BaseHullMod implements HullModFleetEffect {
     public void advanceInCampaign(FleetMemberAPI member, float amount) {
         super.advanceInCampaign(member, amount);
 
+        if(Global.getSector() == null || Global.getSector().getPlayerFleet() == null){
+            return;
+        }
+
         if(Global.getSector().getPlayerFleet().isInHyperspace()) { //check that fleet is in hyperspace
             member.getStats().getMaxBurnLevel().modifyFlat(MOD_ID, BURN_BONUS);
         }
@@ -45,13 +49,12 @@ public class NSP_HyperDrive extends BaseHullMod implements HullModFleetEffect {
 
     }
 
-    @Override
     //And this is with fixed crashing but will constantly apply/unapply effect
     // (functionally same, but with not reflect in refit and sometimes in burn ui)
     // because it for some reason iterates over all fleets
     //I think first approach is more preferable, even if it
     //todo if first approach chosen may remove HullModFleetEffect and associated methods
-    public void advanceInCampaign(CampaignFleetAPI fleet) {
+//    public void advanceInCampaign(CampaignFleetAPI fleet) {
 //        if(!fleet.isInHyperspace()) { //check that fleet is in hyperspace
 //            //ideally some way to remove unmodify from everyframe but idk what logic to use
 //            for (FleetMemberAPI member : fleet.getMembersWithFightersCopy()) {
@@ -66,20 +69,7 @@ public class NSP_HyperDrive extends BaseHullMod implements HullModFleetEffect {
 //                member.getStats().getMaxBurnLevel().modifyFlat(MOD_ID, BURN_BONUS); //that will modify burn of ships with this hullmod only
 //            }
 //        }
-    }
+//    }
 
-    @Override
-    public boolean withAdvanceInCampaign() {
-        return false; //make sure this is true
-    }
 
-    @Override
-    public boolean withOnFleetSync() {
-        return false;
-    }
-
-    @Override
-    public void onFleetSync(CampaignFleetAPI fleet) {
-
-    }
 }

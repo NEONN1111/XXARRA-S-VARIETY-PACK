@@ -54,13 +54,5 @@
   ],
   "modules": [],
   "wings": [
-    "nsp_derelictbomber",
-    "nsp_derelictbomber",
-    "nsp_derelictfighter",
-    "nsp_derelictfighter",
-    "nsp_derelictfighter",
-    "nsp_gun_platform",
-    "nsp_gun_platform2",
-    "nsp_gun_platform3"
   ]
 }
