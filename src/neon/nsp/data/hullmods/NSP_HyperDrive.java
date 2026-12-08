@@ -36,10 +36,6 @@ public class NSP_HyperDrive extends BaseHullMod implements HullModFleetEffect {
     public void advanceInCampaign(FleetMemberAPI member, float amount) {
         super.advanceInCampaign(member, amount);
 
-        if(Global.getSector() == null || Global.getSector().getPlayerFleet() == null){
-            return;
-        }
-
         if(Global.getSector().getPlayerFleet().isInHyperspace()) { //check that fleet is in hyperspace
             member.getStats().getMaxBurnLevel().modifyFlat(MOD_ID, BURN_BONUS);
         }
