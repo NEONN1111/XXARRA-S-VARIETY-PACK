@@ -11,7 +11,8 @@
     "armoredweapons",
     "blast_doors",
     "surveying_equipment",
-    "targetingunit"
+    "targetingunit",
+    "magazines"
   ],
   "weaponGroups": [
     {

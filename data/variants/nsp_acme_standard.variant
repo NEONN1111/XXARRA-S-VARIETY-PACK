@@ -3,7 +3,7 @@
   "hullId": "nsp_acme",
   "displayName": "Standard",
   "goalVariant": true,
-  "fluxCapacitors": 11,
+  "fluxCapacitors": 16,
   "fluxVents": 30,
   "quality": 1,
   "permaMods": [],

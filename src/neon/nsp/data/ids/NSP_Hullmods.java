@@ -7,10 +7,6 @@ public class NSP_Hullmods {
     //X: unused crabshack thing
     public static final WeightedRandomPicker<String> meatsoundlist = new WeightedRandomPicker<>();
 
-    //old style of ai switch, will be unused
-    public static final String NSP_AISWITCHAUTOMATED = "NSP_aiswitch_auto";
-    public static final String NSP_AISWITCHMANUAL = "NSP_aiswitch_manual";
-
     //mk.1 style
     public static final String NSP_IMPROVISED_AUTO = "nsp_improvised_auto";
     public static final String NSP_IMPROVISED_MANUAL = "nsp_improvised_manual";
