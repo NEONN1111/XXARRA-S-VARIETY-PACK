@@ -1,0 +1,29 @@
+{
+  "variantId": "nsp_blossom_standard",
+  "hullId": "nsp_blossom",
+  "displayName": "Standard",
+  "goalVariant": true,
+  "fluxCapacitors": 9,
+  "fluxVents": 10,
+  "quality": 1,
+  "permaMods": [],
+  "hullMods": [
+    "blast_doors",
+    "armoredweapons",
+    "reinforcedhull"
+  ],
+  "weaponGroups": [
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS0001": "pdlaser",
+        "WS0002": "pdlaser",
+        "WS0003": "pdlaser",
+        "WS0004": "nsp_builtin_phaser"
+      }
+    }
+  ],
+  "modules": [],
+  "wings": []
+}

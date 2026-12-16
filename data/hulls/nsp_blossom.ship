@@ -1,0 +1,144 @@
+{
+  "hullName": "Blossom",
+  "hullId": "nsp_blossom",
+  "hullSize": "FRIGATE",
+  "spriteName": "graphics/ships/nsp_blossom.png",
+  "style": "HIGH_TECH",
+  "height": 173,
+  "width": 93,
+  "center": [46, 107],
+  "collisionRadius": 100.5,
+  "shieldCenter": [-6, 0],
+  "shieldRadius": 101,
+  "viewOffset": 0,
+  "builtInMods": [
+    "surveying_equipment",
+    "solar_shielding",
+    "nsp_hyperdrive",
+    "hiressensors"
+  ],
+  "builtInWeapons": {
+    "WS0004": "nsp_builtin_phaser"
+  },
+  "weaponSlots": [
+    {
+      "id": "WS0001",
+      "size": "SMALL",
+      "type": "UNIVERSAL",
+      "mount": "TURRET",
+      "arc": 200,
+      "angle": 90,
+      "locations": [4, 30]
+    },
+    {
+      "id": "WS0002",
+      "size": "SMALL",
+      "type": "UNIVERSAL",
+      "mount": "TURRET",
+      "arc": 200,
+      "angle": -90,
+      "locations": [4, -30]
+    },
+    {
+      "id": "WS0003",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 120,
+      "angle": 180,
+      "locations": [-43, 0]
+    },
+    {
+      "id": "WS0004",
+      "size": "LARGE",
+      "type": "BUILT_IN",
+      "mount": "HIDDEN",
+      "arc": 300,
+      "angle": 0,
+      "locations": [37.5, 0]
+    }
+  ],
+  "engineSlots": [
+    {
+      "location": [-28, 17],
+      "length": 15,
+      "width": 3,
+      "angle": 180,
+      "contrailSize": 30,
+      "style": "HIGH_TECH"
+    },
+    {
+      "location": [-28, -17],
+      "length": 15,
+      "width": 3,
+      "angle": -180,
+      "contrailSize": 30,
+      "style": "HIGH_TECH"
+    },
+    {
+      "location": [-28, 14],
+      "length": 15,
+      "width": 3,
+      "angle": 180,
+      "contrailSize": 30,
+      "style": "HIGH_TECH"
+    },
+    {
+      "location": [-28, -14],
+      "length": 15,
+      "width": 3,
+      "angle": -180,
+      "contrailSize": 30,
+      "style": "HIGH_TECH"
+    },
+    {
+      "location": [-28, 11],
+      "length": 15,
+      "width": 3,
+      "angle": 180,
+      "contrailSize": 30,
+      "style": "HIGH_TECH"
+    },
+    {
+      "location": [-28, -11],
+      "length": 15,
+      "width": 3,
+      "angle": -180,
+      "contrailSize": 30,
+      "style": "HIGH_TECH"
+    }
+  ],
+  "bounds": [
+    63, -8.5,
+    54.5, -20.5,
+    41, -28,
+    29, -27.5,
+    29, -30,
+    37, -36.5,
+    29, -43,
+    -43.5, -40.5,
+    -51, -37,
+    -51, -32.5,
+    -44, -30,
+    -16, -31,
+    -16, -27,
+    -25.5, -26.5,
+    -32.5, -9.5,
+    -97, 0,
+    -32.5, 9.5,
+    -25.5, 26.5,
+    -16, 27,
+    -16, 31,
+    -44, 30,
+    -51, 32.5,
+    -51, 37,
+    -43.5, 40.5,
+    29, 43,
+    37, 36.5,
+    29, 30,
+    29, 27.5,
+    41, 28,
+    54.5, 20.5,
+    63, 8.5
+  ]
+}
