@@ -40,7 +40,7 @@
 		],
 	},
 	"knownShips":{
-		"tags":["hightech_bp"],
+		"tags":[],
 		"hulls":[
 			"ox",
 			"crig",
@@ -59,15 +59,14 @@
 			"nebula",
 			"starliner",
 
-			"astral",
-			"odyssey",
-
 			"nsp_galaxy",
 			"nsp_pinnacle",
 			"nsp_defiant",
 			"nsp_acme",
 			"nsp_summit",
 			"nsp_crest",
+			"nsp_sum",
+			"nsp_blossom",
 		],
 	},
 	# listing ships here will make the faction mostly use them even if other hulls become available
@@ -85,13 +84,11 @@
 		],
 	},
 	"knownFighters":{
-		"tags":["hightech_bp"],
+		"tags":[],
 		"fighters":[
-			"xyphos_wing",
-			"claw_wing",
-			"trident_wing",
-			"cobra_wing",
-			"longbow_wing",
+			"nsp_valor_wing",
+			"nsp_valor_wing_Bomber",
+			"nsp_deltaflyer_wing",
 		],
 	},
 	"priorityFighters":{
@@ -99,6 +96,7 @@
 		"fighters":[
 		"nsp_valor_wing",
 		"nsp_valor_wing_Bomber",
+		"nsp_deltaflyer_wing",
 		],
 	},
 	"knownWeapons":{

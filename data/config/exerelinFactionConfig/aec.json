@@ -1,0 +1,53 @@
+{
+    "playableFaction":true,
+    "corvusCompatible":true,
+    
+    "rebelFleetSuffix":"Deserters",
+    
+    "marketSpawnWeight":1,
+
+    "startRelationships":{"persean":0.2},
+    "maxRelationships":{},
+    "diplomacyPositiveChance":{"persean":1.5},
+    "diplomacyNegativeChance":{"persean":0.5},
+    
+    "alignments":{
+        "technocratic":1,
+        "diplomatic":0.5,
+    },
+    "diplomacyTraits":["neutralist", "pacifist"],
+    
+    # chance of the faction being picked to send a colony expedition. Default 0 (disabled)
+    "colonyExpeditionChance":0.5,
+    "colonyTargetValuator":"exerelin.campaign.colony.IndustrialColonyTargetValuator",
+    
+    "groundBattleSettings":{
+        "moraleDamageTakenMult":1.2,
+    },
+    
+    "specialForcesNamerClass":"exerelin.campaign.intel.specialforces.namer.PlanetNamer",
+    #"specialForcesFlagshipVariants":{ "paragon_Elite":1, "astral_Strike":0.5 },
+    
+    "startShipsSolo":[
+	  ["nsp_crest_standard"],
+	  ["nsp_acme_standard"]
+	],
+    "startShipsExplorerLarge":[["nsp_summit_standard", "buffalo_Standard", "phaeton_Standard"]],
+    "startShipsGrandFleet":[["nsp_pinnacle_standard"]],
+	
+	"startShipsSuper":[
+    ["nsp_defiant_standard"]
+	],
+    
+    "startSpecialItems":[
+    ],
+    
+    "defenceStations":[
+    ],
+    
+    "industrySeeds":[
+    ],
+    
+    "bonusSeeds":[
+    ]
+}

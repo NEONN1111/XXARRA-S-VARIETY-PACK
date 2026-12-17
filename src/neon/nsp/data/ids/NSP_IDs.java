@@ -10,6 +10,7 @@ public class NSP_IDs {
 
 	//==FACTIONS==//
 	public static final String FACTION_TELLASIAN_LEAGUE = "tll";
+	public static final String FACTION_AEC = "aec";
 
 	//V: Personally having memory in separate class feels better?
 	public static final String MEM_DAYS_WITH_INVICTA = "$nsp_timeWithInvicta";
