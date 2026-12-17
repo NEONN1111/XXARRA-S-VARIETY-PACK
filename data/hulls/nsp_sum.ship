@@ -7,9 +7,9 @@
   "height": 173,
   "width": 98,
   "center": [49, 94],
-  "collisionRadius": 0,
+  "collisionRadius": 107.5,
   "shieldCenter": [-7.5, 0],
-  "shieldRadius": 0,
+  "shieldRadius": 118,
   "viewOffset": 0,
   "builtInMods": [
     "surveying_equipment",
