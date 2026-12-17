@@ -34,8 +34,11 @@ xvp_Crossover_Header,Vanilla Changes Header,Header,Crossover Content Section,,,,
 xvp_Crossover_Text,Vanilla Intro Text,Text,This is section for disabling or tweaking crossover content added by XVP.,,,,,
 ,,,,,,,,
 xvp_CrossoverHeader,Crossover Header,Header,Disco Elysium content,,,,,
-xvp_enable_Disco_Elysium,Disco Elysium,Boolean,true,,"Enables Disco Elisium inspired content. 
+xvp_enable_Disco_Elysium,Disco Elysium,Boolean,true,,"Enables Disco Elysium inspired content. 
 Currently includes separate star system, in plans are characters and quest.
+Default: [True]",,,
+xvp_enable_Star_Trek,Star Trek,Boolean,true,,"Enables Star Trek inspired content. 
+Currently includes separate star system and micro-faction.
 Default: [True]",,,
 ,,,,,,,,
 #xvp_Mischeader,Miscellaneous Header,Header,Misc,,,,,Procgen

@@ -1,0 +1,101 @@
+package neon.nsp.data.world;
+
+import java.awt.Color;
+
+import com.fs.starfarer.api.Global;
+import com.fs.starfarer.api.campaign.JumpPointAPI;
+import com.fs.starfarer.api.campaign.LocationAPI;
+import com.fs.starfarer.api.campaign.PlanetAPI;
+import com.fs.starfarer.api.campaign.SectorAPI;
+import com.fs.starfarer.api.campaign.SectorEntityToken;
+import com.fs.starfarer.api.campaign.StarSystemAPI;
+import com.fs.starfarer.api.impl.campaign.ids.Factions;
+import com.fs.starfarer.api.impl.campaign.ids.Conditions;
+import com.fs.starfarer.api.impl.campaign.ids.Entities;
+import com.fs.starfarer.api.impl.campaign.ids.StarTypes;
+import com.fs.starfarer.api.impl.campaign.ids.Terrain;
+import com.fs.starfarer.api.impl.campaign.procgen.*;
+import com.fs.starfarer.api.impl.campaign.terrain.BaseTiledTerrain;
+import com.fs.starfarer.api.impl.campaign.terrain.BaseRingTerrain.RingParams;
+import com.fs.starfarer.api.impl.campaign.terrain.DebrisFieldTerrainPlugin.DebrisFieldParams;
+import com.fs.starfarer.api.impl.campaign.terrain.DebrisFieldTerrainPlugin.DebrisFieldSource;
+import com.fs.starfarer.api.impl.campaign.terrain.MagneticFieldTerrainPlugin.MagneticFieldParams;
+import com.fs.starfarer.api.impl.campaign.terrain.HyperspaceTerrainPlugin;
+import com.fs.starfarer.api.util.Misc;
+
+public class trek_system {
+
+	public void generate(SectorAPI sector) {	
+		
+		StarSystemAPI system = sector.createStarSystem("Mane");
+		system.getLocation().set(-13700,-14400);
+		LocationAPI hyper = Global.getSector().getHyperspace();
+		
+		system.setBackgroundTextureFilename("graphics/backgrounds/background_galatia.jpg");
+		
+		// create the star and generate the hyperspace anchor for this system
+		PlanetAPI star = system.initStar("mane", // unique id for this star 
+											    "star_orange",  // id in planets.json
+											    750f, 		  // radius (in pixels at default zoom)
+											    400, // corona
+											    10f, // solar wind burn level
+												0.3f, // flare probability
+												3f); // CR loss multiplier, good values are in the range of 1-5
+		
+		system.setLightColor(new Color(255, 240, 200)); // light color in entire system, affects all entities
+
+		system.addRingBand(star, "misc", "rings_dust0", 256f, 0, new Color(170,210,255,255), 256f, 2400, 150f, Terrain.RING, null);
+		
+		system.addRingBand(star, "misc", "rings_dust0", 256f, 1, new Color(170,210,255,255), 256f, 2800, 175f, Terrain.RING, null);
+
+		PlanetAPI bajor = system.addPlanet("bajor", star, "Bajor", "terran-eccentric", 90, 120, 4100, 225);
+		bajor.getSpec().setGlowTexture(Global.getSettings().getSpriteName("hab_glows", "volturn"));
+		bajor.getSpec().setGlowColor(new Color(170,255,240,255));
+		bajor.getSpec().setUseReverseLightForGlow(true);
+		bajor.applySpecChanges();
+		bajor.setCustomDescriptionId("nsp_bajor");
+		bajor.setInteractionImage("illustrations", "tartessus");
+
+		PlanetAPI moon1 = system.addPlanet("moon1", bajor, "Moon1", "barren", 160, 25, 250, 45);
+
+		PlanetAPI moon2 = system.addPlanet("moon2", bajor, "Moon2", "barren", 35, 25, 350, 45);
+		system.addRingBand(bajor, "misc", "rings_dust0", 256f, 0, new Color(170,210,255,255), 40f, 300, 45f, Terrain.RING, null);
+
+		PlanetAPI moon3 = system.addPlanet("moon3", bajor, "Moon3", "barren", 270, 25, 450, 45);
+		system.addRingBand(bajor, "misc", "rings_dust0", 256f, 1, new Color(170,210,255,255), 40f, 400, 45f, Terrain.RING, null);
+
+		PlanetAPI moon4 = system.addPlanet("moon4", bajor, "Moon4", "barren", 90, 25, 550, 45);
+		system.addRingBand(bajor, "misc", "rings_dust0", 256f, 2, new Color(170,210,255,255), 40f, 500, 45f, Terrain.RING, null);
+
+		PlanetAPI moon5 = system.addPlanet("moon5", bajor, "Moon5", "barren", 220, 25, 650, 45);
+		system.addRingBand(bajor, "misc", "rings_dust0", 256f, 1, new Color(170,210,255,255), 40f, 600, 45f, Terrain.RING, null);
+
+		system.addRingBand(bajor, "misc", "rings_dust0", 256f, 0, new Color(170,210,255,255), 40f, 700, 45f, Terrain.RING, null);
+
+		system.addAsteroidBelt(star, 300, 6800, 255, 190, 220, Terrain.ASTEROID_BELT, "Denorios Belt");
+
+		system.addRingBand(star, "misc", "rings_dust0", 256f, 2, new Color(170,210,255,255), 256f, 7500, 300f, null, null);
+
+		JumpPointAPI jumpPoint1 = Global.getFactory().createJumpPoint("fringe_jump", "Fringe Jump-point");
+		jumpPoint1.setCircularOrbit( system.getEntityById("mane"), 210, 7500, 300);
+		system.addEntity(jumpPoint1);
+
+		SectorEntityToken ds9 = system.addCustomEntity("deepspacenine", "Deep Space Nine", "station_hightech1", "aec");
+		ds9.setCircularOrbitPointingDown(system.getEntityById("fringe_jump"), 110, 250, 30);		
+		ds9.setInteractionImage("illustrations", "orbital");
+		ds9.setCustomDescriptionId("deepspacenine");
+
+		SectorEntityToken array1 = system.addCustomEntity(null, null, "comm_relay_makeshift", "aec");
+		array1.setCircularOrbitPointingDown(star, 320, 4900, 300);
+
+		system.autogenerateHyperspaceJumpPoints(true, false);
+	
+		HyperspaceTerrainPlugin plugin = (HyperspaceTerrainPlugin) Misc.getHyperspaceTerrain().getPlugin();
+		NebulaEditor editor = new NebulaEditor(plugin);
+		float minRadius = plugin.getTileSize() * 2f;
+
+		float radius = system.getMaxRadiusInHyperspace();
+		editor.clearArc(system.getLocation().x, system.getLocation().y, 0, radius + minRadius * 0.5f, 0, 360f);
+		editor.clearArc(system.getLocation().x, system.getLocation().y, 0, radius + minRadius, 0, 360f, 0.25f);
+	}
+}

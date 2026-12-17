@@ -12,4 +12,6 @@ public class NSP_lunasettings {
 
     public static String DISCO_ELYSIUM = "xvp_enable_Disco_Elysium";
 
+    public static String STAR_TREK = "xvp_enable_Star_Trek";
+
 }

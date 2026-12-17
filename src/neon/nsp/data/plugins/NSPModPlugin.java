@@ -70,8 +70,17 @@ public class NSPModPlugin extends BaseModPlugin {
         if(!use_lunasettings || LunaSettings.getBoolean("NSP", NSP_lunasettings.DISCO_ELYSIUM).booleanValue()) {
             new Revachol_starsystem().generate(Global.getSector()); //Should be before create people so we can put them on markets in system
         }
+
+        if(!use_lunasettings || LunaSettings.getBoolean("NSP", NSP_lunasettings.STAR_TREK).booleanValue()) {
+            new TrekGen().generate(Global.getSector()); //Should be before create people so we can put them on markets in system
+        }
         new NSP_People().nsp_createPeople();
     }
+
+    //@Override
+   // public void generate(SectorAPI sector) {
+     //   new TrekGen().generate(sector);
+  //  }
 
     @Override
     public void onNewGameAfterProcGen() {

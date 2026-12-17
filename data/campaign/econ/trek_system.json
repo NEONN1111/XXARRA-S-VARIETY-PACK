@@ -1,0 +1,44 @@
+{
+	"starSystem":"trek_system",
+	"markets":[
+		{
+			"entities":["bajor"],
+			"faction":"independent",
+			"size":5,
+			"freePort":false,
+			"startingConditions":[
+				"population_5",
+				"mild_climate",
+				"cottage_industry",
+			],
+			"industries":[
+				"population",
+				"spaceport",
+				"farming",
+				"mining",
+				"lightindustry"
+			],
+		},
+		{
+			"entities":["deepspacenine"],
+			"faction":"aec",
+			"size":4,
+			"freePort":false,
+			"startingConditions":[
+				"population_4",
+				"outpost",
+			],
+			"industries":[
+				"population",
+				"spaceport",
+				"commerce",
+				"militarybase",
+				"grounddefenses",
+				"battlestation_high"
+			],
+		}
+	]
+}
+
+
+
