@@ -1,18 +1,17 @@
 {
-    "hullFrequency":{
+	# listing ships here will make the faction mostly use them even if other hulls become available
+	"priorityShips":{
+		"tags":[],
+		"hulls":[
+		],
+	},
+	"hullFrequency":{
         "hulls":{
-	    "nsp_peregrine_lg":3,	
         },
     },
     "knownShips":{
         "hulls":[
-            "nsp_peregrine_lg",
+        "nsp_peregrine_lg",
         ],
-	},
-	# listing ships here will make the faction mostly use them even if other hulls become available
-	"priorityShips":{
-		"tags":[""],
-		"hulls":[
-		],
-	},
+    },
 },

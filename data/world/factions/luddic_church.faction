@@ -1,16 +1,7 @@
 {
     "hullFrequency":{
         "hulls":{
-                        "nsp_sisyphus":2,
-                        "nsp_absolution":1,
-                        "nsp_reprieve":1,
-                        "nsp_incursion_church":1,
-                        "nsp_incursion":0.7,
-						"nsp_tribute":4,
-						"nsp_hialia":3,
-						"nsp_attella":4,
-						"nsp_balaam":1,
-                       						
+
         },
     },
     "knownShips":{

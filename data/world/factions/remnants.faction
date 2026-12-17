@@ -1,11 +1,6 @@
 {
     "hullFrequency":{
         "hulls":{
-                        "nsp_eagle_r":1,
-                        "nsp_phosphor":0.1,
-                        "nsp_phosphophyllite":1,
-                        "nsp_elucidation":0.3,
-						"nsp_scintillation":0.9,
 			
         },
     },
