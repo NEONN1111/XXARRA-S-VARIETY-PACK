@@ -1,6 +1,8 @@
 package neon.nsp.data.world;
 
 import java.awt.Color;
+import java.util.ArrayList;
+import java.util.Arrays;
 
 import com.fs.starfarer.api.Global;
 import com.fs.starfarer.api.campaign.JumpPointAPI;
@@ -22,6 +24,8 @@ import com.fs.starfarer.api.impl.campaign.terrain.DebrisFieldTerrainPlugin.Debri
 import com.fs.starfarer.api.impl.campaign.terrain.MagneticFieldTerrainPlugin.MagneticFieldParams;
 import com.fs.starfarer.api.impl.campaign.terrain.HyperspaceTerrainPlugin;
 import com.fs.starfarer.api.util.Misc;
+
+import neon.nsp.data.scripts.starsystems.NSP_addMarketplace;
 
 public class trek_system {
 
@@ -56,6 +60,40 @@ public class trek_system {
 		bajor.setCustomDescriptionId("nsp_bajor");
 		bajor.setInteractionImage("illustrations", "tartessus");
 
+		MarketAPI bajor_Marketplace = NSP_addMarketplace.NSP_addMarketplace(
+                Factions.INDEPENDENT,
+                bajor,
+                null,
+                "Bajor",
+                5,
+                new ArrayList<>(Arrays.asList(
+                        Conditions.POPULATION_5,
+                        Conditions.HABITABLE,
+                        Conditions.HOT,
+						Conditions.FARMLAND_POOR,
+                        Conditions.ORE_SPARSE,
+                        Conditions.SOLAR_ARRAY
+                )),
+                new ArrayList<>(Arrays.asList(
+                        Submarkets.SUBMARKET_OPEN,
+                        Submarkets.SUBMARKET_STORAGE,
+                        Submarkets.SUBMARKET_BLACK
+                )),
+                new ArrayList<>(Arrays.asList(
+                        Industries.POPULATION,
+                        Industries.SPACEPORT,
+                        Industries.WAYSTATION,
+                        Industries.FARMING,
+						Industries.MINING,
+						Industries.LIGHTINDUSTRY
+                )),
+                true,
+                false
+        );
+
+        bajor.setMarket(bajor_Marketplace);
+        bajor_Marketplace.reapplyIndustries();
+
 		PlanetAPI moon1 = system.addPlanet("moon1", bajor, "Moon1", "barren", 160, 25, 250, 45);
 
 		PlanetAPI moon2 = system.addPlanet("moon2", bajor, "Moon2", "barren", 35, 25, 350, 45);
@@ -80,10 +118,41 @@ public class trek_system {
 		jumpPoint1.setCircularOrbit( system.getEntityById("mane"), 210, 7500, 300);
 		system.addEntity(jumpPoint1);
 
-		SectorEntityToken ds9 = system.addCustomEntity("deepspacenine", "Deep Space Nine", "station_hightech1", "aec");
+		SectorEntityToken ds9 = system.addCustomEntity("deepspacenine", "AEC Dock 9A", "station_hightech1", "aec");
 		ds9.setCircularOrbitPointingDown(system.getEntityById("fringe_jump"), 110, 250, 30);		
 		ds9.setInteractionImage("illustrations", "orbital");
-		ds9.setCustomDescriptionId("deepspacenine");
+		ds9.setCustomDescriptionId("nsp_deepspacenine");
+
+		MarketAPI ds9_Marketplace = NSP_addMarketplace.NSP_addMarketplace(
+                Factions.INDEPENDENT,
+                ds9,
+                null,
+                "AEC Dock 9A",
+                4,
+                new ArrayList<>(Arrays.asList(
+                        Conditions.POPULATION_4,
+                )),
+                new ArrayList<>(Arrays.asList(
+                        Submarkets.SUBMARKET_OPEN,
+                        Submarkets.SUBMARKET_STORAGE,
+                        Submarkets.SUBMARKET_BLACK,
+						Submarkets.GENERIC_MILITARY
+                )),
+                new ArrayList<>(Arrays.asList(
+                        Industries.POPULATION,
+                        Industries.SPACEPORT,
+                        Industries.COMMERCE,
+                        Industries.WAYSTATION,
+                        Industries.GROUNDDEFENSES,
+                        Industries.MILITARYBASE,
+						Industries.BATTLESTATION_HIGH
+                )),
+                true,
+                false
+        );
+
+		ds9.setMarket(ds9_Marketplace);
+        ds9_Marketplace.reapplyIndustries();
 
 		SectorEntityToken array1 = system.addCustomEntity(null, null, "comm_relay_makeshift", "aec");
 		array1.setCircularOrbitPointingDown(star, 320, 4900, 300);
