@@ -21,14 +21,17 @@ import neon.nsp.data.scripts.starsystems.NSP_addMarketplace;
 import neon.nsp.data.ids.NSP_IDs;
 
 public class trek_system {
-	
+
 	public void generate(SectorAPI sector) {	
 		
 		StarSystemAPI system = sector.createStarSystem("Mane");
 		system.getLocation().set(-13700,-14400);
 		LocationAPI hyper = Global.getSector().getHyperspace();
+
+		system.addTag(Tags.THEME_CORE);
+		system.addTag(Tags.THEME_CORE_POPULATED);
 		
-		system.setBackgroundTextureFilename("graphics/backgrounds/background_galatia.jpg");
+		system.setBackgroundTextureFilename("graphics/backgrounds/background3.jpg");
 		
 		// create the star and generate the hyperspace anchor for this system
 		PlanetAPI star = system.initStar("mane", // unique id for this star 
@@ -41,9 +44,9 @@ public class trek_system {
 		
 		system.setLightColor(new Color(255, 240, 200)); // light color in entire system, affects all entities
 
-		system.addRingBand(star, "misc", "rings_dust0", 256f, 0, new Color(170,210,255,255), 256f, 2400, 150f, Terrain.RING, null);
+		system.addRingBand(star, "misc", "rings_dust0", 256f, 0, new Color(170,210,255,255), 256f, 2000, 150f, Terrain.RING, null);
 		
-		system.addRingBand(star, "misc", "rings_dust0", 256f, 1, new Color(170,210,255,255), 256f, 2800, 175f, Terrain.RING, null);
+		system.addRingBand(star, "misc", "rings_dust0", 256f, 1, new Color(170,210,255,255), 256f, 2400, 175f, Terrain.RING, null);
 
 		PlanetAPI bajor = system.addPlanet("bajor", star, "Omis", "arid", 90, 120, 4300, 225);
 		bajor.getSpec().setGlowTexture(Global.getSettings().getSpriteName("hab_glows", "volturn"));
@@ -88,18 +91,60 @@ public class trek_system {
         bajor.setMarket(bajor_Marketplace);
         bajor_Marketplace.reapplyIndustries();
 
-		PlanetAPI moon1 = system.addPlanet("moon1", bajor, "Moon1", "barren", 160, 25, 250, 45);
+		PlanetAPI moon1 = system.addPlanet("moon1", bajor, "Moon1", "barren", 160, 25, 250, 25);
 
-		PlanetAPI moon2 = system.addPlanet("moon2", bajor, "Moon2", "barren3", 35, 25, 350, 45);
+		PlanetAPI moon2 = system.addPlanet("moon2", bajor, "Moon2", "barren3", 35, 25, 350, 50);
+
 		system.addRingBand(bajor, "misc", "rings_dust0", 256f, 0, new Color(170,210,255,255), 40f, 300, 45f, Terrain.RING, null);
 
-		PlanetAPI moon3 = system.addPlanet("moon3", bajor, "Moon3", "barren", 270, 25, 450, 45);
+		PlanetAPI moon3 = system.addPlanet("moon3", bajor, "Jerrad", "barren_castiron", 270, 25, 450, 45);
+		moon3.getSpec().setGlowTexture(Global.getSettings().getSpriteName("hab_glows", "volturn"));
+		moon3.getSpec().setGlowColor(new Color(170,255,240,255));
+		moon3.getSpec().setUseReverseLightForGlow(true);
+		moon3.applySpecChanges();
+		moon3.setCustomDescriptionId("nsp_aecindustrymoon");
+
+		MarketAPI moon3_Marketplace = NSP_addMarketplace.NSP_addMarketplace(
+				NSP_IDs.FACTION_AEC,
+				moon3,
+				null,
+				"Jerrad",
+				4,
+				new ArrayList<>(Arrays.asList(
+						Conditions.POPULATION_4,
+						Conditions.NO_ATMOSPHERE,
+						Conditions.RARE_ORE_SPARSE
+				)),
+				new ArrayList<>(Arrays.asList(
+						Submarkets.SUBMARKET_OPEN,
+						Submarkets.SUBMARKET_STORAGE,
+						Submarkets.SUBMARKET_BLACK
+				)),
+				new ArrayList<>(Arrays.asList(
+						Industries.POPULATION,
+						Industries.SPACEPORT,
+						Industries.ORBITALWORKS,
+						Industries.MINING,
+						Industries.HEAVYBATTERIES,
+						Industries.PATROLHQ
+				)),
+				false,
+				false
+		);
+
+		moon3.setMarket(moon3_Marketplace);
+		moon3_Marketplace.reapplyIndustries();
+		moon3_Marketplace.getIndustry(Industries.ORBITALWORKS).setSpecialItem(new SpecialItemData(Items.CORRUPTED_NANOFORGE, null));
+
 		system.addRingBand(bajor, "misc", "rings_dust0", 256f, 1, new Color(170,210,255,255), 40f, 400, 45f, Terrain.RING, null);
 
-		PlanetAPI moon4 = system.addPlanet("moon4", bajor, "Moon4", "barren2", 90, 25, 550, 45);
+		PlanetAPI moon4 = system.addPlanet("moon4", bajor, "Moon4", "barren2", 90, 25, 550, 30);
+
 		system.addRingBand(bajor, "misc", "rings_dust0", 256f, 2, new Color(170,210,255,255), 40f, 500, 45f, Terrain.RING, null);
 
-		PlanetAPI moon5 = system.addPlanet("moon5", bajor, "Moon5", "barren3", 220, 25, 650, 45);
+		PlanetAPI moon5 = system.addPlanet("moon5", bajor, "Moon5", "toxic", 220, 25, 650, 35);
+		moon5.setCustomDescriptionId("nsp_aecfuelmoon");
+
 		system.addRingBand(bajor, "misc", "rings_dust0", 256f, 1, new Color(170,210,255,255), 40f, 600, 45f, Terrain.RING, null);
 
 		system.addRingBand(bajor, "misc", "rings_dust0", 256f, 0, new Color(170,210,255,255), 40f, 700, 45f, Terrain.RING, null);
