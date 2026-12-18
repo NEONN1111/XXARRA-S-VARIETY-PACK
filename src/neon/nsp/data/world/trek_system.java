@@ -198,7 +198,7 @@ public class trek_system {
 
 		PlanetAPI qonos = system.addPlanet("qonos", star, "Baleth", "barren-desert", 45, 100, 9500, 275);
 		qonos.getSpec().setGlowTexture(Global.getSettings().getSpriteName("hab_glows", "volturn"));
-		qonos.getSpec().setGlowColor(new Color(170,255,240,255));
+		qonos.getSpec().setGlowColor(new Color(255,90,100,255));
 		qonos.getSpec().setUseReverseLightForGlow(true);
 		qonos.applySpecChanges();
 		qonos.setCustomDescriptionId("nsp_qonos");
