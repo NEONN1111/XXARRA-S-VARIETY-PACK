@@ -67,6 +67,8 @@
 		"nsp_peregrine_lg_standard":7.5,
 		"nsp_peregrine_p_standard":2.5,
 
+		"nsp_praxidike_mkii_standard":7.5,
+
 		"nsp_marauder_standard":5,
 		"nsp_galaxy_standard":5,
 		"nsp_pinnacle_standard":5,
@@ -82,7 +84,7 @@
 
 	},
 	"carrierLarge":{
-		"nsp_praxidike_mkii_standard":5,
+		"nsp_praxidike_mkii_standard":7.5,
 
 		"nsp_bullshark_standard":5,
 

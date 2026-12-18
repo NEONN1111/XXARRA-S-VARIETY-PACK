@@ -1,11 +1,12 @@
 {
     "hullFrequency":{
         "hulls":{
-
+            "nsp_ajax":0.75
         },
     },
     "knownShips":{
         "hulls":[
+	        "nsp_ajax",
 	        "nsp_praxidike",
             "nsp_medusa_lt",
             "nsp_goblin",
@@ -13,4 +14,11 @@
             "nsp_phaseguard",
         ],
 	},
+	# listing ships here will make the faction mostly use them even if other hulls become available
+    "priorityShips":{
+    	"tags":[],
+    	"hulls":[
+    	    "nsp_ajax",
+    	],
+    },
 },

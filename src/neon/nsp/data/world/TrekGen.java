@@ -41,7 +41,7 @@ import java.util.List;
 		notufp.setRelationship(hegemony.getId(), 0f);
 		notufp.setRelationship(tritachyon.getId(), 0f);
 		notufp.setRelationship(persean.getId(), 0.2f);
-		notufp.setRelationship(diktat.getId(), -0.5f);
+		notufp.setRelationship(diktat.getId(), -1f);
 		notufp.setRelationship(pirates.getId(), -0.5f);
 		notufp.setRelationship(independent.getId(), 0.5f);
 		notufp.setRelationship(kol.getId(), 0f);

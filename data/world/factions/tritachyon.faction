@@ -9,6 +9,14 @@
             "nsp_hammerhead_tt",
             "nsp_eagle_tt",
             "nsp_falcon_tt",
+            "nsp_iliad",
         ],
 	},
+	# listing ships here will make the faction mostly use them even if other hulls become available
+    "priorityShips":{
+    	"tags":[],
+    	"hulls":[
+    	    "nsp_iliad",
+    	],
+    },
 },

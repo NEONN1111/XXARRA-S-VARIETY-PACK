@@ -115,21 +115,21 @@ nsp_iliad,SHIP,"The result of observations following the initial failure yet eve
 nsp_apogee_carrier,SHIP,"Though an instant hit with surveyors and mining corporations, the Apogee's success was nonetheless met with particular nitpicks among its captains. The most common were complaints of the Apogee's inability to adequately address small, mobile targets.
 
 Officially designated the Apogee-Consulate, the Apogee (C) sacrifices a modicum of firepower in exchange for a respectable hangar. Along with its powerful shield and active flare system, the Apogee (C) can take more heat than nearly any other carrier of its size.",,,,
-nsp_eagle_tt,SHIP,"Eagle-class cruisers are often found at the core of military fleets headed for battle. It is not hard to see why: A strong overall profile, with a robust engine, the Eagle's deadly weapons package is a threat to all enemies. This variant of the ship has been massively overhauled by the Tri-Tachyon Corporation into a High Tech ship.
+nsp_eagle_tt,SHIP,"Eagle-class cruisers are often found at the core of military fleets headed for battle. It is not hard to see why: A strong overall profile, with a robust engine, the Eagle's deadly weapons package is a threat to all enemies. This variant of the ship has been massively overhauled by the Tri-Tachyon Corporation into a high-tech ship.
 
 The Eagle can deliver a strong tactical punch to enemy formations. Its numerous turret and hardpoint emplacements make it very dangerous to smaller foes. Decent armor and a strong shield emitter let it hold space while outnumbered, or even when faced with the rare larger ship.
 
 These strengths are somewhat countered by strike craft - an Eagle captain must always watch their scopes for an approaching strike squadron, since their ship will be easily crippled by multiple hits from modern strike weapons.
 
 The embodiment of the sleek and powerful space cruiser from the time of the Domain, the Eagle-class ships are a beautiful reminder of the technological and aesthetic achievements of humanity's past. ",,,,
-nsp_falcon_tt,SHIP,"Often called the Eagle cruiser's little brother, the Falcon-class cruiser sacrifices armor for speed, neatly filling the light cruiser role in military fleets throughout the Sector. This variant of the ship has been massively overhauled by the Tri-Tachyon Corporation into a High Tech ship.
+nsp_falcon_tt,SHIP,"Often called the Eagle cruiser's little brother, the Falcon-class cruiser sacrifices armor for speed, neatly filling the light cruiser role in military fleets throughout the Sector. This variant of the ship has been massively overhauled by the Tri-Tachyon Corporation into a high-tech ship.
 
 The ""light"" designation does not indicate a significant reduction in firepower, however, making the Falcon a valuable tactical asset to any fleet. The ship is easily able to fill a wide variety of roles, from close support to assault, given the proper configuration.
 
 The Falcon's top notch engines give it the ability to quickly disengage from battle should its defenses be pressed to a critical point.
 
 Swift and elegant, Falcon-class cruisers are often found as lead elements in larger fleet formations, or deployed to reinforce anti-pirate convoys.",,,,
-nsp_hammerhead_tt,SHIP,"A midline destroyer from the golden age of the Domain, the Hammerhead is respected for its staying power in battle as well as its ballistic capabilities. This variant of the ship has been massively overhauled by the Tri-Tachyon Corporation into a High Tech ship.",,,,
+nsp_hammerhead_tt,SHIP,"A midline destroyer from the golden age of the Domain, the Hammerhead is respected for its staying power in battle as well as its ballistic capabilities. This variant of the ship has been massively overhauled by the Tri-Tachyon Corporation into a high-tech ship.",,,,
 ,,,,,,
 nsp_pinnacle,SHIP,"The unquestioned king of independent exploration. Each Pinnacle-class vessel is a mobile nation that the richest explorers and surveyors once used to pry open the distant mysteries of the Milky Way.
 
@@ -235,7 +235,7 @@ An age passed. And, as if by Providence, an expedition sent by the Knights of Lu
 This hull was christened Invictus, a testament to the impossibly heavy armor and vast mass of this absurd cathedral of war. No proper navy would field this monstrosity, but the Church and its Knights can count on a bounty of faithful volunteer-militants to crew the huge munition feeders and crude targeting stations.",,,,
 nsp_wolf_heg,SHIP,"A technologically advanced frigate with an efficient shield generator and an impressive weapons package that allows it to punch far above its weight. These same characteristics mean its frigate-grade power core struggles to keep up, making careful flux management a priority.
 
-This variant of the Wolf, fielded by the Hegemony, has had its weapon systems upgraded and altered to allow the usage of both ballistic and energy weapons, enabling the vessel to fit more easily into the Hegemony fleet doctrine.",,,,
+This variant of the Wolf, fielded by the Hegemony, has had its weapon systems upgraded and altered to allow the usage of both ballistic and energy weapons, enabling the vessel to fit more easily into Hegemony fleet doctrine.",,,,
 ,,,,,,
 nsp_scintillation,SHIP,"A remnant of the autonomous AI fleets developed by the Tri-Tachyon Corporation. Illegal under Domain (and Hegemony) law, and an abomination to the Church of Galactic Redemption, the First AI War saw these creations purged from the Sector. So the official histories say.
 
@@ -462,18 +462,30 @@ nsp_bajor,CUSTOM,"An arid world host to an agrarian and majority Luddic populati
 nsp_qonos,CUSTOM,"Civilisation on Baleth has always been a hard thing, ever since the planet's settlement by the desperate survivors of a colony ship left stranded there during the cycles immediately following the Collapse. Nonetheless, a not-insignificant population have made their home here, many having departed - or been exiled - from neighbouring Omis.",,,,
 nsp_deepspacenine,CUSTOM,"The surviving auxiliary station of the Altair Expeditionary Corps and its headquarters in the Persean Sector. before the Collapse, dozens of these stations dotted the frontiers of the Domain, serving as launchpads for AEC explorer fleets setting out to chart the far reaches of the galaxy.
 
-Following the closure of the gate network, the remaining installations in the Persean Sector were slowly lost through conflict and time. Now, this lonely outpost is all that's left.",,,,
+Following the closure of the gate network, the remaining installations in the Persean Sector were slowly lost through conflict and time3. Now, this lonely outpost is all that's left.",,,,
 nsp_aecfuelmoon,CUSTOM,"This moon was previously the site of the AEC's primary industrial complex, including a fuel refinery rumored to possess a functional synchrotron. That was until cycle 197 when the Sindrian Diktat annihilated the facilities, having deemed the AEC's fuel production a threat to its own monopoly. The synchrotron was lost in the bombardment, and the industrial runoff let loose into the environment has forever poisoned the atmosphere.",,,,
-nsp_aecindustrymoon,CUSTOM,"A heavily guarded industrial complex makes up the volume of human exploitation on Jerrad; the new seat of industry for the AEC since their previous facilities were obliterated by the Diktat. To preclude the chance of another attack, AEC forces maintain a constant vigil over the moon, and any Diktat-registered ships are firmly turned away.",,,,
+nsp_aecindustrymoon,CUSTOM,"A heavily guarded industrial complex makes up the volume of human exploitation on Jerrad; the new seat of industry for the AEC since their previous facilities were obliterated by the Diktat. To preclude the chance of another attack, AEC forces maintain a constant vigil over the moon, and any Diktat-registered ships are firmly turned away, if not outright attacked.",,,,
 ,,,,,,
-nsp_cassowary_auto,SHIP,// TRI-PAD ERROR: Unknown Entry,,,,
-nsp_champion_auto,SHIP,"The Champion-class heavy cruiser is a versatile warship featuring a range of powerful energy weapons; the crowning element is a heavy energy turret mounting, rare among midline ships. This offensive array is backed by a robust energy grid capable of supercharging the energy weapon loadout, increasing damage output to devastating levels. A heavy missile hardpoint complements the loadout by enabling the Champion to unleash a crippling strike without taxing flux levels. The Champion is a solid and capable contender, able to face capital ships on the battle-line. This variant has been heavily modified, with a highly illegal autonomous conversion having been performed.
+nsp_cassowary_auto,SHIP,"This vessel would appear to be a Casuarius-class battleship, however, an extensive set of forge-level modifications have been performed to convert it into an automated ship.
 
-A relatively recent design, the Champion is a product of the historically recent ""Cruiser School"" naval revolution that never saw active service in the pre-collapse Domain Armada. Although prototypes were constructed and forge-ready specifications distributed to several battlegroups, the Champion was never cleared for active deployment due to an ongoing lawsuit between Altair Exotech and Orion Shipyards. Each megacorp accused the other of industrial espionage and inappropriately influencing the Armada officers overseeing the procurement process. The truth was more complex, inflaming longstanding rivalries in the officer corps as the investigatory committee called witness after witness. The Collapse prevented any sort of conclusive ruling from reaching the Persean Sector however, and now the entire matter is considered irrelevant. With the discovery of Champion plans on a Domain armaments courier, the warship was quickly put into service by the fleet of the Persean League, among others.",,,,
-nsp_falcon_auto,SHIP,// TRI-PAD ERROR: Unknown Entry,,,,
-nsp_hammerhead_auto,SHIP,// TRI-PAD ERROR: Unknown Entry,,,,
-nsp_centurion_auto,SHIP,// TRI-PAD ERROR: Unknown Entry,,,,
-nsp_brawler_auto,SHIP,// TRI-PAD ERROR: Unknown Entry,,,,
+The fighter bays of the base model have been stripped out in favor of additional weapon mounts, along with the installation of an alpha-level core housing where the bridge previously sat. Cables and sophisticated automation weave through the passageways and former crew spaces like vines, overtaking the ship as nature overtakes ruins.
+
+Analysis indicates that the automated systems are modular in nature, and if desired, can be easily removed to accomodate a human crew.",,"""[Best match: 'Casuarius-class battleship' / show partial match: true / warnings: Vessel contains unlicensed modifications. Vessel displays unregistered production ID. Vessel may be in violation of Domain Technological Safety Standards.]""",,
+nsp_champion_auto,SHIP,"This vessel would appear to be a Champion-class heavy cruiser, however, an extensive set of forge-level modifications have been performed to convert it into an automated ship.
+
+Analysis indicates that the automated systems are modular in nature, and if desired, can be easily removed to accomodate a human crew.",,"""[Best match: 'Champion-class heavy cruiser' / show partial match: true / warnings: Vessel contains unlicensed modifications. Vessel displays unregistered production ID. Vessel may be in violation of Domain Technological Safety Standards.]""",,
+nsp_falcon_auto,SHIP,"This vessel would appear to be a Falcon-class light cruiser, however, an extensive set of forge-level modifications have been performed to convert it into an automated ship.
+
+Analysis indicates that the automated systems are modular in nature, and if desired, can be easily removed to accomodate a human crew.",,"""[Best match: 'Falcon-class light cruiser' / show partial match: true / warnings: Vessel contains unlicensed modifications. Vessel displays unregistered production ID. Vessel may be in violation of Domain Technological Safety Standards.]""",,
+nsp_hammerhead_auto,SHIP,"This vessel would appear to be a Hammerhead-class destroyer, however, an extensive set of forge-level modifications have been performed to convert it into an automated ship.
+
+Analysis indicates that the automated systems are modular in nature, and if desired, can be easily removed to accomodate a human crew.",,"""[Best match: 'Hammerhead-class destroyer' / show partial match: true / warnings: Vessel contains unlicensed modifications. Vessel displays unregistered production ID. Vessel may be in violation of Domain Technological Safety Standards.]""",,
+nsp_centurion_auto,SHIP,"This vessel would appear to be a Centurion-class heavy frigate, however, an extensive set of forge-level modifications have been performed to convert it into an automated ship.
+
+Analysis indicates that the automated systems are modular in nature, and if desired, can be easily removed to accomodate a human crew.",,"""[Best match: 'Centurion-class heavy frigate' / show partial match: true / warnings: Vessel contains unlicensed modifications. Vessel displays unregistered production ID. Vessel may be in violation of Domain Technological Safety Standards.]""",,
+nsp_brawler_auto,SHIP,"This vessel would appear to be a Brawler-class gunship, however, an extensive set of forge-level modifications have been performed to convert it into an automated ship.
+
+Analysis indicates that the automated systems are modular in nature, and if desired, can be easily removed to accomodate a human crew.",,"""[Best match: 'Brawler-class gunship' / show partial match: true / warnings: Vessel contains unlicensed modifications. Vessel displays unregistered production ID. Vessel may be in violation of Domain Technological Safety Standards.]""",,
 ,,,,,,
 nsp_exponent_invictus,CUSTOM,"A heavily damaged Invictus-class dreadnought. Preliminary scans indicate blast scoring is consistent with high-energy weapon impacts.",,,,
 ,,,,,,

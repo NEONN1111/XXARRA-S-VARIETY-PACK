@@ -1,26 +1,30 @@
 {
     "hullFrequency":{
         "hulls":{
-
+            "nsp_ajax":0.5,
         },
     },
     "knownShips":{
         "hulls":[
             "nsp_sisyphus",
 			"nsp_praxidike",
+			"nsp_dachshund",
             "nsp_hammonitor",
             "nsp_explorator",
             "nsp_pitbull",
             "nsp_konoblin",
             "nsp_iliad",
-            "nsp_galaxy",
-            "nsp_dachshund",
-            "nsp_defiant",
+
             "nsp_marauder",
+            "nsp_galaxy",
+            "nsp_defiant",
             "nsp_balaam",
             "nsp_pinnacle",
+            "nsp_acme",
             "nsp_crest",
             "nsp_summit",
+            "nsp_blossom",
+            "nsp_sum",
         ],
 	},
 

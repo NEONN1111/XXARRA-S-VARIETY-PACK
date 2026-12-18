@@ -202,7 +202,6 @@ public class trek_system {
 		qonos.getSpec().setUseReverseLightForGlow(true);
 		qonos.applySpecChanges();
 		qonos.setCustomDescriptionId("nsp_qonos");
-		//qonos.setInteractionImage("illustrations", "tartessus");
 
 		MarketAPI qonos_Marketplace = NSP_addMarketplace.NSP_addMarketplace(
 				Factions.INDEPENDENT,
