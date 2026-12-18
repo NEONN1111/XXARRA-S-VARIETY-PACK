@@ -81,7 +81,6 @@ public class trek_system {
                         Industries.POPULATION,
                         Industries.SPACEPORT,
                         Industries.FARMING,
-						Industries.MINING,
 						Industries.LIGHTINDUSTRY
                 )),
                 false,
