@@ -86,6 +86,7 @@ Champion Mk.III,nsp_champion_mkiii,Converted Battlecruiser,Luddic Path,orion_dev
 Dominator Mk.III,nsp_dominator_pather,Heavy Converted Cruiser,Luddic Path,orion_device_shieldless,20,14000,1500,10000,10000,500,180,,50,20,10,12,12,2250,PHASE,canister_flak,,,,,,300,400,150,150,5,30,8,125000,4,12,540,0.25,28,28,,"special_allows_system_use, system_allows_special_use, rare_bp",,0.4,2,3,,60,,,,,,,
 Eagle Mk.III,nsp_eagle_mkii,Converted Cruiser,Luddic Path,deepstrike_maneuver,19,9000,1400,10000,14000,500,115,,50,40,20,12,15,1200,PHASE,canister_flak,,,,,,250,300,100,100,5,33,8,150000,3,25,400,0.25,25,25,,rare_bp,,0.5,2,3,,,,,,,,,
 Eagle (LP),nsp_eagle_lp,Converted Cruiser,Luddic Path,ammofeed,14,8000,1000,11000,14000,500,120,,60,40,30,15,20,1200,FRONT,,270,0.4,0.8,,,150,250,150,100,3,33,8,100000,3,12,480,0.25,20,20,,rare_bp,,0.5,2,3,,,,,,,,,
+Hammerhead (LP),nsp_hammerhead_pather,Destroyer,Luddic Path,burndrive,10,5000,500,4200,4167,250,95,,90,60,40,30,60,400,FRONT,,300,0.4,0.8,,,50,100,100,60,2,30,9,40000,5,12,360,0.25,10,10,,,,0.5,2,3,,,,,,,,,
 ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 #STAR TREK,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
