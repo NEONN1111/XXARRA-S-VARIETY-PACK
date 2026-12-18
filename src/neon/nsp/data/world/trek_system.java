@@ -25,7 +25,7 @@ public class trek_system {
 	public void generate(SectorAPI sector) {	
 		
 		StarSystemAPI system = sector.createStarSystem("Mane");
-		system.getLocation().set(-13700,-14400);
+		system.getLocation().set(-46460,-11600);
 		LocationAPI hyper = Global.getSector().getHyperspace();
 
 		system.addTag(Tags.THEME_CORE);
@@ -202,6 +202,7 @@ public class trek_system {
 		qonos.getSpec().setUseReverseLightForGlow(true);
 		qonos.applySpecChanges();
 		qonos.setCustomDescriptionId("nsp_qonos");
+		qonos.setInteractionImage("illustrations", "chalcedon");
 
 		MarketAPI qonos_Marketplace = NSP_addMarketplace.NSP_addMarketplace(
 				Factions.INDEPENDENT,

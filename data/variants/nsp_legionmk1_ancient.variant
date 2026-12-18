@@ -3,7 +3,7 @@
   "hullId": "nsp_legionmk1",
   "displayName": "Ancient",
   "goalVariant": true,
-  "fluxCapacitors": 24,
+  "fluxCapacitors": 2,
   "fluxVents": 40,
   "quality": 1,
   "permaMods": [],
@@ -78,5 +78,8 @@
       "DMNL": "nsp_legionmk1_armornoseleft_variant"
     }
   ],
-  "wings": []
+  "wings": [
+    "nsp_saros_wing",
+    "nsp_saros_wing"
+  ]
 }

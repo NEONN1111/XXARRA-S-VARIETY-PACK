@@ -78,7 +78,7 @@
       "width": 8,
       "angle": 180,
       "contrailSize": 64,
-      "style": "ONSLAUGHT_MK1"
+      "style": "ONSLAUGHT_MKI"
     },
     {
       "location": [-13, -15],
@@ -86,7 +86,7 @@
       "width": 8,
       "angle": 180,
       "contrailSize": 64,
-      "style": "ONSLAUGHT_MK1"
+      "style": "ONSLAUGHT_MKI"
     },
     {
       "location": [-22, -0],
@@ -94,7 +94,7 @@
       "width": 9,
       "angle": 180,
       "contrailSize": 64,
-      "style": "LOW_TECH"
+      "style": "ONSLAUGHT_MKI"
     }
   ],
   "bounds": [

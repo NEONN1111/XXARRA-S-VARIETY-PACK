@@ -4,7 +4,7 @@
   "hullSize": "DESTROYER",
   "spriteName": "graphics/ships/nsp_enforcermk1/nsp_enforcermk1.png",
   "style": "LOW_TECH",
-  "coversColor": "255,188,175,255",
+  #"coversColor": "255,188,175,255",
   "height": 160,
   "width": 165,
   "center": [83, 81],

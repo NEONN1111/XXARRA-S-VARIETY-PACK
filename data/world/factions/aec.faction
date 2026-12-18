@@ -31,6 +31,14 @@
 		"tags":{
 		},
 		"hulls":{
+		"nsp_galaxy":2,
+        "nsp_pinnacle":2,
+        "nsp_defiant":2,
+        "nsp_acme":2,
+        "nsp_summit":2,
+        "nsp_crest":2,
+        "nsp_sum":2,
+        "nsp_blossom":2,
 		},
 	},
 	# ships the faction gets access to when importing S&W out-of-faction

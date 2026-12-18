@@ -5,13 +5,13 @@
   "goalVariant": false,
   "fluxCapacitors": 0,
   "fluxVents": 0,
-  "quality": 0.5,
+  "quality": 0,
   "permaMods": [],
   "hullMods": [],
   "weaponGroups": [
     {
       "autofire": false,
-      "mode": "ALTERNATING",
+      "mode": "LINKED",
       "weapons": {
         "WS0001": "vulcan"
       }

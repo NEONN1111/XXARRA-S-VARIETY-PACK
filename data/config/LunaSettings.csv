@@ -37,6 +37,8 @@ xvp_CrossoverHeader,Crossover Header,Header,Disco Elysium content,,,,,
 xvp_enable_Disco_Elysium,Disco Elysium,Boolean,true,,"Enables Disco Elysium inspired content. 
 Currently includes separate star system, in plans are characters and quest.
 Default: [True]",,,
+,,,,,,,,
+xvp_CrossoverHeader1,Crossover Header,Header,Star Trek content,,,,,
 xvp_enable_Star_Trek,Star Trek,Boolean,true,,"Enables Star Trek inspired content. 
 Currently includes separate star system and micro-faction.
 Default: [True]",,,

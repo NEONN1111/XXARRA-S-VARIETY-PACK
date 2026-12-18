@@ -1,8 +1,8 @@
 {
   "variantId": "nsp_deltaflyer_stanard",
   "hullId": "nsp_deltaflyer",
-  "displayName": "Standard",
-  "goalVariant": true,
+  "displayName": "Combat Shuttle",
+  "goalVariant": false,
   "fluxCapacitors": 5,
   "fluxVents": 5,
   "quality": 1,

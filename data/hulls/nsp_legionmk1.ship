@@ -18,6 +18,10 @@
     "nsp_armorparent",
     "heavycompositeintegration_nsp"
   ],
+  "builtInWings": [
+    "nsp_saros_wing",
+    "nsp_saros_wing"
+  ],
   "weaponSlots": [
     {
       "id": "WS 000",
@@ -181,7 +185,7 @@
       "mount": "TURRET",
       "arc": 90,
       "angle": -0,
-      "locations": [105.5, -40.5]
+      "locations": [107, -47]
     },
     {
       "id": "DMNL",
