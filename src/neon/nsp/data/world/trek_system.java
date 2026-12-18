@@ -215,7 +215,8 @@ public class trek_system {
 						Conditions.POPULATION_5,
 						Conditions.THIN_ATMOSPHERE,
 						Conditions.POOR_LIGHT,
-						Conditions.ORE_MODERATE
+						Conditions.ORE_ABUNDANT,
+						Conditions.RARE_ORE_SPARSE
 				)),
 				new ArrayList<>(Arrays.asList(
 						Submarkets.SUBMARKET_OPEN,
