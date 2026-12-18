@@ -285,7 +285,6 @@ nsp_temporaljaunt,SHIP_SYSTEM,Ascend into Elysium space on system activation. Te
 nsp_burst_damper,SHIP_SYSTEM,Briefly engages a defensive damper field.,,,,
 nsp_insyswarp,SHIP_SYSTEM,"Engages the ship's hyperdrive to jump across the battlefield. Can be toggled mid duration, and recalls any fighters deployed by the ship on activation.",,,,
 microburn_lowtech,SHIP_SYSTEM,Activates a series of direct AM fuel injectors. Propels the ship forwards at extreme velocities.,,,,
-plasmaoverdrive,SHIP_SYSTEM,Temporarily overcharges both the engines and weapons of the ship.,,,,
 ,,,,,,
 nsp_enforcermk1,SHIP,"This mysterious destroyer was found in long-forgotten deep space, having only been located due to a poorly-understood connection to its flagship, the Onslaught Mk.1 recovered from the Orion-Perseus Abyss. While it does not have a recorded identification of its class anywhere within its memory, it most closely resembles an early prototype of a Enforcer-class destroyer; though with a number of glaring differences.
 
