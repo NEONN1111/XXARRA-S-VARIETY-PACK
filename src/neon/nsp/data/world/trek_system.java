@@ -7,6 +7,7 @@ import java.util.Arrays;
 import com.fs.starfarer.api.Global;
 import com.fs.starfarer.api.campaign.*;
 import com.fs.starfarer.api.campaign.econ.MarketAPI;
+import com.fs.starfarer.api.fleet.FleetMemberType;
 import com.fs.starfarer.api.impl.campaign.ids.*;
 import com.fs.starfarer.api.impl.campaign.procgen.*;
 import com.fs.starfarer.api.impl.campaign.terrain.BaseTiledTerrain;
@@ -16,7 +17,8 @@ import com.fs.starfarer.api.impl.campaign.terrain.DebrisFieldTerrainPlugin.Debri
 import com.fs.starfarer.api.impl.campaign.terrain.MagneticFieldTerrainPlugin.MagneticFieldParams;
 import com.fs.starfarer.api.impl.campaign.terrain.HyperspaceTerrainPlugin;
 import com.fs.starfarer.api.util.Misc;
-
+import com.fs.starfarer.campaign.econ.Market;
+import com.fs.starfarer.campaign.econ.Submarket;
 import neon.nsp.data.scripts.starsystems.NSP_addMarketplace;
 import neon.nsp.data.ids.NSP_IDs;
 
@@ -28,7 +30,6 @@ public class trek_system {
 		system.getLocation().set(-46460,-11600);
 		LocationAPI hyper = Global.getSector().getHyperspace();
 
-		system.addTag(Tags.THEME_CORE);
 		system.addTag(Tags.THEME_CORE_POPULATED);
 		
 		system.setBackgroundTextureFilename("graphics/backgrounds/background3.jpg");
@@ -45,10 +46,12 @@ public class trek_system {
 		system.setLightColor(new Color(255, 240, 200)); // light color in entire system, affects all entities
 
 		system.addRingBand(star, "misc", "rings_dust0", 256f, 0, new Color(170,210,255,255), 256f, 2000, 150f, Terrain.RING, null);
+
+		PlanetAPI tora = system.addPlanet("tora", star, "Tora", "lava_minor", 220, 60, 2175, 175);
 		
 		system.addRingBand(star, "misc", "rings_dust0", 256f, 1, new Color(170,210,255,255), 256f, 2400, 175f, Terrain.RING, null);
 
-		PlanetAPI bajor = system.addPlanet("bajor", star, "Omis", "arid", 90, 120, 4300, 225);
+		PlanetAPI bajor = system.addPlanet("bajor", star, "Omis", "terran-eccentric", 90, 120, 4300, 225);
 		bajor.getSpec().setGlowTexture(Global.getSettings().getSpriteName("hab_glows", "volturn"));
 		bajor.getSpec().setGlowColor(new Color(170,255,240,255));
 		bajor.getSpec().setUseReverseLightForGlow(true);
@@ -65,12 +68,10 @@ public class trek_system {
                 new ArrayList<>(Arrays.asList(
                         Conditions.POPULATION_5,
                         Conditions.HABITABLE,
-                        Conditions.HOT,
+						Conditions.HOT,
 						Conditions.FARMLAND_POOR,
                         Conditions.ORE_SPARSE,
-                        Conditions.SOLAR_ARRAY,
-						Conditions.LUDDIC_MAJORITY,
-						Conditions.MILD_CLIMATE
+						Conditions.LUDDIC_MAJORITY
                 )),
                 new ArrayList<>(Arrays.asList(
                         Submarkets.SUBMARKET_OPEN,
@@ -90,9 +91,9 @@ public class trek_system {
         bajor.setMarket(bajor_Marketplace);
         bajor_Marketplace.reapplyIndustries();
 
-		PlanetAPI moon1 = system.addPlanet("moon1", bajor, "Moon1", "barren", 160, 25, 250, 25);
+		PlanetAPI moon1 = system.addPlanet("moon1", bajor, "Baradi", "barren", 160, 25, 250, 25);
 
-		PlanetAPI moon2 = system.addPlanet("moon2", bajor, "Moon2", "barren3", 35, 25, 350, 50);
+		PlanetAPI moon2 = system.addPlanet("moon2", bajor, "Dern", "barren3", 35, 25, 350, 50);
 
 		system.addRingBand(bajor, "misc", "rings_dust0", 256f, 0, new Color(170,210,255,255), 40f, 300, 45f, Terrain.RING, null);
 
@@ -137,11 +138,11 @@ public class trek_system {
 
 		system.addRingBand(bajor, "misc", "rings_dust0", 256f, 1, new Color(170,210,255,255), 40f, 400, 45f, Terrain.RING, null);
 
-		PlanetAPI moon4 = system.addPlanet("moon4", bajor, "Moon4", "barren2", 90, 25, 550, 30);
+		PlanetAPI moon4 = system.addPlanet("moon4", bajor, "Endal", "barren2", 90, 25, 550, 30);
 
 		system.addRingBand(bajor, "misc", "rings_dust0", 256f, 2, new Color(170,210,255,255), 40f, 500, 45f, Terrain.RING, null);
 
-		PlanetAPI moon5 = system.addPlanet("moon5", bajor, "Moon5", "toxic", 220, 25, 650, 35);
+		PlanetAPI moon5 = system.addPlanet("moon5", bajor, "Penrad", "toxic", 220, 25, 650, 35);
 		moon5.setCustomDescriptionId("nsp_aecfuelmoon");
 
 		system.addRingBand(bajor, "misc", "rings_dust0", 256f, 1, new Color(170,210,255,255), 40f, 600, 45f, Terrain.RING, null);
@@ -151,6 +152,9 @@ public class trek_system {
 		JumpPointAPI jumpPoint1 = Global.getFactory().createJumpPoint("inner_jump", "Inner Jump-point");
 		jumpPoint1.setCircularOrbit( system.getEntityById("mane"), 330, 3400, 225);
 		system.addEntity(jumpPoint1);
+
+		SectorEntityToken array1 = system.addCustomEntity(null, null, "comm_relay_makeshift", "aec");
+		array1.setCircularOrbitPointingDown(star, 320, 4900, 300);
 
 		system.addAsteroidBelt(star, 300, 7500, 255, 190, 220, Terrain.ASTEROID_BELT, "Denorios Belt");
 		system.addRingBand(star, "misc", "rings_dust0", 256f, 2, new Color(170,210,255,255), 256f, 7500, 300f, null, null);
@@ -196,9 +200,18 @@ public class trek_system {
 		ds9.setMarket(ds9_Marketplace);
         ds9_Marketplace.reapplyIndustries();
 
+		SectorEntityToken gate = system.addCustomEntity("wormhole_gate", "Denorios Gate", Entities.INACTIVE_GATE, null);
+		gate.setCircularOrbit(star, 30, 8000, 300);
+
+		SectorEntityToken celestialtemple = system.addCustomEntity("celestial_temple", "The Celestial Temple", "station_side06", "neutral");
+		celestialtemple.setCircularOrbitPointingDown(system.getEntityById("wormhole_gate"), 90, 300, 35);
+		celestialtemple.setCustomDescriptionId("nsp_celestialtemple");
+		celestialtemple.setInteractionImage("illustrations", "abandoned_station2");
+		Misc.setAbandonedStationMarket("celestial_temple_market", celestialtemple);
+
 		PlanetAPI qonos = system.addPlanet("qonos", star, "Baleth", "barren-desert", 45, 100, 9500, 275);
 		qonos.getSpec().setGlowTexture(Global.getSettings().getSpriteName("hab_glows", "volturn"));
-		qonos.getSpec().setGlowColor(new Color(255,90,100,255));
+		qonos.getSpec().setGlowColor(new Color(255,160,180,255));
 		qonos.getSpec().setUseReverseLightForGlow(true);
 		qonos.applySpecChanges();
 		qonos.setCustomDescriptionId("nsp_qonos");
@@ -235,8 +248,50 @@ public class trek_system {
 		qonos.setMarket(qonos_Marketplace);
 		qonos_Marketplace.reapplyIndustries();
 
-		SectorEntityToken array1 = system.addCustomEntity(null, null, "comm_relay_makeshift", "aec");
-		array1.setCircularOrbitPointingDown(star, 320, 4900, 300);
+		PlanetAPI dorius = system.addPlanet("dorius", star, "Dorius", "ice_giant", 290, 300, 12800, 400);
+
+		dorius.getSpec().setGlowTexture(Global.getSettings().getSpriteName("hab_glows", "volturn"));
+		dorius.getSpec().setGlowColor(new Color(255,255,255,255));
+		dorius.getSpec().setUseReverseLightForGlow(true);
+		dorius.applySpecChanges();
+		dorius.setCustomDescriptionId("nsp_dorius");
+		//dorius.setInteractionImage("illustrations", "chalcedon");
+
+		MarketAPI dorius_Marketplace = NSP_addMarketplace.NSP_addMarketplace(
+				NSP_IDs.FACTION_AEC,
+				dorius,
+				null,
+				"Dorius",
+				3,
+				new ArrayList<>(Arrays.asList(
+						Conditions.POPULATION_3,
+						Conditions.DENSE_ATMOSPHERE,
+						Conditions.POOR_LIGHT,
+						Conditions.VOLATILES_DIFFUSE
+				)),
+				new ArrayList<>(Arrays.asList(
+						Submarkets.SUBMARKET_OPEN,
+						Submarkets.SUBMARKET_STORAGE,
+						Submarkets.SUBMARKET_BLACK
+				)),
+				new ArrayList<>(Arrays.asList(
+						Industries.POPULATION,
+						Industries.SPACEPORT,
+						Industries.MINING,
+						Industries.GROUNDDEFENSES
+				)),
+				false,
+				false
+		);
+
+		dorius.setMarket(dorius_Marketplace);
+		dorius_Marketplace.reapplyIndustries();
+
+		system.addRingBand(dorius, "misc", "rings_dust0", 256f, 3, new Color(170,210,255,255), 40f, 500, 20f, Terrain.RING, "Crown of Dorius");
+
+		PlanetAPI fringeworld = system.addPlanet("fringe_world", star, "Qoni", "rocky_ice", 15, 35, 15500, 450);
+
+		system.addRingBand(star, "misc", "rings_dust0", 256f, 0, new Color(170,210,255,255), 256f, 16500, 450f, Terrain.RING, null);
 
 		system.autogenerateHyperspaceJumpPoints(true, false);
 	
