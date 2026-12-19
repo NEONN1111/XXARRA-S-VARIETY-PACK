@@ -1,82 +1,71 @@
 {
-  "variantId": "nsp_cassowary_auto_standard",
-  "hullId": "nsp_cassowary_auto",
-  "displayName": "Standard",
-  "goalVariant": true,
-  "fluxCapacitors": 30,
-  "fluxVents": 50,
-  "quality": 1,
-  "permaMods": [],
-  "hullMods": [
-    "targetingunit"
-  ],
-  "weaponGroups": [
-    {
-      "autofire": true,
-      "mode": "LINKED",
-      "weapons": {
-        "WS0003": "mjolnir",
-        "WS0004": "mjolnir",
-        "WS0017": "mjolnir",
-        "WS0018": "mjolnir"
-      }
-    },
-    {
-      "autofire": false,
-      "mode": "LINKED",
-      "weapons": {
-        "WS0007": "dragonpod",
-        "WS0008": "hydra",
-        "WS0012": "dragonpod"
-      }
-    },
-    {
-      "autofire": false,
-      "mode": "LINKED",
-      "weapons": {
-        "WS0005": "dragon",
-        "WS0006": "dragon",
-        "WS0015": "dragon",
-        "WS0016": "dragon"
-      }
-    },
-    {
-      "autofire": true,
-      "mode": "LINKED",
-      "weapons": {
-        "WS0001": "nsp_graviton_lance",
-        "WS0002": "nsp_graviton_lance"
-      }
-    },
-    {
-      "autofire": true,
-      "mode": "LINKED",
-      "weapons": {
-        "WS0013": "vulcan",
-        "WS0014": "vulcan",
-        "WS0019": "guardian",
-        "WS0020": "flak",
-        "WS0021": "pdburst",
-        "WS0022": "pdburst",
-        "WS0023": "vulcan",
-        "WS0024": "vulcan"
-      }
-    },
-    {
-      "autofire": false,
-      "mode": "LINKED",
-      "weapons": {}
-    },
-    {
-      "autofire": false,
-      "mode": "LINKED",
-      "weapons": {}
-    }
-  ],
-  "modules": [],
-  "wings": [
-    "thunder_wing",
-    "thunder_wing",
-    "thunder_wing"
-  ]
+    "displayName": "Standard",
+    "fluxCapacitors": 35,
+    "fluxVents": 50,
+    "goalVariant": true,
+    "hullId": "nsp_cassowary_auto",
+    "hullMods": [
+        "targetingunit",
+        "nsp_improvised_auto_am",
+        "stabilizedshieldemitter",
+        "fluxbreakers",
+        "missleracks"
+    ],
+    "permaMods": [],
+    "sMods": [],
+    "tags": ["automated"],
+    "variantId": "nsp_cassowary_auto_standard",
+    "weaponGroups": [
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS0003": "mjolnir",
+                "WS0004": "mjolnir",
+                "WS0017": "mjolnir",
+                "WS0018": "mjolnir"
+            }
+        },
+        {
+            "autofire": false,
+            "mode": "LINKED",
+            "weapons": {
+                "WS0007": "dragonpod",
+                "WS0008": "hydra",
+                "WS0012": "dragonpod"
+            }
+        },
+        {
+            "autofire": false,
+            "mode": "LINKED",
+            "weapons": {
+                "WS0005": "dragon",
+                "WS0006": "dragon",
+                "WS0015": "dragon",
+                "WS0016": "dragon"
+            }
+        },
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS0001": "nsp_graviton_lance",
+                "WS0002": "nsp_graviton_lance"
+            }
+        },
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS0013": "vulcan",
+                "WS0014": "vulcan",
+                "WS0019": "guardian",
+                "WS0020": "flak",
+                "WS0021": "pdburst",
+                "WS0022": "pdburst",
+                "WS0023": "vulcan",
+                "WS0024": "vulcan"
+            }
+        }
+    ]
 }

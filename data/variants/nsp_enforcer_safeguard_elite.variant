@@ -1,51 +1,49 @@
 {
-  "variantId": "nsp_enforcer_safeguard_elite",
-  "hullId": "nsp_enforcer_safeguard",
-  "displayName": "Elite",
-  "goalVariant": true,
-  "fluxCapacitors": 5,
-  "fluxVents": 20,
-  "quality": 1,
-  "permaMods": [],
-  "hullMods": [
-    "missleracks",
-    "fluxdistributor"
-  ],
-  "weaponGroups": [
-    {
-      "autofire": true,
-      "mode": "LINKED",
-      "weapons": {
-        "WS 002": "hveldriver",
-        "WS 004": "hveldriver"
-      }
-    },
-    {
-      "autofire": false,
-      "mode": "ALTERNATING",
-      "weapons": {
-        "WS 006": "harpoon",
-        "WS 007": "harpoon",
-        "WS 008": "harpoon",
-        "WS 009": "harpoon"
-      }
-    },
-    {
-      "autofire": true,
-      "mode": "LINKED",
-      "weapons": {
-        "WS 003": "heavymauler"
-      }
-    },
-    {
-      "autofire": true,
-      "mode": "LINKED",
-      "weapons": {
-        "WS 001": "flak",
-        "WS 005": "flak"
-      }
-    }
-  ],
-  "modules": [],
-  "wings": []
+    "displayName": "Elite",
+    "fluxCapacitors": 10,
+    "fluxVents": 20,
+    "goalVariant": true,
+    "hullId": "nsp_enforcer_safeguard",
+    "hullMods": [
+        "missleracks",
+        "fluxdistributor",
+        "nsp_improvised_auto_sg"
+    ],
+    "permaMods": [],
+    "sMods": [],
+    "tags": ["automated"],
+    "variantId": "nsp_enforcer_safeguard_elite",
+    "weaponGroups": [
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS 002": "hveldriver",
+                "WS 004": "hveldriver"
+            }
+        },
+        {
+            "autofire": false,
+            "mode": "ALTERNATING",
+            "weapons": {
+                "WS 006": "harpoon",
+                "WS 007": "harpoon",
+                "WS 008": "harpoon",
+                "WS 009": "harpoon"
+            }
+        },
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {"WS 003": "heavymauler"}
+        },
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS 001": "flak",
+                "WS 005": "flak"
+            }
+        }
+    ]
 }

@@ -1,35 +1,32 @@
 {
-  "variantId": "nsp_teutates_midright_variant",
-  "hullId": "nsp_teutates_midright",
-  "displayName": "Standard",
-  "goalVariant": true,
-  "fluxCapacitors": 10,
-  "fluxVents": 10,
-  "quality": 1,
-  "permaMods": [],
-  "hullMods": [
-    "armoredweapons",
-    "autorepair",
-    "reinforcedhull"
-  ],
-  "weaponGroups": [
-    {
-      "autofire": false,
-      "mode": "LINKED",
-      "weapons": {
-        "WS0002": "vulcan",
-        "WS0003": "vulcan",
-        "WS0005": "dualflak"
-      }
-    },
-    {
-      "autofire": true,
-      "mode": "LINKED",
-      "weapons": {
-        "WS0001": "hurricane"
-      }
-    }
-  ],
-  "modules": [],
-  "wings": []
+    "displayName": "Standard",
+    "fluxCapacitors": 0,
+    "fluxVents": 10,
+    "goalVariant": true,
+    "hullId": "nsp_teutates_midright",
+    "hullMods": [
+        "armoredweapons",
+        "autorepair",
+        "reinforcedhull"
+    ],
+    "permaMods": [],
+    "sMods": [],
+    "variantId": "nsp_teutates_midright_variant",
+    "weaponGroups": [
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS0002": "vulcan",
+                "WS0003": "vulcan",
+                "WS0004": "vulcan",
+                "WS0005": "dualflak"
+            }
+        },
+        {
+            "autofire": false,
+            "mode": "LINKED",
+            "weapons": {"WS0001": "hurricane"}
+        }
+    ]
 }

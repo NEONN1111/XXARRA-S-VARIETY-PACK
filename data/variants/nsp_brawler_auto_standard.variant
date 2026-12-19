@@ -1,8 +1,8 @@
 {
   "variantId": "nsp_brawler_auto_standard",
   "hullId": "nsp_brawler_auto",
-  "displayName": "New Variant",
-  "goalVariant": false,
+  "displayName": "Automated",
+  "goalVariant": true,
   "fluxCapacitors": 6,
   "fluxVents": 10,
   "quality": 1,

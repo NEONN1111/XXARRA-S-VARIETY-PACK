@@ -1,7 +1,7 @@
 {
   "variantId": "nsp_scintillation_standard",
   "hullId": "nsp_scintillation",
-  "displayName": "Standard",
+  "displayName": "Hubship",
   "goalVariant": true,
   "fluxCapacitors": 46,
   "fluxVents": 50,

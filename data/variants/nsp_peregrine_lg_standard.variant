@@ -1,78 +1,74 @@
 {
-  "variantId": "nsp_peregrine_lg_standard",
-  "hullId": "nsp_peregrine_lg",
-  "displayName": "Standard",
-  "goalVariant": true,
-  "fluxCapacitors": 22,
-  "fluxVents": 50,
-  "quality": 1,
-  "permaMods": [],
-  "hullMods": [
-    "targetingunit",
-    "armoredweapons"
-  ],
-  "weaponGroups": [
-    {
-      "autofire": true,
-      "mode": "LINKED",
-      "weapons": {
-        "WS0011": "gigacannon"
-      }
-    },
-    {
-      "autofire": false,
-      "mode": "ALTERNATING",
-      "weapons": {
-        "WS0015": "typhoon",
-        "WS0016": "typhoon"
-      }
-    },
-    {
-      "autofire": true,
-      "mode": "ALTERNATING",
-      "weapons": {
-        "WS0001": "hil",
-        "WS0002": "hil"
-      }
-    },
-    {
-      "autofire": true,
-      "mode": "LINKED",
-      "weapons": {
-        "WS0003": "heavyac",
-        "WS0004": "heavyac"
-      }
-    },
-    {
-      "autofire": true,
-      "mode": "LINKED",
-      "weapons": {
-        "WS0005": "pulselaser",
-        "WS0006": "pulselaser"
-      }
-    },
-    {
-      "autofire": true,
-      "mode": "LINKED",
-      "weapons": {
-        "WS0009": "annihilator",
-        "WS0010": "annihilator"
-      }
-    },
-    {
-      "autofire": true,
-      "mode": "LINKED",
-      "weapons": {
-        "WS0007": "pdlaser",
-        "WS0008": "pdlaser",
-        "WS0012": "flak",
-        "WS0013": "flak",
-        "WS0014": "dualflak",
-        "WS0017": "pdlaser",
-        "WS0018": "pdlaser"
-      }
-    }
-  ],
-  "modules": [],
-  "wings": []
+    "displayName": "Standard",
+    "fluxCapacitors": 32,
+    "fluxVents": 50,
+    "goalVariant": true,
+    "hullId": "nsp_peregrine_lg",
+    "hullMods": [
+        "targetingunit",
+        "armoredweapons"
+    ],
+    "permaMods": [],
+    "sMods": [],
+    "variantId": "nsp_peregrine_lg_standard",
+    "weaponGroups": [
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {"WS0011": "gigacannon"}
+        },
+        {
+            "autofire": false,
+            "mode": "ALTERNATING",
+            "weapons": {
+                "WS0015": "typhoon",
+                "WS0016": "typhoon"
+            }
+        },
+        {
+            "autofire": true,
+            "mode": "ALTERNATING",
+            "weapons": {
+                "WS0001": "hil",
+                "WS0002": "hil"
+            }
+        },
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS0003": "heavyac",
+                "WS0004": "heavyac"
+            }
+        },
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS0005": "pulselaser",
+                "WS0006": "pulselaser"
+            }
+        },
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS0009": "annihilator",
+                "WS0010": "annihilator"
+            }
+        },
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS0007": "pdlaser",
+                "WS0008": "pdlaser",
+                "WS0012": "flak",
+                "WS0013": "flak",
+                "WS0014": "dualflak",
+                "WS0017": "pdlaser",
+                "WS0018": "pdlaser"
+            }
+        }
+    ]
 }

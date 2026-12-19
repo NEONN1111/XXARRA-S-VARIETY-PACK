@@ -1,7 +1,7 @@
 {
   "variantId": "nsp_centurion_auto_standard",
   "hullId": "nsp_centurion_auto",
-  "displayName": "Standard",
+  "displayName": "Automated",
   "goalVariant": true,
   "fluxCapacitors": 10,
   "fluxVents": 10,

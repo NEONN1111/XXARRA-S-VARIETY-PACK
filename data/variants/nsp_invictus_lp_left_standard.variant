@@ -1,29 +1,23 @@
 {
-  "variantId": "nsp_invictus_lp_left_standard",
-  "hullId": "nsp_invictus_lp_left",
-  "displayName": "Left",
-  "goalVariant": true,
-  "fluxCapacitors": 0,
-  "fluxVents": 0,
-  "quality": 1,
-  "permaMods": [],
-  "hullMods": [],
-  "weaponGroups": [
-    {
-      "autofire": true,
-      "mode": "LINKED",
-      "weapons": {
-        "MODULE_WEP1": "devastator"
-      }
-    },
-    {
-      "autofire": true,
-      "mode": "LINKED",
-      "weapons": {
-        "MODULE_WEP2": "multineedler"
-      }
-    }
-  ],
-  "modules": [],
-  "wings": []
+    "displayName": "Left",
+    "fluxCapacitors": 0,
+    "fluxVents": 2,
+    "goalVariant": true,
+    "hullId": "nsp_invictus_lp_left",
+    "hullMods": [],
+    "permaMods": [],
+    "sMods": [],
+    "variantId": "nsp_invictus_lp_left_standard",
+    "weaponGroups": [
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {"MODULE_WEP1": "devastator"}
+        },
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {"MODULE_WEP2": "multineedler"}
+        }
+    ]
 }

@@ -1,62 +1,56 @@
 {
-  "variantId": "nsp_kardakes_ancient",
-  "hullId": "nsp_kardakes",
-  "displayName": "Ancient",
-  "goalVariant": true,
-  "fluxCapacitors": 30,
-  "fluxVents": 30,
-  "quality": 1,
-  "permaMods": [],
-  "hullMods": [
-    "autorepair",
-    "armoredweapons",
-    "blast_doors"
-  ],
-  "weaponGroups": [
-    {
-      "autofire": false,
-      "mode": "LINKED",
-      "weapons": {
-        "WS0001": "nsp_neoferric_quadcoil",
-        "WS0002": "nsp_neoferric_quadcoil",
-        "WS0003": "arbalest",
-        "WS0004": "arbalest"
-      }
-    },
-    {
-      "autofire": false,
-      "mode": "LINKED",
-      "weapons": {
-        "WS0005": "shredder",
-        "WS0006": "shredder"
-      }
-    },
-    {
-      "autofire": false,
-      "mode": "LINKED",
-      "weapons": {}
-    },
-    {
-      "autofire": false,
-      "mode": "ALTERNATING",
-      "weapons": {
-        "WS0009": "breach",
-        "WS0010": "breach",
-        "WS0011": "breach",
-        "WS0012": "breach",
-        "WS0013": "breach",
-        "WS0014": "breach"
-      }
-    },
-    {
-      "autofire": false,
-      "mode": "LINKED",
-      "weapons": {
-        "WS0007": "flak",
-        "WS0008": "flak"
-      }
-    }
-  ],
-  "modules": [],
-  "wings": []
+    "displayName": "Ancient",
+    "fluxCapacitors": 26,
+    "fluxVents": 30,
+    "goalVariant": true,
+    "hullId": "nsp_kardakes",
+    "hullMods": [
+        "autorepair",
+        "armoredweapons",
+        "blast_doors",
+        "missleracks"
+    ],
+    "permaMods": [],
+    "sMods": [],
+    "variantId": "nsp_kardakes_ancient",
+    "weaponGroups": [
+        {
+            "autofire": false,
+            "mode": "LINKED",
+            "weapons": {
+                "WS0001": "nsp_neoferric_quadcoil",
+                "WS0002": "nsp_neoferric_quadcoil",
+                "WS0003": "arbalest",
+                "WS0004": "arbalest"
+            }
+        },
+        {
+            "autofire": false,
+            "mode": "LINKED",
+            "weapons": {
+                "WS0005": "shredder",
+                "WS0006": "shredder"
+            }
+        },
+        {
+            "autofire": false,
+            "mode": "ALTERNATING",
+            "weapons": {
+                "WS0009": "breach",
+                "WS0010": "breach",
+                "WS0011": "breach",
+                "WS0012": "breach",
+                "WS0013": "breach",
+                "WS0014": "breach"
+            }
+        },
+        {
+            "autofire": false,
+            "mode": "LINKED",
+            "weapons": {
+                "WS0007": "flak",
+                "WS0008": "flak"
+            }
+        }
+    ]
 }

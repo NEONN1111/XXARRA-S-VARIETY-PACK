@@ -1,85 +1,85 @@
 {
-  "variantId": "nsp_threatribution_type900",
-  "hullId": "nsp_threatribution",
-  "displayName": "Type 900",
-  "goalVariant": true,
-  "fluxCapacitors": 7,
-  "fluxVents": 50,
-  "quality": 1,
-  "permaMods": [],
-  "hullMods": [
-    "armoredweapons",
-    "fluxdistributor"
-  ],
-  "weaponGroups": [
-    {
-      "autofire": true,
-      "mode": "LINKED",
-      "weapons": {
-        "WS 002": "nsp_threatbore",
-        "WS 016": "voltaic_discharge",
-        "WS 017": "voltaic_discharge",
-        "WS 020": "devouring_swarm",
-        "WS 021": "devouring_swarm"
-      }
-    },
-    {
-      "autofire": true,
-      "mode": "LINKED",
-      "weapons": {
-        "WS 000": "neoferric_quadcoil",
-        "WS 001": "neoferric_quadcoil"
-      }
-    },
-    {
-      "autofire": true,
-      "mode": "LINKED",
-      "weapons": {
-        "WS 003": "voidblaster",
-        "WS 004": "voidblaster"
-      }
-    },
-    {
-      "autofire": true,
-      "mode": "LINKED",
-      "weapons": {
-        "WS 005": "heavy_mass_driver",
-        "WS 006": "heavy_mass_driver",
-        "WS 011": "light_mass_driver",
-        "WS 012": "light_mass_driver",
-        "WS0001": "heavy_mass_driver"
-      }
-    },
-    {
-      "autofire": true,
-      "mode": "LINKED",
-      "weapons": {
-        "WS0002": "kinetic_fragments",
-        "WS0003": "kinetic_fragments",
-        "WS0004": "kinetic_fragments",
-        "WS0005": "kinetic_fragments",
-        "WS0006": "swarm_launcher",
-        "WS0007": "swarm_launcher"
-      }
-    },
-    {
-      "autofire": true,
-      "mode": "LINKED",
-      "weapons": {
-        "WS 007": "devouring_swarm",
-        "WS 008": "devouring_swarm",
-        "WS 009": "devouring_swarm",
-        "WS 010": "devouring_swarm",
-        "WS0008": "devouring_swarm",
-        "WS0009": "devouring_swarm"
-      }
-    },
-    {
-      "autofire": false,
-      "mode": "LINKED",
-      "weapons": {}
-    }
-  ],
-  "modules": [],
-  "wings": []
+    "displayName": "Type 900",
+    "fluxCapacitors": 29,
+    "fluxVents": 50,
+    "goalVariant": true,
+    "hullId": "nsp_threatribution",
+    "hullMods": [
+        "armoredweapons",
+        "fluxdistributor"
+    ],
+    "permaMods": [],
+    "sMods": [],
+    "tags": [
+        "automated",
+        "threat_auto",
+        "threat_rec",
+        "unboardable",
+        "unrecoverable"
+    ],
+    "variantId": "nsp_threatribution_type900",
+    "weaponGroups": [
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS 002": "nsp_threatbore",
+                "WS 016": "voltaic_discharge",
+                "WS 017": "voltaic_discharge",
+                "WS 020": "devouring_swarm",
+                "WS 021": "devouring_swarm"
+            }
+        },
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS 000": "neoferric_quadcoil",
+                "WS 001": "neoferric_quadcoil"
+            }
+        },
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS 003": "voidblaster",
+                "WS 004": "voidblaster"
+            }
+        },
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS 005": "heavy_mass_driver",
+                "WS 006": "heavy_mass_driver",
+                "WS 011": "light_mass_driver",
+                "WS 012": "light_mass_driver",
+                "WS0001": "heavy_mass_driver"
+            }
+        },
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS0002": "kinetic_fragments",
+                "WS0003": "kinetic_fragments",
+                "WS0004": "kinetic_fragments",
+                "WS0005": "kinetic_fragments",
+                "WS0006": "swarm_launcher",
+                "WS0007": "swarm_launcher"
+            }
+        },
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS 007": "devouring_swarm",
+                "WS 008": "devouring_swarm",
+                "WS 009": "devouring_swarm",
+                "WS 010": "devouring_swarm",
+                "WS0008": "devouring_swarm",
+                "WS0009": "devouring_swarm"
+            }
+        }
+    ]
 }
