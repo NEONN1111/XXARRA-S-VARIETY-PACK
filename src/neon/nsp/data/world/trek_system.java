@@ -267,7 +267,7 @@ public class trek_system {
 						Conditions.POPULATION_3,
 						Conditions.DENSE_ATMOSPHERE,
 						Conditions.POOR_LIGHT,
-						Conditions.VOLATILES_DIFFUSE
+						Conditions.VOLATILES_PLENTIFUL
 				)),
 				new ArrayList<>(Arrays.asList(
 						Submarkets.SUBMARKET_OPEN,
