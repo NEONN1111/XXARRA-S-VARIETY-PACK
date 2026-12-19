@@ -5,6 +5,10 @@
 		"hulls":[
 		],
 	},
+	# variantOverrides restricts hulls to listed variants and adjusts their probability
+    	"variantOverrides":{
+    		"nsp_peregrine_lg_elite":7.5,
+    	},
 	"hullFrequency":{
         "hulls":{
         },

@@ -65,6 +65,7 @@
 		"nsp_cassowary_dem":0, # probability overridden in persean_league.faction
 		"nsp_peregrine_dem":0, # probability overridden in persean_league.faction,
 		"nsp_peregrine_lg_standard":7.5,
+		"nsp_peregrine_lg_elite":7.5,
 		"nsp_peregrine_p_standard":2.5,
 
 		"nsp_praxidike_mkii_standard":7.5,
