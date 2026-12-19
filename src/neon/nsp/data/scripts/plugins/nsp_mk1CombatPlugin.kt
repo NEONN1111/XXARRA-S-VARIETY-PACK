@@ -50,7 +50,7 @@ class nsp_mk1CombatPlugin : BaseEveryFrameCombatPlugin() {
 
     companion object {
         val HullIDList = listOf(
-            "nsp_dominatormk1", "nsp_legionmk1", "onslaught_mk1"
+            "nsp_enforcermk1", "nsp_dominatormk1", "nsp_legionmk1", "onslaught_mk1"
         )
     }
 
