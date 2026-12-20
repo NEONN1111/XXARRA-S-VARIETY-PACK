@@ -1,4 +1,10 @@
 id,type,text1,text2,text3,text4,notes
+aec,FACTION,"The Altair Expeditionary Corps traces its lineage back to Altair Exotech, a large-scale manufacturer of high-tech ships from the pre-Collapse era. 
+
+By a quirk of internal organization, much of Altair's administrative infrastructure, including its own CEO, happened to be in the Persean Sector during the Collapse. What was left fared the great chaos better than most, and has continued to quietly exist through piracy, AI wars, Loke's invasion, and even (so far) failed attempts at Sindrian ""integration"".
+
+To this day, the successor of Altair Exotech continues to produce many of its legendary exploratory ships in small numbers, including the famous Apogee-class. Though still technically a company, many have noted how AEC's increasing use of quasi-mystical language in statements of its corporate mission, speaking of fulfilling mankind's ancient and sacred purpose to explore, and to go where no man has gone before.",,,,
+,,,,,,
 nsp_absolution,SHIP,"Designed during the later stages of the early Expansion Epoch of the Domain, the Absolution was conceived as a modern replacement slash supplement for the even-then aging Invictus-pattern hull, intended for deployment where the brick-like dreadnought was deemed excessive or too costly. As part of the Domain Armada's sweeping modernization drive, the Absolution was fitted with several at-the-time revolutionary features, such as its engines - nowadays not particularly notable, but overpowered for their time - allowing the Absolution to outspeed almost anything in its weight class; and below, at the time of its first manufacture.
 
 However, during testing, the ship was plagued by a series of unfortunate accidents, friendly fire incidents and more that significantly hindered its chances to pass trials for widespread adoption. One of the primary issues appeared to be the overeagerness of the officers commanding the ship during trials. Reports claim that officers captaining the Absolution, and even the bridge crews under their command, became uncharacteristically overconfident, engaging in aggressive tactics, apparently convinced of their inevitable success. Even normally calm and rational individuals were not immune to this rare condition. And yet, when questioned, they often would not recall many of their actions, even when the crew under their command had opened fire on a friendly vessel during cooperative testing operations. This was chalked up to a form of pseudo-combat-stress, brought on by the intense testing routine the Absolution was put through.
@@ -154,7 +160,7 @@ nsp_acme,SHIP,"In the Acme-class, Altair-Exotech sought to recreate the Falcon-c
 nsp_crest,SHIP,"A smaller but still fairly independent vessel, the Crest-class was originally created to be a companion vessel for the Apogee. This role went largely unfulfilled; either a expedition led with an Apogee and other specialized ships, or smaller ones led with a Crest.
 ,,,,,,
 Also cheekily known as the ""Apowee"", a Crest-class is still a fast, self-sufficient explorer that can hold its own in a fight.",,,,
-
+,,,,,,
 nsp_marauder,SHIP,"A creation of the infamous Dogar-Kazon Heavy Industry Concern, the Decorum was created as an apparent attempt to see how much corporation could get away with plausible deniability. Though nominally designated as a ""trade ship"", the large weapon mounts and aggressive layout of the ship makes itself obvious to even the most oblivious bureaucrat that the Decorum is a vessel primarily meant for raiding.
 
 Infamy plagued the ship; even before it began production, its blueprints were stolen by an equally shady corporation, who then attempted to pawn it off to Domain Procurement. The following legal battle resulted in the Decorum's blueprints being leaked to the public, creating an instant favorite among pirates and insurrectionists for its speed and frontal power.",,,,
@@ -492,9 +498,9 @@ nsp_brawler_auto,SHIP,"This vessel would appear to be a Brawler-class gunship, h
 
 Analysis indicates that the automated systems are modular in nature, and if desired, can be easily removed to accommodate a human crew.",,"""[Best match: 'Brawler-class gunship' / show partial match: true / warnings: Vessel contains unlicensed modifications. Vessel displays unregistered production ID. Vessel may be in violation of Domain Technological Safety Standards.]""",,
 ,,,,,,
-nsp_exponent_invictus,CUSTOM,"A heavily damaged Invictus-class dreadnought. Preliminary scans indicate blast scoring is consistent with high-energy weapon impacts.",,,,
+nsp_exponent_invictus,CUSTOM,A heavily damaged Invictus-class dreadnought. Preliminary scans indicate blast scoring is consistent with high-energy weapon impacts.,,,,
 ,,,,,,
-nsp_enforcermk_entitydesc,CUSTOM,"An inert derelict ship of ancient design.",,,,
+nsp_enforcermk_entitydesc,CUSTOM,An inert derelict ship of ancient design.,,,,
 ,,,,,,
 ,,,,,,
 #EXPONENT,,,,,,

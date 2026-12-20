@@ -1,0 +1,81 @@
+{
+  "variantId": "nsp_matterhorn_standard",
+  "hullId": "nsp_matterhorn",
+  "displayName": "Standard",
+  "goalVariant": true,
+  "fluxCapacitors": 28,
+  "fluxVents": 45,
+  "quality": 1,
+  "permaMods": [],
+  "hullMods": [
+    "armoredweapons",
+    "blast_doors",
+    "magazines",
+    "targetingunit"
+  ],
+  "weaponGroups": [
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS0009": "taclaser",
+        "WS0010": "taclaser"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS0005": "gravitonbeam",
+        "WS0006": "gravitonbeam"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS0001": "nsp_modular_phaser",
+        "WS0002": "nsp_modular_phaser",
+        "WS0003": "nsp_modular_phaser",
+        "WS0004": "nsp_modular_phaser"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS0007": "nsp_builtin_phaser4",
+        "WS0019": "nsp_builtin_phaser4",
+        "WS0020": "nsp_builtin_phaser4",
+        "WS0021": "nsp_builtin_phaser2",
+        "WS0022": "nsp_builtin_phaser2",
+        "WS0023": "nsp_builtin_phaser2",
+        "WS0024": "nsp_builtin_phaser2",
+        "WS0025": "nsp_builtin_phaser2",
+        "WS0026": "nsp_builtin_phaser2"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS0008": "pdlaser",
+        "WS0011": "pdlaser",
+        "WS0012": "pdlaser",
+        "WS0013": "pdlaser",
+        "WS0014": "pdlaser",
+        "WS0015": "heavyburst",
+        "WS0016": "heavyburst",
+        "WS0017": "heavyburst",
+        "WS0018": "pdlaser"
+      }
+    }
+  ],
+  "modules": [],
+  "wings": [
+    "nsp_valor_wing_Bomber",
+    "nsp_valor_wing_Bomber",
+    "nsp_valor_wing_Bomber",
+    "nsp_valor_wing_Bomber"
+  ]
+}

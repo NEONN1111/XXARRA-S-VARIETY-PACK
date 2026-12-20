@@ -19,6 +19,9 @@ public class NSP_PhaserBeamEffect implements BeamEffectPlugin {
     private final IntervalUtil interval = new IntervalUtil(0.25f, 0.25f);
     private static final float ARC_DAMAGE_AMOUNT = 100f;
     private static final float ARC_DISTANCE = 0.75f;
+
+    private final Color FLARE_COLOR = new Color(255,120,96,255);
+
     private float baseBeamDamage = 100f;
 
     private static final List<DamageType> DAMAGE_TYPES = Arrays.asList(
@@ -97,6 +100,9 @@ public class NSP_PhaserBeamEffect implements BeamEffectPlugin {
                     true,
                     beam.getSource()
             );
+
+            engine.addHitParticle(beam.getFrom(), beam.getSource().getVelocity(), 150*(float)Math.random()*beam.getBrightness(), 0.5f, 0.1f, FLARE_COLOR);
+            engine.addHitParticle(beam.getFrom(), beam.getSource().getVelocity(), 50*(float)Math.random()*beam.getBrightness(), 0.5f, 0.1f, Color.WHITE);
         }
 
       //  engine.spawnEmpArcPierceShields(

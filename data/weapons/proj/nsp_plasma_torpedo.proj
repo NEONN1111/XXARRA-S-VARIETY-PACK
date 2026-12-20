@@ -5,7 +5,7 @@
 	"missileType":"MISSILE",
 	"onHitEffect":"neon.nsp.data.scripts.weapons.NSP_PlasmaTorpedo",
 	"sprite":"graphics/missiles/missile_torpedo.png",
-	"size":[20,32],	
+	"size":[20,32],
 	"center":[10,16],
 	"collisionRadius":35,
 	"collisionClass":"HITS_SHIPS_ONLY_NO_FF",

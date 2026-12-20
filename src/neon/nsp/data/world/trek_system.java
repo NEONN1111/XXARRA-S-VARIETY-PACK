@@ -193,7 +193,7 @@ public class trek_system {
                         Industries.MILITARYBASE,
 						Industries.BATTLESTATION_HIGH
                 )),
-                false,
+                true,
                 false
         );
 
@@ -209,9 +209,9 @@ public class trek_system {
 		celestialtemple.setInteractionImage("illustrations", "abandoned_station2");
 		Misc.setAbandonedStationMarket("celestial_temple_market", celestialtemple);
 
-		PlanetAPI qonos = system.addPlanet("qonos", star, "Baleth", "barren-desert", 45, 100, 9500, 275);
+		PlanetAPI qonos = system.addPlanet("qonos", star, "Baleth", "rocky_ice", 45, 100, 9500, 275);
 		qonos.getSpec().setGlowTexture(Global.getSettings().getSpriteName("hab_glows", "volturn"));
-		qonos.getSpec().setGlowColor(new Color(255,160,180,255));
+		qonos.getSpec().setGlowColor(new Color(255,255,200,255));
 		qonos.getSpec().setUseReverseLightForGlow(true);
 		qonos.applySpecChanges();
 		qonos.setCustomDescriptionId("nsp_qonos");
@@ -227,8 +227,11 @@ public class trek_system {
 						Conditions.POPULATION_5,
 						Conditions.THIN_ATMOSPHERE,
 						Conditions.POOR_LIGHT,
-						Conditions.ORE_ABUNDANT,
-						Conditions.RARE_ORE_SPARSE
+						Conditions.COLD,
+						Conditions.TECTONIC_ACTIVITY,
+						Conditions.DECIVILIZED_SUBPOP,
+						Conditions.HABITABLE,
+						Conditions.FARMLAND_POOR
 				)),
 				new ArrayList<>(Arrays.asList(
 						Submarkets.SUBMARKET_OPEN,

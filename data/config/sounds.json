@@ -190,14 +190,14 @@
     ],
 	
 	"nsp_HELIOS_charge":[
-		{"file":"sounds/sfx_wpns_energy/nsp_HELIOS_charge.ogg","pitch":1,"volume":0.7},
+		{"file":"sounds/sfx_wpns_energy/nsp_HELIOS_charge.ogg","pitch":1,"volume":0.4},
 	],
 	"nsp_HELIOS_fire":[
 		{"file":"sounds/sfx_wpns_energy/nsp_HELIOS_fire.ogg","pitch":1,"volume":0.7},
 	],
 	
 	"nsp_VPPC_fire":[
-		{"file":"sounds/sfx_wpns_energy/nsp_VPPC_fire.ogg","pitch":1,"volume":0.5},
+		{"file":"sounds/sfx_wpns_energy/nsp_VPPC_fire.ogg","pitch":1,"volume":1},
 	],
 	
 	"luddic_path_engineloop":[
