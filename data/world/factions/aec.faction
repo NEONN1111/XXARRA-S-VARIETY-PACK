@@ -39,6 +39,7 @@
         "nsp_crest":2,
         "nsp_sum":2,
         "nsp_blossom":2,
+        "nsp_matterhorn":2,
 		},
 	},
 	# ships the faction gets access to when importing S&W out-of-faction
@@ -75,6 +76,7 @@
 			"nsp_crest",
 			"nsp_sum",
 			"nsp_blossom",
+			"nsp_matterhorn"
 		],
 	},
 	# listing ships here will make the faction mostly use them even if other hulls become available
@@ -89,6 +91,7 @@
 			"nsp_crest",
 			"nsp_sum",
 			"nsp_blossom",
+			"nsp_matterhorn"
 		],
 	},
 	"knownFighters":{

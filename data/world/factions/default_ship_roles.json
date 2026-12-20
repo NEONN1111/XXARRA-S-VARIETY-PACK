@@ -72,8 +72,9 @@
 
 		"nsp_marauder_standard":5,
 		"nsp_galaxy_standard":5,
-		"nsp_pinnacle_standard":5,
 		"nsp_defiant_experimental":2.5,
+		"nsp_pinnacle_standard":5,
+		"nsp_matterhorn_standard": 2.5,
 
 		"nsp_scintillation_standard":1.5
 	},
