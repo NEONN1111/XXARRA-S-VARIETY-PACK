@@ -4,6 +4,8 @@
   "type": "ENERGY",
   "size": "LARGE",
   "collisionClass": "RAY",
+  "everyFrameEffect":"neon.nsp.data.scripts.weapons.NSP_PhaserBeamEveryFrame",
+  "beamEffect":"neon.nsp.data.scripts.weapons.NSP_PhaserBeamEffect",
   "collisionClassByFighter": "RAY_FIGHTER",
   "turretSprite": "graphics/weapons/nsp_phaser_turret.png",
   "turretGlowSprite": "graphics/weapons/nsp_phaser_turret_glow.png",

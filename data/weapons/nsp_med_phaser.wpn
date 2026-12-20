@@ -1,0 +1,54 @@
+{
+  "id": "nsp_med_phaser",
+  "specClass": "beam",
+  "type": "ENERGY",
+  "size": "MEDIUM",
+  "collisionClass": "RAY",
+  "everyFrameEffect":"neon.nsp.data.scripts.weapons.NSP_PhaserBeamEveryFrame",
+  "beamEffect":"neon.nsp.data.scripts.weapons.NSP_PhaserBeamEffect",
+  "collisionClassByFighter": "RAY_FIGHTER",
+  "turretSprite": "graphics/weapons/nsp_med_phaser_turret.png",
+  "turretGlowSprite": "graphics/weapons/nsp_med_phaser_turret_glow.png",
+  "hardpointSprite": "graphics/weapons/nsp_med_phaser_hardpoint.png",
+  "hardpointGlowSprite": "graphics/weapons/nsp_med_phaser_hardpoint_glow.png",
+  "glowColor": [
+    255,
+    75,
+    0,
+    255
+  ],
+  "hitGlowRadius": 0,
+  "turretOffsets": [
+    10.5,
+    0
+  ],
+  "turretAngleOffsets": [
+    0
+  ],
+  "hardpointOffsets": [
+    8.5,
+    0
+  ],
+  "hardpointAngleOffsets": [
+    0
+  ],
+  "fringeColor": [
+    255,
+    75,
+    0,
+    255
+  ],
+  "coreColor": [
+    255,
+    240,
+    200,
+    255
+  ],
+  "width": 20,
+  "textureType": LASER,
+  "textureScrollSpeed": 512,
+  "pixelsPerTexel": 1,
+  "beamFireOnlyOnFullCharge":true,
+  #"fireSoundOne": "nsp_HELIOS_charge",
+  "fireSoundTwo": "nsp_HELIOS_fire"
+}
