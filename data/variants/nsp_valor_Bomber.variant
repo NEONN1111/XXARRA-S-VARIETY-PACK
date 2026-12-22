@@ -13,9 +13,7 @@
       "autofire": true,
       "mode": "LINKED",
       "weapons": {
-        "WS 001": "nsp_builtin_phaser5",
-        "WS 002": "nsp_builtin_phaser5",
-        "WS 003": "nsp_builtin_phaser5"
+        "WS 001": "nsp_builtin_phaser5"
       }
     },
     {

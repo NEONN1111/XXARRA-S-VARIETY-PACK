@@ -3,9 +3,9 @@
   "specClass": "beam",
   "type": "ENERGY",
   "size": "MEDIUM",
+  "beamEffect": "neon.nsp.data.scripts.weapons.NSP_PhaserBeamEffect",
+  "everyFrameEffect": "neon.nsp.data.scripts.weapons.NSP_PhaserBeamEveryFrame",
   "collisionClass": "RAY",
-  "everyFrameEffect":"neon.nsp.data.scripts.weapons.NSP_PhaserBeamEveryFrame",
-  "beamEffect":"neon.nsp.data.scripts.weapons.NSP_PhaserBeamEffect",
   "collisionClassByFighter": "RAY_FIGHTER",
   "turretSprite": "graphics/weapons/nsp_med_phaser_turret.png",
   "turretGlowSprite": "graphics/weapons/nsp_med_phaser_turret_glow.png",
@@ -32,6 +32,7 @@
   "hardpointAngleOffsets": [
     0
   ],
+  "beamFireOnlyOnFullCharge": true,
   "fringeColor": [
     255,
     75,
@@ -48,7 +49,5 @@
   "textureType": LASER,
   "textureScrollSpeed": 512,
   "pixelsPerTexel": 1,
-  "beamFireOnlyOnFullCharge":true,
-  #"fireSoundOne": "nsp_HELIOS_charge",
   "fireSoundTwo": "nsp_HELIOS_fire"
 }
