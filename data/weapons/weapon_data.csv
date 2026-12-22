@@ -35,7 +35,7 @@ Integrated Particle Cannon (I),nsp_builtin_phaser,,,12000,800,700,,,,200,999,,,,
 Integrated Particle Cannon (II),nsp_builtin_phaser2,,,12000,800,600,,,,200,999,,,,ENERGY,,300,0.63,0.2,1,2,,,,,5000,,,,,,,"SYSTEM,SHOW_IN_CODEX,PD,PD_ALSO",codex_unlockable,,,,General,,,,,Will target missiles and fighters if no other targets are in range.,,,,,
 Integrated Particle Cannon (III),nsp_builtin_phaser3,,,12000,800,500,,,,200,999,,,,ENERGY,,250,0.63,0.2,1,2,,,,,5000,,,,,,,"SYSTEM,SHOW_IN_CODEX,PD,PD_ALSO",codex_unlockable,,,,General,,,,,Will target missiles and fighters if no other targets are in range.,,,,,
 Integrated Particle Cannon (IIII),nsp_builtin_phaser4,,,12000,700,400,,,,200,999,,,,ENERGY,,80,0.63,0.2,1,1,,,,,5000,,,,,,,"SYSTEM,SHOW_IN_CODEX,PD,PD_ALSO",codex_unlockable,,,,General,,,,,Will target missiles and fighters if no other targets are in range.,,,,,
-Integrated Particle Cannon (FIghter),nsp_builtin_phaser5,,,12000,650,600,,,0,200,999,,,,ENERGY,,10,0.63,0.2,1,4,,,,,5000,,,,,,,"SYSTEM,SHOW_IN_CODEX,PD,PD_ALSO","energy14, beam10, codex_unlockable",,,,General,,,,,,,,,,20
+Integrated Particle Cannon (Fighter),nsp_builtin_phaser5,,,12000,650,600,,,0,200,999,,,,ENERGY,,10,0.63,0.2,1,4,,,,,5000,,,,,,,"SYSTEM,SHOW_IN_CODEX,PD,PD_ALSO","energy14, beam10, codex_unlockable",,,,General,,,,,,,,,,20
 ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 #THREAT,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 Borer ,nsp_threatbore,0,,3000,900,,250,,200,5,16,,,,HIGH_EXPLOSIVE,250,,,3,3,0.5,0,10,5,10,,500,,,400,,,,"he18, threat, no_sell, restricted, no_dealer",,Threat,,Anti Armor,,,,,,,,,,8
