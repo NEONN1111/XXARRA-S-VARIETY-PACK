@@ -46,9 +46,7 @@
         "WS0005": "breach",
         "WS0006": "breach",
         "WS0007": "breach",
-        "WS0008": "breach",
-        "WS0021": "nsp_angurvadal",
-        "WS0022": "nsp_angurvadal"
+        "WS0008": "breach"
       }
     },
     {
@@ -63,16 +61,19 @@
       "autofire": true,
       "mode": "LINKED",
       "weapons": {
-        "WS0019": "heavyac",
-        "WS0020": "heavyac",
-        "WS0030": "heavyac",
-        "WS0031": "heavyac"
+        "WS0021": "mjolnir",
+        "WS0022": "mjolnir"
       }
     },
     {
       "autofire": true,
       "mode": "LINKED",
-      "weapons": {}
+      "weapons": {
+        "WS0019": "heavyac",
+        "WS0020": "heavyac",
+        "WS0030": "heavyac",
+        "WS0031": "heavyac"
+      }
     },
     {
       "autofire": true,

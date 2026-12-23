@@ -23,13 +23,11 @@
     "nsp_massivehull",
     "eccm"
   ],
-  "builtInWings": [
-  ],
   "builtInWeapons": {
     "ADJ1": "nsp_tyrfing",
     "ADJ2": "nsp_tyrfing",
-    "WS0021": "nsp_angurvadal",
-    "WS0022": "nsp_angurvadal",
+    "WS0021": "mjolnir",
+    "WS0022": "mjolnir",
     "WS0023": "nsp_tyrfing",
     "WS0029": "nsp_tyrfing"
   },
