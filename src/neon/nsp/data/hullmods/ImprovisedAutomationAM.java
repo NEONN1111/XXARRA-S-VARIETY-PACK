@@ -53,12 +53,20 @@ public class ImprovisedAutomationAM extends BaseHullMod {
         return 0;
     }
 
+    public String getDescriptionParam(int index, ShipAPI.HullSize hullSize) {
+        return null;
+    }
+
+    @Override
+    public boolean shouldAddDescriptionToTooltip(ShipAPI.HullSize hullSize, ShipAPI ship, boolean isForModSpec) {
+        return false;
+    }
 
     @Override
     public void addPostDescriptionSection(TooltipMakerAPI tooltip, ShipAPI.HullSize hullSize, ShipAPI ship, float width, boolean isForModSpec) {
 
-        tooltip.addPara("This ship is equipped with a rudimentary, yet advanced form of Automation, born out of the desperation of an stranded Hegemony fleet." ,5f);
-        tooltip.addSectionHeading("Incompatibilites", Alignment.MID, 5f);
+        tooltip.addPara("This ship is equipped with a sophisticated but experimental form of automation, born out of the work of \"rogue\" League engineers. However, close examination of the systems architecture identifies a number of elements that seem beyond the acumen of the League's engineering base, suggesting the involvement of outside assistance." ,5f);
+        tooltip.addSectionHeading("Incompatibilities", Alignment.MID, 5f);
         tooltip.addPara("Due to the nature of these modifications, they are incompatible with %s.", 5f, Misc.getNegativeHighlightColor(),
                 getHullmodName("safetyoverrides"));
         tooltip.addSectionHeading("AI Core Limitations", Alignment.MID, 5f);
