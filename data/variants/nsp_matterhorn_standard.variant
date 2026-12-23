@@ -3,7 +3,7 @@
   "hullId": "nsp_matterhorn",
   "displayName": "Standard",
   "goalVariant": true,
-  "fluxCapacitors": 28,
+  "fluxCapacitors": 27,
   "fluxVents": 45,
   "quality": 1,
   "permaMods": [],
@@ -17,9 +17,16 @@
     {
       "autofire": true,
       "mode": "LINKED",
+      "weapons": {}
+    },
+    {
+      "autofire": false,
+      "mode": "ALTERNATING",
       "weapons": {
         "WS0009": "taclaser",
-        "WS0010": "taclaser"
+        "WS0010": "taclaser",
+        "WS0030": "typhoon",
+        "WS0031": "typhoon"
       }
     },
     {
@@ -67,8 +74,15 @@
         "WS0015": "heavyburst",
         "WS0016": "heavyburst",
         "WS0017": "heavyburst",
-        "WS0018": "pdlaser"
+        "WS0018": "pdlaser",
+        "WS0027": "pdlaser",
+        "WS0028": "pdlaser"
       }
+    },
+    {
+      "autofire": false,
+      "mode": "LINKED",
+      "weapons": {}
     }
   ],
   "modules": [],

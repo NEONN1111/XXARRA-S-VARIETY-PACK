@@ -26,7 +26,9 @@
     "WS0023": "nsp_builtin_phaser2",
     "WS0024": "nsp_builtin_phaser2",
     "WS0025": "nsp_builtin_phaser2",
-    "WS0026": "nsp_builtin_phaser2"
+    "WS0026": "nsp_builtin_phaser2",
+    "WS0032": "nsp_matterhorn_deco1",
+    "WS0034": "nsp_matterhorn_deco2"
   },
   "weaponSlots": [
     {
@@ -298,6 +300,60 @@
       "arc": 120,
       "angle": -24.5,
       "locations": [165.5, -76]
+    },
+    {
+      "id": "WS0027",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 120,
+      "angle": 40,
+      "locations": [111.5, 109]
+    },
+    {
+      "id": "WS0028",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 120,
+      "angle": -40,
+      "locations": [111.5, -109]
+    },
+    {
+      "id": "WS0030",
+      "size": "MEDIUM",
+      "type": "MISSILE",
+      "mount": "HARDPOINT",
+      "arc": 5,
+      "angle": 0,
+      "locations": [137.5, 111]
+    },
+    {
+      "id": "WS0031",
+      "size": "MEDIUM",
+      "type": "MISSILE",
+      "mount": "HARDPOINT",
+      "arc": 5,
+      "angle": -0,
+      "locations": [137.5, -111]
+    },
+    {
+      "id": "WS0032",
+      "size": "LARGE",
+      "type": "DECORATIVE",
+      "mount": "TURRET",
+      "arc": 0,
+      "angle": 0,
+      "locations": [140, 109]
+    },
+    {
+      "id": "WS0034",
+      "size": "LARGE",
+      "type": "DECORATIVE",
+      "mount": "TURRET",
+      "arc": 0,
+      "angle": -0,
+      "locations": [140, -109]
     }
   ],
   "engineSlots": [

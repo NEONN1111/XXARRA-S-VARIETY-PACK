@@ -13,13 +13,16 @@
       "autofire": true,
       "mode": "LINKED",
       "weapons": {
-        "WS 001": "nsp_builtin_phaser5"
+        "WS 002": "nsp_builtin_phaser5",
+        "WS 003": "nsp_builtin_phaser5"
       }
     },
     {
-      "autofire": false,
+      "autofire": true,
       "mode": "LINKED",
-      "weapons": {}
+      "weapons": {
+        "WS 000": "irpulse_fighter"
+      }
     }
   ],
   "modules": [],

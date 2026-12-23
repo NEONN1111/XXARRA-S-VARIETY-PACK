@@ -17,7 +17,7 @@
       }
     },
     {
-      "autofire": false,
+      "autofire": true,
       "mode": "LINKED",
       "weapons": {
         "WS 000": "nsp_plasmatorp_fighter"
