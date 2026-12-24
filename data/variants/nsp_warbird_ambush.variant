@@ -3,53 +3,55 @@
   "hullId": "nsp_warbird",
   "displayName": "Ambush",
   "goalVariant": true,
-  "fluxCapacitors": 9,
+  "fluxCapacitors": 24,
   "fluxVents": 30,
   "quality": 1,
   "permaMods": [],
   "hullMods": [
-    "blast_doors"
+    "blast_doors",
+    "armoredweapons"
   ],
   "weaponGroups": [
     {
-      "autofire": false,
+      "autofire": true,
       "mode": "LINKED",
       "weapons": {
-        "WS0005": "autopulse"
+        "WS0001": "pulselaser",
+        "WS0002": "pulselaser"
       }
     },
     {
       "autofire": false,
-      "mode": "LINKED",
+      "mode": "ALTERNATING",
       "weapons": {
-        "WS0001": "miningblaster",
-        "WS0002": "miningblaster"
+        "WS0005": "cyclone"
+      }
+    },
+    {
+      "autofire": false,
+      "mode": "ALTERNATING",
+      "weapons": {
+        "WS0006": "sabot",
+        "WS0007": "sabot"
       }
     },
     {
       "autofire": true,
       "mode": "LINKED",
       "weapons": {
-        "WS0003": "heavymg",
-        "WS0004": "heavymg"
+        "WS0003": "phasebeam",
+        "WS0004": "phasebeam"
       }
     },
     {
       "autofire": true,
       "mode": "LINKED",
       "weapons": {
-        "WS0008": "vulcan",
-        "WS0009": "vulcan",
-        "WS0010": "vulcan",
-        "WS0011": "vulcan",
-        "WS0012": "vulcan",
-        "WS0013": "vulcan"
+        "WS0010": "lrpdlaser",
+        "WS0011": "lrpdlaser",
+        "WS0012": "lrpdlaser",
+        "WS0013": "lrpdlaser"
       }
-    },
-    {
-      "autofire": false,
-      "mode": "LINKED",
-      "weapons": {}
     },
     {
       "autofire": false,

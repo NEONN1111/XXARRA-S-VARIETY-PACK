@@ -3,10 +3,10 @@
   "hullId": "nsp_warbird",
   "hullSize": "CRUISER",
   "spriteName": "graphics/ships/nsp_t'liss.png",
-  "style": "LOW_TECH",
+  "style": "ABS_DMN",
   "height": 232,
-  "width": 304,
-  "center": [152, 116],
+  "width": 305,
+  "center": [152, 128],
   "collisionRadius": 207.5,
   "shieldCenter": [0, 0],
   "shieldRadius": 206,
@@ -18,38 +18,38 @@
     {
       "id": "WS0001",
       "size": "MEDIUM",
-      "type": "HYBRID",
+      "type": "ENERGY",
       "mount": "TURRET",
       "arc": 90,
       "angle": 33.5,
-      "locations": [11, 51]
+      "locations": [1, 51]
     },
     {
       "id": "WS0002",
       "size": "MEDIUM",
-      "type": "HYBRID",
+      "type": "ENERGY",
       "mount": "TURRET",
       "arc": 90,
       "angle": -33.5,
-      "locations": [11, -51]
+      "locations": [1, -51]
     },
     {
       "id": "WS0003",
       "size": "MEDIUM",
-      "type": "BALLISTIC",
+      "type": "ENERGY",
       "mount": "TURRET",
       "arc": 90,
       "angle": 22,
-      "locations": [39, 33]
+      "locations": [29, 33]
     },
     {
       "id": "WS0004",
       "size": "MEDIUM",
-      "type": "BALLISTIC",
+      "type": "ENERGY",
       "mount": "TURRET",
       "arc": 90,
       "angle": -22,
-      "locations": [39, -33]
+      "locations": [29, -33]
     },
     {
       "id": "WS0005",
@@ -58,7 +58,7 @@
       "mount": "HARDPOINT",
       "arc": 5,
       "angle": 0,
-      "locations": [79, -0]
+      "locations": [67, 0]
     },
     {
       "id": "WS0006",
@@ -67,7 +67,7 @@
       "mount": "HARDPOINT",
       "arc": 5,
       "angle": 0,
-      "locations": [77, 43]
+      "locations": [65, 43]
     },
     {
       "id": "WS0007",
@@ -76,167 +76,183 @@
       "mount": "HARDPOINT",
       "arc": 5,
       "angle": -0,
-      "locations": [77, -43]
-    },
-    {
-      "id": "WS0008",
-      "size": "SMALL",
-      "type": "BALLISTIC",
-      "mount": "TURRET",
-      "arc": 90,
-      "angle": 90,
-      "locations": [10, 73]
-    },
-    {
-      "id": "WS0009",
-      "size": "SMALL",
-      "type": "BALLISTIC",
-      "mount": "TURRET",
-      "arc": 90,
-      "angle": -90,
-      "locations": [10, -73]
+      "locations": [65, -43]
     },
     {
       "id": "WS0010",
       "size": "SMALL",
-      "type": "BALLISTIC",
+      "type": "ENERGY",
       "mount": "TURRET",
       "arc": 90,
       "angle": 161.5,
-      "locations": [-75, 45]
+      "locations": [-85, 45]
     },
     {
       "id": "WS0011",
       "size": "SMALL",
-      "type": "BALLISTIC",
+      "type": "ENERGY",
       "mount": "TURRET",
       "arc": 90,
       "angle": -161.5,
-      "locations": [-75, -45]
+      "locations": [-85, -45]
     },
     {
       "id": "WS0012",
       "size": "SMALL",
-      "type": "BALLISTIC",
+      "type": "ENERGY",
       "mount": "TURRET",
       "arc": 120,
-      "angle": 45,
-      "locations": [76, 125]
+      "angle": 19,
+      "locations": [35, 84]
     },
     {
       "id": "WS0013",
       "size": "SMALL",
-      "type": "BALLISTIC",
+      "type": "ENERGY",
       "mount": "TURRET",
       "arc": 120,
-      "angle": -45,
-      "locations": [76, -125]
+      "angle": -19,
+      "locations": [35, -84]
     }
   ],
   "engineSlots": [
     {
-      "location": [-101.5, 28.5],
+      "location": [-113.5, 28.5],
       "length": 30,
       "width": 10,
       "angle": 180,
       "contrailSize": 30,
-      "style": "LOW_TECH"
+      "style": "CUSTOM",
+      "styleId": "ABS_DMN2"
     },
     {
-      "location": [-101.5, -28.5],
+      "location": [-113.5, -28.5],
       "length": 30,
       "width": 10,
       "angle": -180,
       "contrailSize": 30,
-      "style": "LOW_TECH"
+      "style": "CUSTOM",
+      "styleId": "ABS_DMN2"
     },
     {
-      "location": [-102, 21],
+      "location": [-114, 21],
       "length": 40,
       "width": 10,
       "angle": 180,
       "contrailSize": 30,
-      "style": "LOW_TECH"
+      "style": "CUSTOM",
+      "styleId": "ABS_DMN2"
     },
     {
-      "location": [-102, -21],
+      "location": [-114, -21],
       "length": 40,
       "width": 10,
       "angle": -180,
       "contrailSize": 30,
-      "style": "LOW_TECH"
+      "style": "CUSTOM",
+      "styleId": "ABS_DMN2"
     },
     {
-      "location": [-103, 13.5],
+      "location": [-115, 13.5],
       "length": 50,
       "width": 10,
       "angle": 180,
       "contrailSize": 30,
-      "style": "LOW_TECH"
+      "style": "CUSTOM",
+      "styleId": "ABS_DMN2"
     },
     {
-      "location": [-103, -13.5],
+      "location": [-115, -13.5],
       "length": 50,
       "width": 10,
       "angle": -180,
       "contrailSize": 30,
-      "style": "LOW_TECH"
+      "style": "CUSTOM",
+      "styleId": "ABS_DMN2"
+    },
+    {
+      "location": [-72, 127],
+      "length": 50,
+      "width": 10,
+      "angle": 180,
+      "contrailSize": 30,
+      "style": "CUSTOM",
+      "styleId": "ABS_DMN2"
+    },
+    {
+      "location": [-72, -127],
+      "length": 50,
+      "width": 10,
+      "angle": -180,
+      "contrailSize": 30,
+      "style": "CUSTOM",
+      "styleId": "ABS_DMN2"
     }
   ],
   "bounds": [
-    95.5, -15,
-    97, -18.5,
-    88.5, -34.5,
-    49, -67,
-    48.5, -70.5,
-    41, -76,
-    75, -113.5,
-    108, -116,
-    115, -127.5,
-    103.5, -137.5,
-    -23, -138,
-    -28, -140,
-    -57.5, -140,
-    -63, -129,
-    -59.5, -127.5,
-    -58, -117,
-    18.5, -116.5,
-    19, -109.5,
-    -16, -86,
-    -23, -85,
-    -78.5, -53,
-    -91, -52.5,
-    -110, -47,
-    -100.5, -33,
-    -104, -9.5,
-    -100, -5,
-    -114, -4.5,
-    -114, 4.5,
-    -100, 5,
-    -104, 9.5,
-    -100.5, 33,
-    -110, 47,
-    -91, 52.5,
-    -78.5, 53,
-    -23, 85,
-    -16, 86,
-    19, 109.5,
-    18.5, 116.5,
-    -58, 117,
-    -59.5, 127.5,
-    -63, 129,
-    -57.5, 140,
-    -28, 140,
-    -23, 138,
-    103.5, 137.5,
-    115, 127.5,
-    108, 116,
-    75, 113.5,
-    41, 76,
-    48.5, 70.5,
-    49, 67,
-    88.5, 34.5,
-    97, 18.5,
-    95.5, 15
+    86.5, -18.5,
+    72, -38,
+    75, -39,
+    75, -47,
+    65, -50,
+    65, -51.5,
+    45, -64,
+    46, -80,
+    50.5, -93,
+    57.5, -105,
+    64, -106,
+    68, -111.5,
+    75.5, -114.5,
+    81, -114.5,
+    91, -122.5,
+    91, -134,
+    82, -140.5,
+    -46.5, -144.5,
+    -51.5, -139,
+    -66.5, -137.5,
+    -71, -131,
+    -71.5, -123,
+    -67.5, -116.5,
+    -28.5, -109.5,
+    -28.5, -97,
+    -43, -81,
+    -81.5, -55.5,
+    -120, -48,
+    -110.5, -32.5,
+    -113, -30.5,
+    -114, -5,
+    -125, -3,
+    -125, 3,
+    -114, 5,
+    -113, 30.5,
+    -110.5, 32.5,
+    -120, 48,
+    -81.5, 55.5,
+    -43, 81,
+    -28.5, 97,
+    -28.5, 109.5,
+    -67.5, 116.5,
+    -71.5, 123,
+    -71, 131,
+    -66.5, 137.5,
+    -51.5, 139,
+    -46.5, 144.5,
+    82, 140.5,
+    91, 134,
+    91, 122.5,
+    81, 114.5,
+    75.5, 114.5,
+    68, 111.5,
+    64, 106,
+    57.5, 105,
+    50.5, 93,
+    46, 80,
+    45, 64,
+    65, 51.5,
+    65, 50,
+    75, 47,
+    75, 39,
+    72, 38,
+    86.5, 18.5
   ]
 }

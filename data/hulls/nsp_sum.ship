@@ -18,7 +18,7 @@
     "solar_shielding"
   ],
   "builtInWeapons": {
-    "WS0005": "nsp_builtin_phaser"
+    "WS0005": "nsp_builtin_phaser3"
   },
   "weaponSlots": [
     {

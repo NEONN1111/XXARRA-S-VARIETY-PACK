@@ -93,7 +93,7 @@ Hammerhead (LP),nsp_hammerhead_pather,Destroyer,Luddic Path,burndrive,10,5000,50
 ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 #STAR TREK,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-Matterhorn,nsp_matterhorn,Exploration Capital,High Tech,nsp_insyswarp,28,20000,1400,22000,30000,1200,350,4,40,15,15,15,15,2900,OMNI,,200,0.3,0.7,,,500,1500,800,1000,5,30,8,1000000,3,25,900,0.25,60,60,"CARRIER, COMBAT, NO_AUTO_ESCORT","unique_bp, merc, ind",,0.4,2,4,,64,,,,,,,
+Matterhorn,nsp_matterhorn,Exploration Capital,High Tech,nsp_insyswarp,28,20000,1400,22000,30000,1200,375,4,40,15,15,15,15,2900,OMNI,,200,0.3,0.7,,,500,1500,800,1000,5,30,8,1000000,3,25,900,0.25,60,60,"CARRIER, COMBAT, NO_AUTO_ESCORT","unique_bp, merc, ind",,0.4,2,4,,64,,,,,,,
 Pinnacle,nsp_pinnacle,Exploration Capital,High Tech,nsp_insyswarp,28,15000,1200,22000,30000,1000,240,1,45,15,15,15,15,2900,OMNI,,360,0.3,0.8,,,400,1000,600,800,5,30,8,800000,3,25,700,0.25,40,40,"CARRIER, COMBAT, NO_AUTO_ESCORT","unique_bp, merc, ind",,0.4,2,4,,64,,,,,,,
 Culmination,nsp_galaxy,Exploration Battlecruiser,High Tech,nsp_insyswarp,22,12000,900,18000,30000,1200,230,2,50,30,15,25,20,2300,OMNI,,360,0.4,0.9,,,300,900,500,800,6,30,8,480000,3,30,600,0.25,35,35,"CARRIER, COMBAT, NO_AUTO_ESCORT","unique_bp, merc, ind",,0.5,2,4,,64,,,,,,,
 Meridian,nsp_defiant,Heavy Cruiser,High Tech,plasmajets,18,12000,2500,14000,30000,1400,165,,60,20,15,20,20,2000,OMNI,,200,0.4,0.8,,,200,450,250,200,7,30,8,240000,3,40,480,0.30,35,35,DO_NOT_TURN_TO_ARMOR,"unique_bp, merc, ind",,0.5,2,4,,64,,,,,,,

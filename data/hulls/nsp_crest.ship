@@ -17,7 +17,7 @@
     "nsp_hyperdrive"
   ],
   "builtInWeapons": {
-    "WS0013": "nsp_builtin_phaser4"
+    "WS0013": "nsp_builtin_phaser"
   },
   "weaponSlots": [
     {

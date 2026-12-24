@@ -77,6 +77,7 @@
 			"NSP_empblast_core":"graphics/fx/nsp_empblast_core.png",
 			"NSP_empblast_fringe":"graphics/fx/nsp_empblast_fringe.png",
 			"NSP_trails_foggy":"graphics/fx/nsp_trails_foggy.png",
+			"NSP_Ripple":"graphics/fx/nsp_ripple.png",
         },
 		"subsystems":{
 			"DPO_engines":"graphics/shipsystems/subsystems/nsp_DPO_engines.png",
