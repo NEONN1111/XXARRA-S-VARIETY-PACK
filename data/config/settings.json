@@ -5,8 +5,7 @@
 	# these allow you to pick a specific skill you want
 	# turn it up if you want everything in every save,
 	# instead of leaving it up to chance
-	
-	"nsp_InvictaHasRandomThoughts":true, #V: depricated?
+				
 	"plugins":{
 		"nsp_mk1CombatPlugin":"neon.nsp.data.scripts.plugins.nsp_mk1CombatPlugin",
         "NSP_shipExplosion":"neon.nsp.data.plugins.NSP_shipExplosion",
@@ -77,7 +76,6 @@
 			"NSP_empblast_core":"graphics/fx/nsp_empblast_core.png",
 			"NSP_empblast_fringe":"graphics/fx/nsp_empblast_fringe.png",
 			"NSP_trails_foggy":"graphics/fx/nsp_trails_foggy.png",
-			"NSP_Ripple":"graphics/fx/nsp_ripple.png",
         },
 		"subsystems":{
 			"DPO_engines":"graphics/shipsystems/subsystems/nsp_DPO_engines.png",

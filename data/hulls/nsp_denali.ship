@@ -1,0 +1,298 @@
+{
+  "hullName": "Denali",
+  "hullId": "nsp_denali",
+  "hullSize": "CRUISER",
+  "spriteName": "graphics/ships/nsp_denali.png",
+  "style": "HIGH_TECH",
+  "height": 303,
+  "width": 152,
+  "center": [76, 151.5],
+  "collisionRadius": 164,
+  "shieldCenter": [-6.5, 0],
+  "shieldRadius": 184.5,
+  "viewOffset": 0,
+  "builtInMods": [
+    "hiressensors",
+    "surveying_equipment",
+    "nsp_hyperdrive"
+  ],
+  "builtInWings": [
+    "nsp_deltaflyer_wing_builtin",
+    "nsp_deltaflyer_wing_builtin"
+  ],
+  "builtInWeapons": {
+    "WS0012": "nsp_builtin_phaser3",
+    "WS0013": "nsp_builtin_phaser3",
+    "WS0014": "nsp_builtin_phaser3"
+  },
+  "weaponSlots": [
+    {
+      "id": "WS0001",
+      "size": "MEDIUM",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 120,
+      "angle": 35.5,
+      "locations": [52.5, 31]
+    },
+    {
+      "id": "WS0002",
+      "size": "MEDIUM",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 120,
+      "angle": -35.5,
+      "locations": [52.5, -31]
+    },
+    {
+      "id": "WS0003",
+      "size": "MEDIUM",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 120,
+      "angle": 0,
+      "locations": [79.5, 0]
+    },
+    {
+      "id": "WS0005",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 120,
+      "angle": 43,
+      "locations": [91.5, 21]
+    },
+    {
+      "id": "WS0006",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 120,
+      "angle": -43,
+      "locations": [91.5, -21]
+    },
+    {
+      "id": "WS0004",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 120,
+      "angle": 50,
+      "locations": [29.5, 47]
+    },
+    {
+      "id": "WS0007",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 120,
+      "angle": -50,
+      "locations": [29.5, -47]
+    },
+    {
+      "id": "WS0008",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 120,
+      "angle": 108,
+      "locations": [8.5, 54]
+    },
+    {
+      "id": "WS0009",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 120,
+      "angle": -108,
+      "locations": [8.5, -54]
+    },
+    {
+      "id": "WS0010",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 200,
+      "angle": -133.5,
+      "locations": [-110.5, -55]
+    },
+    {
+      "id": "WS0011",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 200,
+      "angle": 133.5,
+      "locations": [-110.5, 55]
+    },
+    {
+      "id": "LB 1",
+      "size": "LARGE",
+      "type": "LAUNCH_BAY",
+      "mount": "HIDDEN",
+      "arc": 360,
+      "angle": 0,
+      "locations": [
+        -10, 48.5,
+        -7.5, 53.5,
+        -14.5, 47.5
+      ]
+    },
+    {
+      "id": "LB 2",
+      "size": "LARGE",
+      "type": "LAUNCH_BAY",
+      "mount": "HIDDEN",
+      "arc": 360,
+      "angle": 0,
+      "locations": [
+        -11, -49.5,
+        -16, -48,
+        -8.5, -54.5
+      ]
+    },
+    {
+      "id": "WS0012",
+      "size": "LARGE",
+      "type": "BUILT_IN",
+      "mount": "HIDDEN",
+      "arc": 120,
+      "angle": 0,
+      "locations": [134.5, 0]
+    },
+    {
+      "id": "WS0013",
+      "size": "LARGE",
+      "type": "BUILT_IN",
+      "mount": "HIDDEN",
+      "arc": 120,
+      "angle": 29.5,
+      "locations": [127.5, 16]
+    },
+    {
+      "id": "WS0014",
+      "size": "LARGE",
+      "type": "BUILT_IN",
+      "mount": "HIDDEN",
+      "arc": 120,
+      "angle": -29.5,
+      "locations": [127.5, -16]
+    }
+  ],
+  "engineSlots": [
+    {
+      "location": [-146, 38.5],
+      "length": 30,
+      "width": 10,
+      "angle": 180,
+      "contrailSize": 30,
+      "style": "HIGH_TECH"
+    },
+    {
+      "location": [-146, -38.5],
+      "length": 30,
+      "width": 10,
+      "angle": -180,
+      "contrailSize": 30,
+      "style": "HIGH_TECH"
+    },
+    {
+      "location": [-140, 45.5],
+      "length": 30,
+      "width": 10,
+      "angle": 180,
+      "contrailSize": 30,
+      "style": "HIGH_TECH"
+    },
+    {
+      "location": [-140, -45.5],
+      "length": 30,
+      "width": 10,
+      "angle": -180,
+      "contrailSize": 30,
+      "style": "HIGH_TECH"
+    },
+    {
+      "location": [-135.5, 51],
+      "length": 30,
+      "width": 10,
+      "angle": 180,
+      "contrailSize": 30,
+      "style": "HIGH_TECH"
+    },
+    {
+      "location": [-135.5, -51],
+      "length": 30,
+      "width": 10,
+      "angle": -180,
+      "contrailSize": 30,
+      "style": "HIGH_TECH"
+    },
+    {
+      "location": [-130.5, 56.5],
+      "length": 30,
+      "width": 10,
+      "angle": 180,
+      "contrailSize": 30,
+      "style": "HIGH_TECH"
+    },
+    {
+      "location": [-130.5, -56.5],
+      "length": 30,
+      "width": 10,
+      "angle": -180,
+      "contrailSize": 30,
+      "style": "HIGH_TECH"
+    },
+    {
+      "location": [-126.5, 61.5],
+      "length": 30,
+      "width": 10,
+      "angle": 180,
+      "contrailSize": 30,
+      "style": "HIGH_TECH"
+    },
+    {
+      "location": [-126.5, -61.5],
+      "length": 30,
+      "width": 10,
+      "angle": -180,
+      "contrailSize": 30,
+      "style": "HIGH_TECH"
+    }
+  ],
+  "bounds": [
+    150.5, -4,
+    142, -12.5,
+    124, -22,
+    96, -33.5,
+    2, -65.5,
+    -20.5, -50.5,
+    -20.5, -53,
+    -42, -30.5,
+    -52, -37,
+    -31, -59,
+    -117.5, -69.5,
+    -145.5, -36,
+    -106.5, -33.5,
+    -100, -22.5,
+    -121, -21.5,
+    -146, -8,
+    -146, 8,
+    -121, 21.5,
+    -100, 22.5,
+    -106.5, 33.5,
+    -145.5, 36,
+    -117.5, 69.5,
+    -31, 59,
+    -52, 37,
+    -42, 30.5,
+    -20.5, 53,
+    -20.5, 50.5,
+    2, 65.5,
+    96, 33.5,
+    124, 22,
+    142, 12.5,
+    150.5, 4
+  ]
+}
