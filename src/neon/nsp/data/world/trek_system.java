@@ -21,16 +21,16 @@ import com.fs.starfarer.campaign.econ.Market;
 import com.fs.starfarer.campaign.econ.Submarket;
 import neon.nsp.data.scripts.starsystems.NSP_addMarketplace;
 import neon.nsp.data.ids.NSP_IDs;
+import org.lwjgl.util.vector.Vector2f;
 
 public class trek_system {
 
-	public void generate(SectorAPI sector) {	
-		
-		StarSystemAPI system = sector.createStarSystem("Mane");
+	public void generate(SectorAPI sector) {
+		StarSystemAPI system = Global.getSector().createStarSystem("Mane");
+		system.addTag(Tags.THEME_CORE_POPULATED);
+
 		system.getLocation().set(-46460,-11600);
 		LocationAPI hyper = Global.getSector().getHyperspace();
-
-		system.addTag(Tags.THEME_CORE_POPULATED);
 		
 		system.setBackgroundTextureFilename("graphics/backgrounds/background3.jpg");
 		
@@ -90,6 +90,7 @@ public class trek_system {
 
         bajor.setMarket(bajor_Marketplace);
         bajor_Marketplace.reapplyIndustries();
+		bajor_Marketplace.setSurveyLevel(MarketAPI.SurveyLevel.FULL);
 
 		PlanetAPI moon1 = system.addPlanet("moon1", bajor, "Baradi", "barren", 160, 25, 250, 25);
 
@@ -134,6 +135,7 @@ public class trek_system {
 
 		moon3.setMarket(moon3_Marketplace);
 		moon3_Marketplace.reapplyIndustries();
+		moon3_Marketplace.setSurveyLevel(MarketAPI.SurveyLevel.FULL);
 		moon3_Marketplace.getIndustry(Industries.ORBITALWORKS).setSpecialItem(new SpecialItemData(Items.CORRUPTED_NANOFORGE, null));
 
 		system.addRingBand(bajor, "misc", "rings_dust0", 256f, 1, new Color(170,210,255,255), 40f, 400, 45f, Terrain.RING, null);
@@ -199,6 +201,7 @@ public class trek_system {
 
 		ds9.setMarket(ds9_Marketplace);
         ds9_Marketplace.reapplyIndustries();
+		ds9_Marketplace.setSurveyLevel(MarketAPI.SurveyLevel.FULL);
 
 		SectorEntityToken gate = system.addCustomEntity("wormhole_gate", "Denorios Gate", Entities.INACTIVE_GATE, null);
 		gate.setCircularOrbit(star, 30, 8000, 300);
@@ -250,6 +253,7 @@ public class trek_system {
 
 		qonos.setMarket(qonos_Marketplace);
 		qonos_Marketplace.reapplyIndustries();
+		qonos_Marketplace.setSurveyLevel(MarketAPI.SurveyLevel.FULL);
 
 		PlanetAPI dorius = system.addPlanet("dorius", star, "Dorius", "ice_giant", 290, 300, 12800, 400);
 
@@ -289,12 +293,16 @@ public class trek_system {
 
 		dorius.setMarket(dorius_Marketplace);
 		dorius_Marketplace.reapplyIndustries();
+		dorius_Marketplace.setSurveyLevel(MarketAPI.SurveyLevel.FULL);
 
 		system.addRingBand(dorius, "misc", "rings_dust0", 256f, 3, new Color(170,210,255,255), 40f, 500, 20f, Terrain.RING, "Crown of Dorius");
 
 		PlanetAPI fringeworld = system.addPlanet("fringe_world", star, "Qoni", "rocky_ice", 15, 35, 15500, 450);
 
 		system.addRingBand(star, "misc", "rings_dust0", 256f, 0, new Color(170,210,255,255), 256f, 16500, 450f, Terrain.RING, null);
+
+		Misc.setAllPlanetsSurveyed(system, true);
+		system.setEnteredByPlayer(true);
 
 		system.autogenerateHyperspaceJumpPoints(true, false);
 	
