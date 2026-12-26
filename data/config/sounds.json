@@ -190,7 +190,7 @@
     ],
 	
     "nsp_plasmatorp_fire":[
-      {"file":"sounds/sfx_wpns_missiles/nsp_plasmatorp_fire.ogg","pitch":1,"volume":0.3},
+      {"file":"sounds/sfx_wpns_missiles/nsp_plasmatorp_fire.ogg","pitch":1,"volume":0.8},
     ],
 	
 	"nsp_HELIOS_charge":[

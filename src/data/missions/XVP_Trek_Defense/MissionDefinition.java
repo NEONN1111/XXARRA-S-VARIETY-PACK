@@ -70,12 +70,12 @@ public class MissionDefinition implements MissionDefinitionPlugin {
 		for (int i = 0; i < 15; i++) {
 			float x = (float) Math.random() * width - width/2;
 			float y = (float) Math.random() * height - height/2;
-			float radius = 100f + (float) Math.random() * 900f; 
+			float radius = 100f + (float) Math.random() * 900f;
 			api.addNebula(x, y, radius);
 		}
 		
 		api.addNebula(minX + width * 0.8f - 1000, minY + height * 0.4f, 2000);
-		api.addNebula(minX + width * 0.8f - 1000, minY + height * 0.5f, 2000);
+		//api.addNebula(minX + width * 0.8f - 1000, minY + height * 0.5f, 2000);
 		
 		api.addObjective(minX + width * 0.8f - 1000, minY + height * 0.4f, "nav_buoy");
 		api.addObjective(minX + width * 0.3f + 1000, minY + height * 0.7f, "comm_relay");

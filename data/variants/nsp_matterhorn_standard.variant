@@ -1,16 +1,14 @@
 {
   "variantId": "nsp_matterhorn_standard",
   "hullId": "nsp_matterhorn",
-  "displayName": "Standard",
+  "displayName": "Frontier",
   "goalVariant": true,
-  "fluxCapacitors": 27,
-  "fluxVents": 45,
+  "fluxCapacitors": 35,
+  "fluxVents": 50,
   "quality": 1,
   "permaMods": [],
   "hullMods": [
-    "armoredweapons",
     "blast_doors",
-    "magazines",
     "targetingunit"
   ],
   "weaponGroups": [
@@ -30,8 +28,14 @@
       "autofire": false,
       "mode": "ALTERNATING",
       "weapons": {
-        "WS0009": "taclaser",
-        "WS0010": "taclaser",
+        "WS0003": "nsp_plasmatorp",
+        "WS0004": "nsp_plasmatorp"
+      }
+    },
+    {
+      "autofire": false,
+      "mode": "LINKED",
+      "weapons": {
         "WS0030": "typhoon",
         "WS0031": "typhoon"
       }
@@ -50,17 +54,17 @@
       "weapons": {
         "WS0001": "nsp_modular_phaser",
         "WS0002": "nsp_modular_phaser",
-        "WS0003": "nsp_modular_phaser",
-        "WS0004": "nsp_modular_phaser"
+        "WS0007": "nsp_builtin_phaser4",
+        "WS0019": "nsp_builtin_phaser4",
+        "WS0020": "nsp_builtin_phaser4"
       }
     },
     {
       "autofire": true,
       "mode": "LINKED",
       "weapons": {
-        "WS0007": "nsp_builtin_phaser4",
-        "WS0019": "nsp_builtin_phaser4",
-        "WS0020": "nsp_builtin_phaser4"
+        "WS0009": "taclaser",
+        "WS0010": "taclaser"
       }
     },
     {
@@ -79,11 +83,6 @@
         "WS0027": "pdlaser",
         "WS0028": "pdlaser"
       }
-    },
-    {
-      "autofire": false,
-      "mode": "LINKED",
-      "weapons": {}
     }
   ],
   "modules": [],
