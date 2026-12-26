@@ -2,9 +2,9 @@
 	"id":"nsp_rammingdrive",
 	"type":"STAT_MOD",
 	"aiType":"CUSTOM",
-	"aiScript":"neon.nsp.data.shipsystems.ai.NSP_ramming_ai",
+	"aiScript":"xxarra.xvp.shipsystems.ai.NSP_ramming_ai",
 	
-	"statsScript":"neon.nsp.data.shipsystems.nsp_ramDrive",
+	"statsScript":"xxarra.xvp.shipsystems.nsp_ramDrive",
 	
 	"engineGlowLengthMult":1.75,
 	"engineGlowWidthMult":1.35,

@@ -3,7 +3,7 @@
     "type":"STAT_MOD",
     "aiType":"TARGETING_FEED",
 
-    "statsScript":"neon.nsp.data.shipsystems.NSP_TimeFieldStats",
+    "statsScript":"xxarra.xvp.shipsystems.NSP_TimeFieldStats",
     "runScriptWhileIdle":true,  # this means unapply() never gets called
 
     "soundFilterType":"LOWPASS",

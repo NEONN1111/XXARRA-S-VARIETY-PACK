@@ -13,6 +13,6 @@
 	"textureScrollSpeed":64.0,
 	"pixelsPerTexel":5.0,
 	"bulletSprite":"graphics/missiles/shell_gauss_cannon.png",
-	"onHitEffect":"neon.nsp.data.scripts.weapons.NSP_tyrfing_hitEffect",
+	"onHitEffect":"xxarra.xvp.weapons.NSP_tyrfing_hitEffect",
 	"passThroughMissiles":true,
 }

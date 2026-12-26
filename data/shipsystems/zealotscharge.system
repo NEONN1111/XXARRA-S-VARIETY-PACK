@@ -3,7 +3,7 @@
 	"type":"STAT_MOD",
 	"aiType":"WEAPON_BOOST",
 	
-	"statsScript":"neon.nsp.data.shipsystems.ZealotChargeStats",
+	"statsScript":"xxarra.xvp.shipsystems.ZealotChargeStats",
         
         "jitterUnderColor":[255,165,90,155],
 	"jitterUnderCopies":25,

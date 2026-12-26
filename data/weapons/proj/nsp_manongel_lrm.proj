@@ -1,7 +1,7 @@
 {
     "id":"nsp_manongel_lrm",
     "specClass":"missile",
-    "onHitEffect":"neon.nsp.data.scripts.weapons.NSP_TrebuchetOnHitEffect",
+    "onHitEffect":"xxarra.xvp.weapons.NSP_TrebuchetOnHitEffect",
     "missileType":"MISSILE",
     "sprite":"graphics/missiles/nsp_manongel_lrm.png",
     "size":[12,40],

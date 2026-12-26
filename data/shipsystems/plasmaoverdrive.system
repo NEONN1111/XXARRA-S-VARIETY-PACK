@@ -3,7 +3,7 @@
 	"type":"ENGINE_MOD",
 	"aiType":"MANEUVERING_JETS",
 	
-	"statsScript":"neon.nsp.data.shipsystems.PlasmaOverdriveNSP",
+	"statsScript":"xxarra.xvp.shipsystems.PlasmaOverdriveNSP",
 	
 	"engineGlowLengthMult":1,
 	"engineGlowWidthMult":1,

@@ -3,7 +3,7 @@
 	"specClass":"projectile",
 	"type":"ENERGY",
 	"size":"LARGE",
-	"everyFrameEffect": "neon.nsp.data.scripts.weapons.UnstableTPCScript",
+	"everyFrameEffect": "xxarra.xvp.weapons.UnstableTPCScript",
 	"turretSprite":"graphics/weapons/onslaught_thermal_turret_base.png",
 	"turretGlowSprite":"",
 	"hardpointSprite":"",

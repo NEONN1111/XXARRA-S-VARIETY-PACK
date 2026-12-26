@@ -14,7 +14,7 @@
 			"name":"Ancients",
 			"difficulty":"Normal",
 			"desc":"Re-awakening from within the cryochambers deep within the heart of your flagship, your head spins as you struggle to get your bearings, and remember how you even got here in the first place. Although hazy, the last memories you seem to have are... running from something, and making an emergency jump of some kind. Now, however many years later, you awaken.",
-			"className":"neon.nsp.data.campaign.customstart.OutOfTimeNSP",
+			"className":"xxarra.xvp.customstart.OutOfTimeNSP",
 			"randomSector":-1,
 		},
 		
@@ -23,7 +23,7 @@
 			"name":"Contact",
 			"difficulty":"Normal",
 			"desc":"You have made contact with something you shouldn't. Something ancient and terrible. The haze still sits in your mind, but it is clearing, slowly. Neither you nor your small crew can remember how this occurred. All you know is that you must now survive.",
-			"className":"neon.nsp.data.campaign.customstart.ContactWithThreat",
+			"className":"xxarra.xvp.customstart.ContactWithThreat",
 			"randomSector":-1,
 		},
 			],

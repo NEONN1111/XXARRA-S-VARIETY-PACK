@@ -3,7 +3,7 @@
 	"specClass":"projectile",
 	"type":"DECORATIVE",
 	"size":"MEDIUM",
-	"everyFrameEffect":"neon.nsp.data.scripts.weapons.NSP_AntimatterInjectorEffect",
+	"everyFrameEffect":"xxarra.xvp.weapons.NSP_AntimatterInjectorEffect",
 	"turretSprite":"",
 	"turretGlowSprite":"",
 	"hardpointSprite":"",

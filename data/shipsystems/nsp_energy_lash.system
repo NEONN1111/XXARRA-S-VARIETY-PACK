@@ -2,12 +2,12 @@
 	"id":"nsp_energy_lash",
 	"type":"STAT_MOD",
 	"aiType":"CUSTOM",
-	"aiScript":"neon.nsp.data.shipsystems.ai.NSP_EnergyLashSystemAI",	
+	"aiScript":"xxarra.xvp.shipsystems.ai.NSP_EnergyLashSystemAI",
 	
 	"runScriptWhileIdle":true,
 	#"canUseWhileRightClickSystemOn":true,
 	
-	"statsScript":"neon.nsp.data.shipsystems.NSP_EnergyLashSystemScript",
+	"statsScript":"xxarra.xvp.shipsystems.NSP_EnergyLashSystemScript",
 	
 	"useSound":"nsp_disabling_strike",
 	"outOfUsesSound":"gun_out_of_ammo",

@@ -4,7 +4,7 @@
 	"type":"DECORATIVE",
 	"size":"MEDIUM",
 	"renderHints":["RENDER_ADDITIVE"],
-	"everyFrameEffect":"neon.nsp.data.scripts.weapons.nsp_decoEnginesController",
+	"everyFrameEffect":"xxarra.xvp.weapons.nsp_decoEnginesController",
 	"turretSprite":"",
 	"hardpointSprite":"",
 	"turretOffsets":[0, 0],

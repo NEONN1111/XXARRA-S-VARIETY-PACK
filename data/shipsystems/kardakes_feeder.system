@@ -3,7 +3,7 @@
 	"type":"STAT_MOD",
 	"aiType":"WEAPON_BOOST",
 	
-	"statsScript":"neon.nsp.data.shipsystems.NSP_Kardakesfeeder",
+	"statsScript":"xxarra.xvp.shipsystems.NSP_Kardakesfeeder",
 	
 	"weaponGlowColor":[255,200,0,155],
 	"weaponTypes":[BALLISTIC],

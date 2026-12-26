@@ -3,7 +3,7 @@
 	"specClass":"projectile",
 	"type":"ENERGY",
 	"mountTypeOverride":"SYNERGY",
-	"everyFrameEffect":"neon.nsp.data.scripts.weapons.NSP_PlasmaTorpedo",
+	"everyFrameEffect":"xxarra.xvp.weapons.NSP_PlasmaTorpedo",
 	"size":"LARGE",
 	"turretSprite":"graphics/weapons/nsp_plasmatorp_launcher_turret.png",
 	"hardpointSprite":"graphics/weapons/nsp_plasmatorp_launcher_hardpoint.png",

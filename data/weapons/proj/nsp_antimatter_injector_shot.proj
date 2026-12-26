@@ -1,7 +1,7 @@
 {
 	"id":"nsp_antimatter_injector_shot",
 	"specClass":"projectile",
-	"onHitEffect":"neon.nsp.data.scripts.weapons.NSP_AntimatterInjectorOnHitEffect",
+	"onHitEffect":"xxarra.xvp.weapons.NSP_AntimatterInjectorOnHitEffect",
 	
 	"spawnType":"BALLISTIC_AS_BEAM",
 	"collisionClass":"RAY",

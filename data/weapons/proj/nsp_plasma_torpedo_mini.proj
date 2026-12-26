@@ -2,7 +2,7 @@
 	"id":"nsp_plasma_torpedo_mini",
 	"specClass":"missile",
 	"missileType":"MISSILE",
-	"onHitEffect":"neon.nsp.data.scripts.weapons.NSP_PlasmaTorpedo",
+	"onHitEffect":"xxarra.xvp.weapons.NSP_PlasmaTorpedo",
 	"sprite":"graphics/missiles/missile_torpedo_compact.png",
 	"size":[14,23],	
 	"center":[7,12],

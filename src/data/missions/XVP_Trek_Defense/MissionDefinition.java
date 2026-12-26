@@ -21,7 +21,7 @@ public class MissionDefinition implements MissionDefinitionPlugin {
 		// These show up as items in the bulleted list under 
 		// "Tactical Objectives" on the mission detail screen
 		api.addBriefingItem("Defeat all enemy forces");
-		api.addBriefingItem("Civilian freighters must survive");
+		api.addBriefingItem("Civilian freighters (AEC Kobayashi, AEC Billings and AEC Superb) must survive");
 		api.addBriefingItem("Your ships have superior mobility: Use their Hyper-Warp system to pick your battles.");
 		api.addBriefingItem("Your flagship is powerful, but overwhelmed easily; do not be caught out.");
 		

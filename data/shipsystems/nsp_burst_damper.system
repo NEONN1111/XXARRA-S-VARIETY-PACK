@@ -3,7 +3,7 @@
 	"type":"STAT_MOD",
 	"aiType":"DAMPER_FIELD",
 	
-	"statsScript":"neon.nsp.data.shipsystems.NSP_SV_DamperFieldStats",
+	"statsScript":"xxarra.xvp.shipsystems.NSP_SV_DamperFieldStats",
 	
 		"jitterUnderColor":[255,165,90,155],
 	"jitterUnderCopies":25,

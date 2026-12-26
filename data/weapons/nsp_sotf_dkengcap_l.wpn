@@ -3,7 +3,7 @@
 	"specClass":"beam",
 	"type":"DECORATIVE",
 	"size":"SMALL",
-	"everyFrameEffect":"neon.nsp.data.scripts.weapons.NSP_SotfMagicVectorThrusterSelkie",
+	"everyFrameEffect":"xxarra.xvp.weapons.NSP_SotfMagicVectorThrusterSelkie",
 	"showDamageWhenDecorative":true,
 	"renderHints":[],
 	"turretSprite":"graphics/weapons/decorative/thrusters/gimbalwip.png",

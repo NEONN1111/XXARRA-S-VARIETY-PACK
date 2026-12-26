@@ -2,9 +2,9 @@
 	"id":"nsp_insyswarp",
 	"type":"STAT_MOD",
 	"aiType":"CUSTOM",
-	"aiScript":"neon.nsp.data.shipsystems.ai.NSP_QuantumLungeAI",
+	"aiScript":"xxarra.xvp.shipsystems.ai.NSP_QuantumLungeAI",
 	
-	"statsScript":"neon.nsp.data.shipsystems.NSP_QuantumLunge",
+	"statsScript":"xxarra.xvp.shipsystems.NSP_QuantumLunge",
 	
 	"effectColor1":[255,175,255,255],
 	"effectColor2":[255,0,255,150],

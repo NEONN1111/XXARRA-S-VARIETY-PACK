@@ -4,7 +4,7 @@
 	#"aiType":"NONE",
 	"aiType":"BURN_DRIVE",
 	
-	"statsScript":"neon.nsp.data.shipsystems.NSPOrionDeviceStatsShieldless",
+	"statsScript":"xxarra.xvp.shipsystems.NSPOrionDeviceStatsShieldless",
 
 	"runScriptWhileIdle":true, # unapply() never gets called
 

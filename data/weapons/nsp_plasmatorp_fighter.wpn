@@ -2,7 +2,7 @@
 	"id":"nsp_plasmatorp_fighter",
 	"specClass":"projectile",
 	"type":"MISSILE",
-	"everyFrameEffect":"neon.nsp.data.scripts.weapons.NSP_PlasmaTorpedo",
+	"everyFrameEffect":"xxarra.xvp.weapons.NSP_PlasmaTorpedo",
 	"size":"SMALL",
 	"turretSprite":"graphics/weapons/bomb_bay_turret_base.png",
 	"hardpointSprite":"graphics/weapons/bomb_bay_hardpoint_base.png",

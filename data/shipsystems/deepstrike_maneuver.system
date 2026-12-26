@@ -3,7 +3,7 @@
 	"type":"STAT_MOD",
 	"aiType":"WEAPON_BOOST",
 	
-	"statsScript":"neon.nsp.data.shipsystems.scripts.DeepStrikeStats",
+	"statsScript":"xxarra.xvp.shipsystems.DeepStrikeStats",
         
         "jitterUnderColor":[255,165,90,155],
 	"jitterUnderCopies":25,

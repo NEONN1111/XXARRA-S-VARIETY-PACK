@@ -2,7 +2,7 @@
   "animationType": "GLOW_AND_FLASH",
   "autocharge": true,
   "barrelMode": "ALTERNATING",
-  "everyFrameEffect": "neon.nsp.data.scripts.weapons.UnstableTPCScript",
+  "everyFrameEffect": "xxarra.xvp.weapons.UnstableTPCScript",
   "fireSoundTwo": "nsp_otpc_fire1",
   "glowColor": [
     255,
