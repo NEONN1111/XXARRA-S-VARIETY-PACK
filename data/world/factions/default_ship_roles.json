@@ -42,7 +42,9 @@
 		"nsp_elucidation_standard":2.5,
 
 		"nsp_acme_standard":5,
+		"nsp_denali_standard":5,
 		"nsp_summit_standard":5,
+		"nsp_defiant_experimental":5,
 
 		"nsp_eagle_lp_standard":7.5,
 		"nsp_eagle_mkii_standard":2.5,
@@ -72,9 +74,8 @@
 
 		"nsp_marauder_standard":5,
 		"nsp_galaxy_standard":5,
-		"nsp_defiant_experimental":2.5,
 		"nsp_pinnacle_standard":5,
-		"nsp_matterhorn_standard": 2.5,
+		"nsp_matterhorn_standard":2.5,
 
 		"nsp_scintillation_standard":1.5
 	},
