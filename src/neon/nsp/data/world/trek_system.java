@@ -93,8 +93,10 @@ public class trek_system {
 		bajor_Marketplace.setSurveyLevel(MarketAPI.SurveyLevel.FULL);
 
 		PlanetAPI moon1 = system.addPlanet("moon1", bajor, "Baradi", "barren", 160, 25, 250, 25);
+		moon1.setCustomDescriptionId("nsp_baradi");
 
 		PlanetAPI moon2 = system.addPlanet("moon2", bajor, "Dern", "barren3", 35, 25, 350, 50);
+		moon2.setCustomDescriptionId("nsp_dern");
 
 		system.addRingBand(bajor, "misc", "rings_dust0", 256f, 0, new Color(170,210,255,255), 40f, 300, 45f, Terrain.RING, null);
 
@@ -141,6 +143,7 @@ public class trek_system {
 		system.addRingBand(bajor, "misc", "rings_dust0", 256f, 1, new Color(170,210,255,255), 40f, 400, 45f, Terrain.RING, null);
 
 		PlanetAPI moon4 = system.addPlanet("moon4", bajor, "Endal", "barren2", 90, 25, 550, 30);
+		moon4.setCustomDescriptionId("nsp_endal");
 
 		system.addRingBand(bajor, "misc", "rings_dust0", 256f, 2, new Color(170,210,255,255), 40f, 500, 45f, Terrain.RING, null);
 
