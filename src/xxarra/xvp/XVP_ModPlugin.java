@@ -30,7 +30,6 @@ import org.dark.shaders.util.ShaderLib;
 import org.dark.shaders.util.TextureData;
 import org.apache.log4j.Logger;
 import xxarra.xvp.world.starsystems.XVP_StarTrekStarsystem;
-import xxarra.xvp.world.starsystems.abyss.*;
 
 import java.util.ArrayList;
 
@@ -109,20 +108,8 @@ public class XVP_ModPlugin extends BaseModPlugin {
         XVP_LegionMk1Starsystem.generate(Global.getSector());
         XVP_DominatorMk1Starsystem.generate(Global.getSector());
 
-        XVP_Desolation1_InthrictusStarsystem.generate(Global.getSector());
-        XVP_Desolation2_ThrominatorStarsystem.generate(Global.getSector());
-        XVP_Desolation3_OnthraughtStarsystem.generate(Global.getSector());
-        XVP_Desolation4_InthrictusStarsystem.generate(Global.getSector());
-        XVP_Desolation5_InthrictusStarsystem.generate(Global.getSector());
-
        // nsp_ironlungsystem.generate(Global.getSector());
         // will re-add this later when I feel like it
-
-        XVP_CustomFleets_Threat1_Inthrictus.spawnFleetInthrictus();
-        XVP_CustomFleets_Threat2_Throminator.spawnFleetThrominator();
-        XVP_CustomFleets_Threat3_Onthraught.spawnFleetOnthraught();
-        XVP_CustomFleets_Threat4_Threatribution.spawnFleetThreatribution();
-        XVP_CustomFleets_Threat5_Thremlin.spawnFleetThremlin();
 
        // nsp_randomWorldGen worldGen = new nsp_randomWorldGen();
      //   worldGen.addGeneSplicers();
