@@ -10,7 +10,7 @@ import com.fs.starfarer.api.graphics.SpriteAPI
 import com.fs.starfarer.api.input.InputEventAPI
 import com.fs.starfarer.api.ui.TooltipMakerAPI
 import com.fs.starfarer.api.util.Misc
-import lunalib.lunaExtensions.addLunaElement
+//import lunalib.lunaExtensions.addLunaElement
 import org.dark.shaders.util.ShaderLib
 import org.lazywizard.lazylib.MathUtils
 import org.lazywizard.lazylib.ui.LazyFont
@@ -33,7 +33,7 @@ class PhaseshiftShield : BaseHullMod() {
        // var sprite = Global.getSettings().getAndLoadSprite("graphics/ui/rat_exo_hmod.png")
 
         var initialHeight = tooltip!!.heightSoFar
-        var element = tooltip!!.addLunaElement(0f, 0f)
+       // var element = tooltip!!.addLunaElement(0f, 0f)
 
         tooltip!!.addSpacer(10f)
 
