@@ -17,7 +17,7 @@ public class XVP_Desolation4_InthrictusStarsystem {
     public static void generate(SectorAPI sector) {
         StarSystemAPI system = sector.createStarSystem("Desolation IV");
         //system.setType(StarSystemType.NEBULA);
-        system.setName("Deep Space IIII"); // to get rid of "Star System" at the end of the name
+        system.setName("Deep Space"); // to get rid of "Star System" at the end of the name
         system.setOptionalUniqueId("retrgen"); // used to retrieve system later if needed, we don't really need to but i didn't comment this out
 
         system.setType(StarSystemGenerator.StarSystemType.DEEP_SPACE);
@@ -56,7 +56,7 @@ public class XVP_Desolation4_InthrictusStarsystem {
         center.addTag(Tags.AMBIENT_LS);
 
         //String name = Misc.genEntityCatalogId(2700, 11, 7, CatalogEntryType.PLANET);
-        String name = "Nameless Rock 4";
+        String name = "Nameless Rock";
 
         PlanetAPI rock = system.addPlanet("nsp_threat4", null, name, Planets.BARREN, 0, 150, 0, 0);
         rock.setDescriptionIdOverride("barren_deep_space");

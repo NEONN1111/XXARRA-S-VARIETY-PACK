@@ -1,7 +1,7 @@
 {
   "variantId": "nsp_denali_standard",
   "hullId": "nsp_denali",
-  "displayName": "Standard",
+  "displayName": "Frontier",
   "goalVariant": true,
   "fluxCapacitors": 18,
   "fluxVents": 30,

@@ -1,7 +1,7 @@
 {
   "variantId": "nsp_acme_standard",
   "hullId": "nsp_acme",
-  "displayName": "Standard",
+  "displayName": "Frontier",
   "goalVariant": true,
   "fluxCapacitors": 16,
   "fluxVents": 30,

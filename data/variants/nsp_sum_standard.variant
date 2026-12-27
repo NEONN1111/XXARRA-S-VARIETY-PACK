@@ -1,7 +1,7 @@
 {
   "variantId": "nsp_sum_standard",
   "hullId": "nsp_sum",
-  "displayName": "Standard",
+  "displayName": "Frontier",
   "goalVariant": true,
   "fluxCapacitors": 10,
   "fluxVents": 10,
