@@ -49,14 +49,21 @@ public class nsp_spawnThreatFleet extends BaseCommandPlugin {
         if (command.equals("legion")) {
 
             DisposableThreatFleetManager.ThreatFleetCreationParams p = new DisposableThreatFleetManager.ThreatFleetCreationParams();
-            p.numFabricators = 1;
-            p.numHives = 3;
-            p.numOverseers = 1;
-            p.numDestroyers = 2;
-            p.numFrigates = 4;
-            p.fleetType = FleetTypes.PATROL_LARGE;
 
             CampaignFleetAPI fleet = DisposableThreatFleetManager.createThreatFleet(p, new Random());
+            fleet.getFleetData().addFleetMember("fabricator_unit_Type450");
+            fleet.getFleetData().addFleetMember("nsp_onthraught_type444");
+            fleet.getFleetData().addFleetMember("nsp_throminator_type555");
+            fleet.getFleetData().addFleetMember("nsp_throminator_type555");
+            fleet.getFleetData().addFleetMember("hive_unit_Type350");
+            fleet.getFleetData().addFleetMember("hive_unit_Type350");
+            fleet.getFleetData().addFleetMember("hive_unit_Type350");
+            fleet.getFleetData().addFleetMember("overseer_unit_Type250");
+            fleet.getFleetData().addFleetMember("overseer_unit_Type250");
+            fleet.getFleetData().addFleetMember("nsp_thremlin_type000");
+            fleet.getFleetData().addFleetMember("nsp_thremlin_type000");
+            fleet.getFleetData().addFleetMember("nsp_thremlin_type000");
+
             ThreatFleetBehaviorScript behavior = new ThreatFleetBehaviorScript(fleet, playerFleet.getStarSystem());
             behavior.setSeenByPlayer();
             fleet.addScript(behavior);
@@ -68,15 +75,18 @@ public class nsp_spawnThreatFleet extends BaseCommandPlugin {
         }
         else if (command.equals("dominator")){
             DisposableThreatFleetManager.ThreatFleetCreationParams p = new DisposableThreatFleetManager.ThreatFleetCreationParams();
-            p.numFabricators = 1;
-            p.numHives = 2;
-            p.numOverseers = 0;
-            p.numDestroyers = 1;
-            p.numFrigates = 1;
-            p.fleetType = FleetTypes.PATROL_MEDIUM;
 
             CampaignFleetAPI fleet = DisposableThreatFleetManager.createThreatFleet(p, new Random());
+            fleet.getFleetData().addFleetMember("fabricator_unit_Type450");
             fleet.getFleetData().addFleetMember("nsp_inthrictus_type350");
+            fleet.getFleetData().addFleetMember("nsp_threatribution_type900");
+            fleet.getFleetData().addFleetMember("assault_unit_Type200");
+            fleet.getFleetData().addFleetMember("assault_unit_Type200");
+            fleet.getFleetData().addFleetMember("overseer_unit_Type250");
+            fleet.getFleetData().addFleetMember("nsp_thremlin_type000");
+            fleet.getFleetData().addFleetMember("nsp_thremlin_type000");
+            fleet.getFleetData().addFleetMember("nsp_thremlin_type000");
+
             ThreatFleetBehaviorScript behavior = new ThreatFleetBehaviorScript(fleet, playerFleet.getStarSystem());
             behavior.setSeenByPlayer();
             fleet.addScript(behavior);
