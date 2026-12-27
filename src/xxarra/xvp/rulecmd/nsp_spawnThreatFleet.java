@@ -76,6 +76,7 @@ public class nsp_spawnThreatFleet extends BaseCommandPlugin {
             p.fleetType = FleetTypes.PATROL_MEDIUM;
 
             CampaignFleetAPI fleet = DisposableThreatFleetManager.createThreatFleet(p, new Random());
+            fleet.getFleetData().addFleetMember("nsp_inthrictus_type350");
             ThreatFleetBehaviorScript behavior = new ThreatFleetBehaviorScript(fleet, playerFleet.getStarSystem());
             behavior.setSeenByPlayer();
             fleet.addScript(behavior);
