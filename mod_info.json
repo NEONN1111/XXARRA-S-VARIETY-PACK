@@ -4,7 +4,7 @@
 	"author":"Xxarra",
 	"jars":["jars/XVP.jar"],
 	"modPlugin":"xxarra.xvp.XVP_ModPlugin",
-	"version":"0.2-RC1",
+	"version":"0.9-RC1",
 	"description":"A small, gradually growing collection of ships, exploration and quest content! Credit to Minideth3, TouchOfVanilla, Histidine, USC, The StarSector subreddit, and many others for script help, feedback, and support during the mod's development. Enjoy!",
 	"gameVersion":"0.98.5a-RC10",
     "dependencies": [
