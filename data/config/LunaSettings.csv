@@ -42,6 +42,8 @@ xvp_CrossoverHeader1,Crossover Header,Header,Star Trek content,,,,,
 xvp_enable_Star_Trek,Star Trek,Boolean,true,,"Enables Star Trek inspired content. 
 Currently includes separate star system and micro-faction.
 Default: [True]",,,
+xvp_Trek_Ships_Independents,Independent Trek Ships,Boolean,true,,"Enables Star Trek ships to spawn as part of independent fleets.
+Default: [True]",,,
 ,,,,,,,,
 #xvp_Mischeader,Miscellaneous Header,Header,Misc,,,,,Procgen
 #nsp_numGeneticStations,Genetic Station Count,Int,1,,"Controls the number of Genetic Stations that spawn on sector generation. Doesn't do anything if edited mid-game.

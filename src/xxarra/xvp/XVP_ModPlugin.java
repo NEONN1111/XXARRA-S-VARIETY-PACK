@@ -46,12 +46,29 @@ public class XVP_ModPlugin extends BaseModPlugin {
 
     @Override
     public void onGameLoad(boolean newGame) {
+        SectorAPI sector = Global.getSector();
         //If no lunalib: if - true, if yes lunalib: checks settings
         if (!use_lunasettings || Boolean.TRUE.equals(LunaSettings.getBoolean("NSP", NSP_lunasettings.UNIQUE_SENTINELS))) {
             //As it just overrides vanilla settings should work by just preventing override
             if (!Global.getSector().getGenericPlugins().hasPlugin(NSPSafeguard.class)) {
                 Global.getSector().getGenericPlugins().addPlugin(new NSPSafeguard(), true);
             }
+        }
+
+        if(!use_lunasettings || Boolean.FALSE.equals(LunaSettings.getBoolean("NSP", NSP_lunasettings.TREK_SHIPS_INDEPENDENTS))) {
+            FactionAPI faction = sector.getFaction(Factions.INDEPENDENT);
+            faction.removeKnownShip("nsp_matterhorn");
+            faction.removeKnownShip("nsp_pinnacle");
+            faction.removeKnownShip("nsp_galaxy");
+            faction.removeKnownShip("nsp_defiant");
+            faction.removeKnownShip("nsp_summit");
+            faction.removeKnownShip("nsp_denali");
+            faction.removeKnownShip("nsp_acme");
+            faction.removeKnownShip("nsp_crest");
+            faction.removeKnownShip("nsp_sum");
+            faction.removeKnownShip("nsp_blossom");
+
+            faction.removeKnownShip("nsp_marauder");
         }
 
         if (!Global.getSector().getListenerManager().hasListenerOfClass(DerelictOddityTracker.class)) {

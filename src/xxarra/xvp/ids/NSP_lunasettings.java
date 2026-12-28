@@ -14,4 +14,6 @@ public class NSP_lunasettings {
 
     public static String STAR_TREK = "xvp_enable_Star_Trek";
 
+    public static String TREK_SHIPS_INDEPENDENTS = "xvp_Trek_Ships_Independents";
+
 }
