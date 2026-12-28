@@ -3,10 +3,12 @@ package xxarra.xvp.world.starsystems;
 import java.awt.Color;
 import java.util.ArrayList;
 import java.util.Arrays;
+import java.util.Random;
 
 import com.fs.starfarer.api.Global;
 import com.fs.starfarer.api.campaign.*;
 import com.fs.starfarer.api.campaign.econ.MarketAPI;
+import com.fs.starfarer.api.impl.campaign.CoreLifecyclePluginImpl;
 import com.fs.starfarer.api.impl.campaign.ids.*;
 import com.fs.starfarer.api.impl.campaign.procgen.*;
 import com.fs.starfarer.api.impl.campaign.terrain.HyperspaceTerrainPlugin;
@@ -307,5 +309,15 @@ public class XVP_StarTrekStarsystem {
 		float radius = system.getMaxRadiusInHyperspace();
 		editor.clearArc(system.getLocation().x, system.getLocation().y, 0, radius + minRadius * 0.5f, 0, 360f);
 		editor.clearArc(system.getLocation().x, system.getLocation().y, 0, radius + minRadius, 0, 360f, 0.25f);
+
+		////////////////////////////////////////////////////////
+
+		//Creates administrators, quartermasters and stuff for system created after initial economy gen
+		CoreLifecyclePluginImpl.createInitialPeople(bajor_Marketplace, new Random());
+		CoreLifecyclePluginImpl.createInitialPeople(moon3_Marketplace, new Random());
+		CoreLifecyclePluginImpl.createInitialPeople(ds9_Marketplace, new Random());
+		CoreLifecyclePluginImpl.createInitialPeople(qonos_Marketplace, new Random());
+		CoreLifecyclePluginImpl.createInitialPeople(dorius_Marketplace, new Random());
+		CoreLifecyclePluginImpl.addMissingPeople();
 	}
 }

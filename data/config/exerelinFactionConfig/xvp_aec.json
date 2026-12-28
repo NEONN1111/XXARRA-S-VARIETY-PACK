@@ -2,14 +2,14 @@
     "playableFaction":true,
     "corvusCompatible":true,
     
-    "rebelFleetSuffix":"Deserters",
+    "rebelFleetSuffix":"Rogues",
     
     "marketSpawnWeight":1,
 
-    "startRelationships":{"persean":0.2},
+    "startRelationships":{"persean":0.2, "independent":0.5, "tritachyon":-0.1, "sindrian_diktat":-1, "pirates":-0.5, "luddic_path":-0.5},
     "maxRelationships":{},
-    "diplomacyPositiveChance":{"persean":1.5},
-    "diplomacyNegativeChance":{"persean":0.5},
+    "diplomacyPositiveChance":{"persean":1.5, "independent":1.5},
+    "diplomacyNegativeChance":{"persean":0.5, "independent":0.5},
     
     "alignments":{
         "technocratic":1,
@@ -26,17 +26,22 @@
     },
     
     "specialForcesNamerClass":"exerelin.campaign.intel.specialforces.namer.PlanetNamer",
-    #"specialForcesFlagshipVariants":{ "paragon_Elite":1, "astral_Strike":0.5 },
+    "specialForcesFlagshipVariants":{ "nsp_pinnacle_standard":1, "nsp_matterhorn_standard":0.5 },
     
     "startShipsSolo":[
-	  ["nsp_crest_standard"],
-	  ["nsp_acme_standard"]
+	    ["nsp_crest_standard"],
+	    ["nsp_acme_standard"],
+        ["nsp_denali_standard"]
 	],
-    "startShipsExplorerLarge":[["nsp_summit_standard", "buffalo_Standard", "phaeton_Standard"]],
-    "startShipsGrandFleet":[["nsp_pinnacle_standard"]],
+    "startShipsExplorerSmall":[["nsp_sum_standard", "nsp_blossom_standard", "dram_Standard"]],
+    "startShipsExplorerLarge":[["nsp_summit_standard", "nsp_crest_standard", "buffalo_Standard", "phaeton_Standard"]],
+    "startShipsGrandFleet":[
+        ["nsp_pinnacle_standard", "nsp_denali_standard", "nsp_blossom_standard", "nsp_blossom_standard", "buffalo_Standard"],
+        ["nsp_matterhorn_standard", "nsp_summit_standard", "nsp_acme_standard", "buffalo_Standard"]
+    ],
 	
 	"startShipsSuper":[
-    ["nsp_defiant_standard"]
+    ["nsp_defiant_experimental"]
 	],
     
     "startSpecialItems":[
