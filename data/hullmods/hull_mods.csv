@@ -81,6 +81,5 @@ Mercenary Refit,nsp_mercenary,,,,,,,,TRUE,,0,0,0,0,xxarra.xvp.hullmods.NSP_Phomi
 ,,,,,,,,,,,,,,,,,,,
 Advanced Hyperdrive,nsp_hyperdrive,,,,,,,,TRUE,,0,0,0,0,xxarra.xvp.hullmods.NSP_HyperDrive,This hull is equipped with an advanced hyperdrive optimised for more efficient hyperspace travel. Ship's burn speed increases by %s while in %s.,,,graphics/hullmods/augmented_drive_field.png
 ,,,,,,,,,,,,,,,,,,,
-Ablative Shield,nsp_ablative_shield,0,,Experimental Exo-Tech,codex_require_related,,10000,FALSE,TRUE,FALSE,0,0,0,0,xxarra.xvp.hullmods.MeridianArmor.PhaseshiftShield,,,,graphics/hullmods/front_shield_generator.png
 ,,,,,,,,,,,,,,,,,,,
 Dynamic Power Overrides,NSP_DynamicPowerOverrides,0,,,no_drop_salvage,,100000,TRUE,,,15,20,25,45,xxarra.xvp.hullmods.NSP_DynamicPowerOverrides,"Before the age of modern technologies it is said that people directed power by hand - and some madman decided to return to those old ways. Automatic power controls have been fully disabled in favor of manual operation; the consequences are unstable power, voided warranties, unbalanced efficiency of various subsystems and several more issues, that any captain mad enough to employ this system choose to ignore, as they become too complicated for anyone but the engineers.",,,graphics/hullmods/nsp_dynamicPowerOverrides.png
