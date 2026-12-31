@@ -4,7 +4,7 @@ import com.fs.starfarer.api.Global;
 import com.fs.starfarer.api.combat.*;
 import com.fs.starfarer.api.input.InputEventAPI;
 import com.fs.starfarer.api.util.Misc;
-import xxarra.xvp.hullmods.BrainDeath;
+import xxarra.xvp.hullmods.XVP_BrainDeath;
 import org.lazywizard.lazylib.combat.AIUtils;
 import org.lwjgl.util.vector.Vector2f;
 
@@ -253,8 +253,8 @@ public class nsp_drone implements EveryFrameCombatPlugin {
                     ship.getShield().toggleOff();
                 }
             }
-            if (!(ship.getAI() instanceof BrainDeath)) {
-                ship.setShipAI(new BrainDeath());
+            if (!(ship.getAI() instanceof XVP_BrainDeath)) {
+                ship.setShipAI(new XVP_BrainDeath());
             }
             shareflux(ParentShip, ship);
 

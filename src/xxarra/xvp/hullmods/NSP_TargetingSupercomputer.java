@@ -12,7 +12,8 @@ import java.awt.*;
 import java.util.HashSet;
 import java.util.Set;
 
-public class NSP_TargetingSupercomputer extends BaseHullMod {
+//Still used on Teutates
+public class nsp_TargetingSupercomputer extends BaseHullMod {
 
 	public static final float RECOIL_BONUS = 50f;
 	public static final float PROJ_SPEED_BONUS = 100f;

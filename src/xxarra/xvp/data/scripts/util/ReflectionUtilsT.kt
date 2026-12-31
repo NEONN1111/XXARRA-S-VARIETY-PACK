@@ -70,8 +70,8 @@ internal object ReflectionUtilsT {
         return getField(fieldName, instanceToGetFrom.javaClass, fieldType)!!.get(instanceToGetFrom)
     }
 
-    fun instantiate(clazz: Class<*>, vararg arguments: Any?) : Any?
-    {
+    @JvmStatic
+    fun instantiate(clazz: Class<*>, vararg arguments: Any?): Any? {
         val args = arguments.map { it!!::class.javaPrimitiveType ?: it!!::class.java }
         val methodType = MethodType.methodType(Void.TYPE, args)
 
