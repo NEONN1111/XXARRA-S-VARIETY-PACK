@@ -5,7 +5,7 @@ import com.fs.starfarer.api.combat.MutableShipStatsAPI;
 import com.fs.starfarer.api.combat.ShipAPI.HullSize;
 
 //Still used on Teutates
-public class nsp_MassiveHull extends BaseHullMod {
+public class NSP_MassiveHull extends BaseHullMod {
 
     public static final float SENSOR_MOD = 60f;
 
