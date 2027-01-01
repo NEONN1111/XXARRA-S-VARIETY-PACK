@@ -3,8 +3,8 @@
   "hullId": "nsp_pinnacle",
   "displayName": "Frontier",
   "goalVariant": true,
-  "fluxCapacitors": 35,
-  "fluxVents": 50,
+  "fluxCapacitors": 30,
+  "fluxVents": 45,
   "quality": 1,
   "permaMods": [],
   "hullMods": [
@@ -29,7 +29,7 @@
       "autofire": false,
       "mode": "ALTERNATING",
       "weapons": {
-        "WS0014": "pilum_large"
+        "WS0014": "nsp_plasmatorp"
       }
     },
     {
@@ -37,15 +37,16 @@
       "mode": "LINKED",
       "weapons": {
         "WS0003": "pulselaser",
-        "WS0004": "pulselaser"
+        "WS0004": "pulselaser",
+        "WS0013": "nsp_med_phaser"
       }
     },
     {
       "autofire": true,
       "mode": "LINKED",
       "weapons": {
-        "WS0001": "gravitonbeam",
-        "WS0002": "gravitonbeam"
+        "WS0001": "nsp_med_phaser",
+        "WS0002": "nsp_med_phaser"
       }
     },
     {
@@ -59,8 +60,7 @@
         "WS0009": "pdlaser",
         "WS0010": "pdlaser",
         "WS0011": "pdlaser",
-        "WS0012": "pdlaser",
-        "WS0013": "heavyburst"
+        "WS0012": "pdlaser"
       }
     }
   ],
