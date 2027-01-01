@@ -49,6 +49,11 @@
         "shields":{
         },
 		
+			"blueprint_packages":{
+			"nsp_aec_bp":"graphics/icons/cargo/nsp_aec_bp.png",
+		},
+		
+		
 		"abilities":{
 		},
 		
