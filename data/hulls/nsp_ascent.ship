@@ -26,9 +26,9 @@
       "size": "LARGE",
       "type": "BUILT_IN",
       "mount": "TURRET",
-      "arc": 55,
+      "arc": 30,
       "angle": 0,
-      "locations": [54, 0]
+      "locations": [90.5, 0]
     },
     {
       "id": "WS0004",
