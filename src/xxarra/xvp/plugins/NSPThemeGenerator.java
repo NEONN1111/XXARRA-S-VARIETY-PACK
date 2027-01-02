@@ -42,7 +42,7 @@ public class NSPThemeGenerator extends BaseThemeGenerator {
 		addDerelicts(context, "nsp_cassowary_standard", 1, 1, 1, 2, Tags.THEME_RUINS);
 		addDerelicts(context, "nsp_peregrine_standard", 1, 1, 1, 2, Tags.THEME_RUINS_MAIN);
 		addDerelicts(context, "nsp_defiant_experimental", 1, 1, 1, 1, Tags.THEME_INTERESTING);
-		addDerelicts(context, "nsp_galaxy_standard", 1, 1, 1, 1, Tags.THEME_REMNANT);
+		addDerelicts(context, "nsp_ascent_standard", 1, 1, 1, 1, Tags.THEME_REMNANT);
 	}
 
 	protected void addDerelicts(ThemeGenContext context, String variant,

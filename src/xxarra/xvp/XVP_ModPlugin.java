@@ -59,7 +59,7 @@ public class XVP_ModPlugin extends BaseModPlugin {
             FactionAPI faction = sector.getFaction(Factions.INDEPENDENT);
             faction.removeKnownShip("nsp_matterhorn");
             faction.removeKnownShip("nsp_pinnacle");
-            faction.removeKnownShip("nsp_galaxy");
+            faction.removeKnownShip("nsp_ascent");
             faction.removeKnownShip("nsp_defiant");
             faction.removeKnownShip("nsp_summit");
             faction.removeKnownShip("nsp_denali");

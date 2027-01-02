@@ -31,7 +31,7 @@
 		"tags":{
 		},
 		"hulls":{
-		"nsp_galaxy":2,
+		"nsp_ascent":2,
         "nsp_pinnacle":2,
         "nsp_defiant":2,
         "nsp_acme":2,
@@ -68,7 +68,7 @@
 			"nebula",
 			"starliner",
 
-			"nsp_galaxy",
+			"nsp_ascent",
 			"nsp_pinnacle",
 			"nsp_defiant",
 			"nsp_acme",
@@ -83,7 +83,7 @@
 	"priorityShips":{
 		"tags":[],
 		"hulls":[
-			"nsp_galaxy",
+			"nsp_ascent",
 			"nsp_pinnacle",
 			"nsp_defiant",
 			"nsp_acme",
