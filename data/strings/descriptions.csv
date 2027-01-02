@@ -170,7 +170,7 @@ nsp_crest,SHIP,"A smaller but still fairly independent vessel, the Crest-class w
 Also cheekily known as the ""Apowee"", a Crest-class is still a fast, self-sufficient explorer that can hold its own in a fight.",,,,
 nsp_sum,SHIP,"The Sum-class was a foray by Altair Exotech into expeditionary support vessels - not intended to lead an exploratory fleet but providing valuable utility; in the case of the Sum, that of a medical vessel, well-equipped to handle the dangers of frontier worlds.
 
-As an Altair explorer, it still came with a respectable armament for its size, something which has maintained it a place of use in the post-Collapse sector."
+As an Altair explorer, it still came with a respectable armament for its size, something which has maintained it a place of use in the post-Collapse sector.",,,,
 nsp_blossom,SHIP,"There is no better system survey vessel than the Blossom-class - at least, according to Altair's marketing. The exaggeration is a minor one, however, as the Blossom is a respectable choice for captains in need of an explorer in an affordable package.
 
 It also is little else, featuring only a modest armament and active flares to buy enough time to escape should combat be forced upon it.",,,,
@@ -183,9 +183,9 @@ nsp_valor,SHIP,"The Valor by Altair Exotech is fast, deadly, and can take a surp
 nsp_valor_wing_Bomber,SHIP,"The Valor by Altair Exotech is fast, deadly, and can take a surprising amount of punishment for a fighter with its relatively strong omni-shields. Armed with three IR Pulse Lasers, the Valor can even run escort and PD duty in a pinch, though its logistical cost and crew requirements leave it often playing a secondary role to cheaper fighters. ",,,,
 nsp_deltaflyer,SHIP,"The Valiant-class shuttle was specially designed to assist in remote survey missions and the defense of it's mothership, the Pinnacle-class.",,,,
 ,,,,,,
-nsp_HELIOS,WEAPON,"An enormous composite-beam laser system with near-omnidirectional coverage integrated into the forward hull of the Culmination-class battlecruiser. Equally capable of engaging enemy ships and acting as a high-powered point defense system.
+nsp_HELIOS,WEAPON,"An enormous composite-beam laser system with near-omnidirectional coverage integrated into the forward hull of the Ascent-class battlecruiser. Equally capable of engaging enemy ships and acting as a high-powered point defense system.
 
-The pride of Altair Exotech R&D's Division 72, the High-Energy Laser Interception and Offense System was conceived as a radical new breed of point defense system for the in-development Galaxy-class battlecruiser. With a proprietary multitargeting emitter ""strip"" and a lasing medium directly pumped by the vessel's main reactor, the initial design brief promised a rare combination of wide-area coverage, pinpoint accuracy, and respectable firepower.
+The pride of Altair Exotech R&D's Division 72, the High-Energy Laser Interception and Offense System was conceived as a radical new breed of point defense system for the in-development Ascent-class battlecruiser. With a proprietary multitargeting emitter ""strip"" and a lasing medium directly pumped by the vessel's main reactor, the initial design brief promised a rare combination of wide-area coverage, pinpoint accuracy, and respectable firepower.
 
 The realities of engineering, however, ultimately set in, and while the production-model HELIOS Array was not the impenetrable aegis against missiles and strikecraft it was meant to be, it is still a marvel of energy weapon technology, with the power output to threaten full-size warships and the efficiency and precision to fire on targets in nearly any direction as fast as gunnery crews can lock on.",,,,
 nsp_graviton_lance,WEAPON,"An upscaled version of the Graviton Beam developed by the Persean League, the Graviton Lance devours microscopic slivers of spacetime along the targets edge even quicker than its progenitor. Though originally designed to chew through the relatively weak shields of the Hegemony, no shield can withstand it for long.",,,,
