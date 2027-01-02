@@ -3,8 +3,8 @@
   "hullId": "nsp_matterhorn",
   "displayName": "Frontier",
   "goalVariant": true,
-  "fluxCapacitors": 35,
-  "fluxVents": 50,
+  "fluxCapacitors": 30,
+  "fluxVents": 46,
   "quality": 1,
   "permaMods": [],
   "hullMods": [
@@ -16,10 +16,12 @@
       "autofire": true,
       "mode": "LINKED",
       "weapons": {
-        "WS0021": "nsp_builtin_phaser",
-        "WS0022": "nsp_builtin_phaser",
-        "WS0023": "nsp_builtin_phaser",
-        "WS0024": "nsp_builtin_phaser",
+        "WS0008": "lrpdlaser",
+        "WS0018": "lrpdlaser",
+        "WS0021": "nsp_builtin_phaser3",
+        "WS0022": "nsp_builtin_phaser3",
+        "WS0023": "nsp_builtin_phaser3",
+        "WS0024": "nsp_builtin_phaser3",
         "WS0025": "nsp_builtin_phaser",
         "WS0026": "nsp_builtin_phaser"
       }
@@ -44,8 +46,11 @@
       "autofire": true,
       "mode": "LINKED",
       "weapons": {
-        "WS0005": "gravitonbeam",
-        "WS0006": "gravitonbeam"
+        "WS0005": "nsp_med_phaser",
+        "WS0006": "nsp_med_phaser",
+        "WS0015": "nsp_med_phaser",
+        "WS0016": "nsp_med_phaser",
+        "WS0017": "nsp_med_phaser"
       }
     },
     {
@@ -54,8 +59,8 @@
       "weapons": {
         "WS0001": "nsp_modular_phaser",
         "WS0002": "nsp_modular_phaser",
-        "WS0007": "nsp_builtin_phaser4",
-        "WS0019": "nsp_builtin_phaser4",
+        "WS0007": "nsp_builtin_phaser2",
+        "WS0019": "nsp_builtin_phaser2",
         "WS0020": "nsp_builtin_phaser4"
       }
     },
@@ -71,17 +76,12 @@
       "autofire": true,
       "mode": "LINKED",
       "weapons": {
-        "WS0008": "pdlaser",
         "WS0011": "pdlaser",
         "WS0012": "pdlaser",
         "WS0013": "pdlaser",
         "WS0014": "pdlaser",
-        "WS0015": "heavyburst",
-        "WS0016": "heavyburst",
-        "WS0017": "heavyburst",
-        "WS0018": "pdlaser",
-        "WS0027": "pdlaser",
-        "WS0028": "pdlaser"
+        "WS0027": "lrpdlaser",
+        "WS0028": "lrpdlaser"
       }
     }
   ],
